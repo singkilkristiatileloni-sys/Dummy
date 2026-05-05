@@ -1,0 +1,1301 @@
+Customer_ID,Full_Name,Age,Email,Phone_Number,Address,City,Registration_Date,Last_Purchase_Date,Item,Item_Quantity,Item_category,Total_Spent
+CUST-100000,Anna Smith,40, annasmith@mail.com,424913645,549 Main St,nyc,27/09/2019,07/12/2019,Phone, 1,,-300.76
+CUST-100001,Chris Smith,21,chrissmith@outlook.com ,107323299,105 Sunset Blvd ,Phoenix,2022-09-06,22-11-2023,Phone,4,Gadgets,9462.09
+CUST-100002,emily smith,36,emilysmithgmail.com,+1-4449231049,685 Main St,New York,2024-10-15,13-10-2025,Camera, 1,Home Tech,-109.43
+CUST-100003,David Jackson,31,davidjackson@outlook.com ,+1-4042906798,803 Elm Street,Phoenix,24/08/2023,06/16/2023,Phone,2,,Rp 7.505.923
+CUST-100004,John Harris,60,johnharris@yahoo,+1-3150286388,458 Main St,LA,08-17-2018,2019/05/30,Smart Watch, 2,Tech,Rp 9.437.604
+CUST-100005,Robert Anderson,49,robertandersongmail.com, 60790640851,Apt 18,New York,2021-11-16,05/01/2023,Monitor,3,,Rp 4.090.730
+CUST-100006,Jane Smith,50, janesmith@mail.com,084226913987,204 Main St,nyc,16/03/2018,31-08-2019,Smart Watch,4,electronics,3367.86
+CUST-100007,Sarah Thomas,70, sarahthomas@mail.com,+1-3050183417,451 Elm Street,Chicago,10-08-2021,13-04-2023,Smart Watch,3,electronics,-318.24
+CUST-100008,Chris Smith,69, chrissmith@mail.com,085401008242,74 Sunset Blvd ,LA,07-07-2021,2024/01/16,Tablet, 1,ELECTRONICS,2273.42
+CUST-100009,John Harris,59,johnharris@outlook.com ,085713730097,814 Sunset Blvd ,New York,2023-11-05,08/07/2023,Smart Watch,3,Gadgets,Rp 6.839.094
+CUST-100010,Emily Smith,31,emilysmith@yahoo,+1-2669081363,142 Sunset Blvd ,Houston,05-13-2025,2027/03/31,Monitor, 3,electronics,4166.06
+CUST-100011,JOHN ANDERSON,21,johnanderson@yahoo, 72056593319,195 Elm Street,nyc,12-14-2024,06-01-2027,Laptop,1,,8141.86
+CUST-100012,Sarah Taylor,32,sarahtaylor@outlook.com , 35625140065,Apt 23,Houston,19/10/2022,2024/07/08,Laptop,5,Tech,-401.28
+CUST-100013,anna thomas,64,annathomas@gmail.com,083936302368,832 Sunset Blvd ,LA,29/10/2024,12/26/2025,Mouse,4,,5565.18
+CUST-100014,EMILY SMITH,60, emilysmith@mail.com,321100467,181 Sunset Blvd ,New York,2024-01-09,2023/11/06,Mouse, 2,electronics,-96.94
+CUST-100015,Emily White,75,emilywhite@outlook.com , 80927923647,Apt 8,LA,28/06/2025,13-12-2027,Smart Watch,1,Tech,-193.08
+CUST-100016,SARAH ANDERSON,59,sarahanderson@outlook.com ,912311724,741 Main St,nyc,2022-10-08,2025/03/14,Mouse, 2,Home Tech,1805.55
+CUST-100017,Linda Johnson,57, lindajohnson@mail.com,866780070,644 Main St,Los Angeles,2020-02-16,21-09-2021,Laptop, 1,Home Tech,-16.47
+CUST-100018,Sarah Brown,74,sarahbrowngmail.com,+1-1237403811,Apt 6,Chcago,29/03/2018,2020/09/18,,2,electronics,-411.03
+CUST-100019,John Harris,72, johnharris@mail.com, 90949875487,522 Sunset Blvd ,Chicago,2024-07-04,27-03-2025,Tablet,4,Tech,-396.06
+CUST-100020,Sarah White,28,sarahwhitegmail.com,089185818411,Apt 30,nyc,05/01/2024,2024/11/11,Phone, 3,Home Tech,Rp 7.386.581
+CUST-100021,Sarah Jackson,22,sarahjacksongmail.com, 64067988924,Apt 8,LA,2022-03-31,02/14/2024,Headphones, 1,Electronics,-256.45
+CUST-100022,Michael Thomas,70,michaelthomas@outlook.com ,+1-2366884382,Apt 32,Chcago,2023-10-18,2025/12/22,Monitor,3,Gadgets,1754.04
+CUST-100023,John Harris,24,johnharrisgmail.com, 61641320001,Apt 31,nyc,19/02/2020,2021/01/10,Keyboard, 2,Electronics,Rp 8.074.538
+CUST-100024,CHRIS JOHNSON,65,chrisjohnson@gmail.com, 41289830583,279 Main St,New York,23/05/2018,02-12-2019,Laptop,4,Electronics,Rp 6.578.962
+CUST-100025,Sarah Anderson,23,sarahanderson@gmail.com, 90924191809,684 Sunset Blvd ,Houston,04/08/2021,2021/12/17,Camera,2,,1490.45
+CUST-100026,EMILY MARTIN,41,emilymartingmail.com,087855328467,493 Main St,Houston,2023-05-26,11/17/2024,Tablet, 1,Gadgets,Rp 8.525.966
+CUST-100027,david martin,49,davidmartin@outlook.com ,083938844540,118 Sunset Blvd ,Phoenix,2023-08-17,2024/09/23,Camera,1,Gadgets,Rp 7.105.954
+CUST-100028,Chris Thomas,29,christhomas@outlook.com , 04401444976,Apt 44,LA,26/11/2021,2024/06/23,Monitor, 3,Gadgets,-196.74
+CUST-100029,Sarah White,54,sarahwhite@gmail.com,+1-2973820520,137 Sunset Blvd , Houston ,05-30-2023,2023/11/01,Smart Watch, 2,Gadgets,-113.18
+CUST-100030,Chris Smith,43, chrissmith@mail.com,+1-9124872405,536 Sunset Blvd ,LA,2025-06-17,07-11-2027,Monitor,1,Tech,Rp 9.153.070
+CUST-100031,Sarah Martin,50,sarahmartin@yahoo,+1-7390370382,890 Elm Street,Phoenix,10-22-2023,29-05-2025,Tablet, 3,ELECTRONICS,-260.73
+CUST-100032,Anna Brown,28,annabrowngmail.com, 08953097825,793 Main St,New York,02-19-2025,06-03-2025,Tablet,2,,Rp 2.007.567
+CUST-100033,ANNA THOMAS,27, annathomas@mail.com,080406739941,Apt 36,Phoenix,24/07/2021,2023/11/11,Headphones,3,Electronics,Rp 6.075.556
+CUST-100034,Robert Jackson,28,robertjackson@gmail.com,675291628,Apt 50,New York,2018-07-24,07/09/2019,Monitor,3,Electronics,Rp 6.472.753
+CUST-100035,Sarah Anderson,45,sarahanderson@outlook.com ,+1-3900255707,Apt 42,Chcago,02/01/2024,2023/11/06,Laptop, 3,,3254.48
+CUST-100036,michael thomas,67, michaelthomas@mail.com,979632245,801 Main St,New York,06-20-2021,20-04-2022,Camera, 3,Gadgets,2518.35
+CUST-100037,CHRIS SMITH,22,chrissmith@gmail.com,+1-2294186997,439 Elm Street,LA,26/09/2025,13-06-2027,Phone, 1,Gadgets,-386.34
+CUST-100038,ROBERT BROWN,58,robertbrowngmail.com,+1-4128871571,629 Main St,Chcago,07-24-2021,08/26/2021,Smart Watch, 1,,Rp 1.302.160
+CUST-100039,Jane Smith,22,janesmith@gmail.com,680507513,Apt 48,Phoenix,2019-08-19,01/12/2022,Phone,5,Electronics,5776.19
+CUST-100040,Linda Smith,36,lindasmithgmail.com,+1-3942884501,Apt 32,Chicago,05-12-2024,2024/11/17,Tablet,5,Gadgets,5846.6
+CUST-100041,John White,31,johnwhite@outlook.com ,+1-8530842215,850 Sunset Blvd ,New York,2022-04-06,30-11-2024,Laptop,1,ELECTRONICS,6514.15
+CUST-100042,john taylor,27,johntaylorgmail.com,163680968,857 Main St,New York,06/03/2021,07/01/2021,Smart Watch,1,ELECTRONICS,-412.55
+CUST-100043,DAVID THOMAS,35,davidthomas@outlook.com ,627762626,Apt 4,Phoenix,2022-08-08,04/27/2025,, 2,Gadgets,3865.44
+CUST-100044,CHRIS JOHNSON,26, chrisjohnson@mail.com,278313295,93 Main St,LA,2023-02-23,04-04-2023,Headphones,4,,-87.18
+CUST-100045,David Martin,68,davidmartin@outlook.com ,+1-2625366350,83 Sunset Blvd ,LA,21/10/2018,31-05-2021,,3,electronics,-55.76
+CUST-100046,SARAH WHITE,66,sarahwhitegmail.com, 44692525191,Apt 12,Chcago,2025-05-13,04-11-2027,Headphones,5,ELECTRONICS,3315.32
+CUST-100047,EMILY JOHNSON,54,emilyjohnson@gmail.com,570172472,663 Main St,New York,07/04/2022,2023/07/16,Tablet,1,Tech,7629.52
+CUST-100048,JOHN WHITE,44, johnwhite@mail.com, 97703100106,110 Elm Street,New York,2018-01-02,2018/02/08,Laptop,4,ELECTRONICS,Rp 7.619.234
+CUST-100049,Sarah Taylor,50,sarahtaylorgmail.com, 29675009382,629 Elm Street,Phoenix,28/01/2024,05-08-2026,Tablet,3,electronics,-238.47
+CUST-100050,David Jackson,34,davidjacksongmail.com,+1-4199049325,750 Sunset Blvd ,Chcago,2020-10-06,01/19/2021,Tablet, 1,Gadgets,7732.6
+CUST-100051,Robert Anderson,51,robertandersongmail.com,257896085,Apt 9,Phoenix,07/04/2023,02/28/2024,Monitor,5,ELECTRONICS,-336.71
+CUST-100052,Sarah Jackson,44,sarahjackson@gmail.com, 39141725594,535 Elm Street,LA,2019-08-29,2020/07/15,Camera, 2,Home Tech,Rp 1.728.805
+CUST-100053,SARAH WHITE,24,sarahwhitegmail.com,+1-9217775997,Apt 45,Los Angeles,06-19-2018,11/07/2018,Smart Watch,2,,4284.35
+CUST-100054,Emily Harris,31,emilyharris@gmail.com,083927779246,130 Elm Street,Los Angeles,27/02/2025,06-09-2026,Mouse,1,Gadgets,Rp 6.599.722
+CUST-100055,anna brown,47,annabrown@yahoo,083105511363,Apt 18,nyc,2019-07-21,26-04-2021,Mouse, 1,ELECTRONICS,-401.8
+CUST-100056,jane anderson,25,janeandersongmail.com,762322534,684 Elm Street,Los Angeles,08/04/2023,09/25/2024,Mouse,3,Electronics,7134.95
+CUST-100057,Robert Harris,44,robertharris@outlook.com ,762830400,474 Elm Street, Houston ,15/07/2020,2022/09/22,Mouse,3,ELECTRONICS,2579.62
+CUST-100058,Robert Taylor,70, roberttaylor@mail.com,738717593,Apt 50,Los Angeles,16/09/2020,02/04/2022,Mouse,5,electronics,Rp 4.167.178
+CUST-100059,DAVID SMITH,45, davidsmith@mail.com,055349225,420 Main St,Houston,02-03-2024,01/27/2025,Laptop,1,Gadgets,6555.5
+CUST-100060,David Brown,53,davidbrown@yahoo,+1-8973411920,372 Main St, Houston ,2025-02-16,03/16/2027,Camera,2,electronics,-120.06
+CUST-100061,Jane Brown,65,janebrowngmail.com, 25959281733,491 Sunset Blvd ,Los Angeles,03/04/2019,01/12/2020,Smart Watch,2,Home Tech,-331.99
+CUST-100062,LINDA SMITH,29,lindasmithgmail.com,+1-3983451936,Apt 39,New York,05-13-2023,22-11-2025,Laptop,5,Electronics,Rp 2.111.424
+CUST-100063,Robert Anderson,74,robertanderson@gmail.com,088621956151,512 Sunset Blvd ,New York,09-11-2024,2024/10/31,Mouse,4,Electronics,1053.3
+CUST-100064,Michael Thomas,27,michaelthomas@yahoo, 15435546496,118 Elm Street,Los Angeles,03-20-2018,05-03-2020,Camera,5,Tech,Rp 7.679.823
+CUST-100065,Emily Smith,67,emilysmith@gmail.com, 09639352976,448 Elm Street, Houston ,06-22-2021,10/15/2022,Phone, 1,,-372.86
+CUST-100066,John Martin,45,johnmartin@outlook.com , 84410899154,833 Sunset Blvd ,Houston,07/01/2019,08/16/2020,Mouse,3,Electronics,5908.52
+CUST-100067,JOHN TAYLOR,66,johntaylor@gmail.com,777937264,54 Main St,LA,2025-09-25,2028/06/01,,4,,7360.31
+CUST-100068,JOHN TAYLOR,68,johntaylorgmail.com,470625394,Apt 14,Chcago,07/08/2023,09-12-2025,Camera,3,Tech,-357.46
+CUST-100069,Jane Smith,66, janesmith@mail.com,+1-4539400379,Apt 7,Chcago,07-07-2020,09/07/2022,Camera,2,Tech,7073.98
+CUST-100070,Jane Taylor,47,janetaylorgmail.com, 36580135495,Apt 16,Chicago,2019-05-06,28-09-2020,Keyboard, 1,Tech,-107.98
+CUST-100071,Sarah Smith,69, sarahsmith@mail.com,+1-1187939129,Apt 25,Phoenix,2023-06-11,2024/09/14,,3,ELECTRONICS,Rp 8.389.100
+CUST-100072,Sarah Jackson,37,sarahjackson@outlook.com , 55728940577,690 Elm Street,Los Angeles,2023-06-05,2025/08/04,Tablet,2,Gadgets,-231.67
+CUST-100073,Anna Martin,71, annamartin@mail.com,431914793,204 Elm Street,Chicago,18/09/2019,25-03-2020,Laptop,5,Electronics,3658.12
+CUST-100074,JANE BROWN,43,janebrowngmail.com,083648866487,90 Sunset Blvd , Houston ,03/01/2019,08/24/2020,Laptop,3,Gadgets,Rp 9.901.049
+CUST-100075,MICHAEL JACKSON,64,michaeljackson@gmail.com,084807375661,862 Sunset Blvd ,Phoenix,04-03-2021,2022/11/15,,4,Gadgets,4162.43
+CUST-100076,David Brown,62,davidbrowngmail.com, 20025634872,406 Main St,LA,2023-03-23,12/26/2022,Keyboard,4,Home Tech,Rp 3.800.742
+CUST-100077,David Martin,60,davidmartin@yahoo,083540836405,503 Main St,Chicago,06-28-2021,01/27/2022,Smart Watch,5,electronics,1730.64
+CUST-100078,robert martin,35, robertmartin@mail.com,085997493329,42 Main St,Los Angeles,02-29-2020,30-07-2021,Smart Watch,2,,Rp 6.753.075
+CUST-100079,Emily Harris,71,emilyharris@outlook.com ,088607694458,349 Main St,Chcago,2025-08-29,2026/02/11,Headphones,1,ELECTRONICS,1933.38
+CUST-100080,JANE WHITE,55,janewhite@outlook.com ,531958767,Apt 36,Chcago,07-13-2019,2022/01/29,Laptop,4,Tech,4922.95
+CUST-100081,Michael Jackson,32, michaeljackson@mail.com, 53880097980,197 Sunset Blvd ,nyc,2023-03-14,05/06/2025,Keyboard, 2,ELECTRONICS,Rp 7.424.092
+CUST-100082,Robert Jackson,30,robertjackson@outlook.com ,088121692107,Apt 4,Chicago,11-07-2021,11/21/2023,Keyboard,2,,-14.57
+CUST-100083,Linda Martin,49, lindamartin@mail.com, 40271422882,296 Elm Street,LA,04/03/2022,11/03/2022,Laptop,3,Gadgets,2654.27
+CUST-100084,Michael Smith,55,michaelsmith@outlook.com ,+1-7517761411,208 Main St,nyc,2022-11-22,05/30/2025,Keyboard,4,Home Tech,-344.8
+CUST-100085,Robert Brown,31,robertbrown@outlook.com , 67241661531,495 Main St,Phoenix,09-04-2021,01/16/2023,Tablet,1,Gadgets,354.47
+CUST-100086,John Thomas,23, johnthomas@mail.com,144139017,817 Elm Street,New York,2023-02-10,2024/03/30,Tablet, 2,Tech,1914.61
+CUST-100087,David Harris,42,davidharrisgmail.com,080309823689,995 Main St,Phoenix,2018-12-31,2019/08/18,Smart Watch,4,,6583.16
+CUST-100088,Sarah Anderson,64,sarahanderson@gmail.com,083367152904,366 Elm Street,Los Angeles,08-16-2025,04/22/2027,Headphones,4,ELECTRONICS,306.25
+CUST-100089,Michael Taylor,31, michaeltaylor@mail.com,085453212021,Apt 23,Phoenix,2025-05-08,21-01-2027,,2,Electronics,Rp 9.915.031
+CUST-100090,linda white,22, lindawhite@mail.com,082719244988,803 Sunset Blvd ,Chicago,21/09/2025,21-10-2027,Tablet,5,Tech,-268.69
+CUST-100091,Anna Johnson,52,annajohnsongmail.com,690577618,688 Main St,nyc,2024-11-10,2026/12/14,Phone,2,ELECTRONICS,6334.6
+CUST-100092,Sarah Johnson,72,sarahjohnsongmail.com,+1-7531242746,193 Main St,LA,21/02/2019,03/07/2021,Phone, 2,electronics,Rp 9.513.285
+CUST-100093,Robert Harris,34,robertharrisgmail.com,+1-0772378299,806 Main St,Los Angeles,06-02-2021,14-10-2021,Smart Watch,5,Home Tech,-412.7
+CUST-100094,Robert Harris,74,robertharris@gmail.com,+1-7690459860,2 Elm Street,Los Angeles,19/04/2018,12-05-2020,Monitor,4,,6215.65
+CUST-100095,JOHN MARTIN,65,johnmartin@gmail.com,107912006,655 Sunset Blvd ,Los Angeles,2020-07-06,08/16/2021,,3,Gadgets,-177.33
+CUST-100096,SARAH WHITE,35,sarahwhite@outlook.com ,084485795497,493 Elm Street,nyc,01-25-2021,2023/03/07,Tablet,2,Gadgets,1736.43
+CUST-100097,John Brown,34,johnbrown@gmail.com, 03242415952,260 Sunset Blvd ,LA,06/03/2018,20-03-2020,Mouse,1,ELECTRONICS,7619.28
+CUST-100098,Robert Harris,70,robertharris@gmail.com,+1-1984471410,357 Sunset Blvd , Houston ,09-12-2024,10-09-2024,,1,ELECTRONICS,6341.7
+CUST-100099,DAVID TAYLOR,52, davidtaylor@mail.com,+1-3811389526,Apt 4,Chicago,12-07-2023,09-10-2024,Keyboard, 1,Tech,Rp 3.276.833
+CUST-100100,David Martin,37,davidmartin@gmail.com,081861517632,483 Sunset Blvd ,New York,2022-12-03,2024/10/03,Tablet,4,Tech,9116.69
+CUST-100101,SARAH ANDERSON,67,sarahandersongmail.com, 42109817833,643 Sunset Blvd ,Houston,03-04-2020,06/29/2021,,4,Electronics,-364.34
+CUST-100102,ANNA TAYLOR,57,annataylor@yahoo, 97363942160,133 Sunset Blvd ,Phoenix,2018-12-20,2021/07/04,Phone, 1,Gadgets,Rp 7.701.594
+CUST-100103,Robert White,39,robertwhite@outlook.com ,+1-6758002735,194 Elm Street,Houston,2022-02-14,12/28/2023,Keyboard,2,ELECTRONICS,3485.68
+CUST-100104,David Smith,75,davidsmith@yahoo,085541265383,Apt 13,nyc,2019-01-15,09-08-2020,Monitor,5,Electronics,279.98
+CUST-100105,Linda Smith,34,lindasmith@outlook.com ,456981507,789 Main St,LA,05-12-2024,2025/05/11,Laptop,4,ELECTRONICS,3447.14
+CUST-100106,Emily Anderson,39,emilyandersongmail.com,080888883254,356 Sunset Blvd ,nyc,01-19-2020,2021/01/22,Headphones,1,Tech,8096.81
+CUST-100107,JANE ANDERSON,57,janeanderson@outlook.com ,+1-8012893016,83 Sunset Blvd ,nyc,10/06/2025,07/16/2025,Headphones, 2,,9189.0
+CUST-100108,LINDA HARRIS,48, lindaharris@mail.com,081772503264,897 Main St,New York,06-08-2025,10/01/2027,Camera, 2,Electronics,3371.72
+CUST-100109,chris anderson,26,chrisanderson@outlook.com ,082583171074,542 Elm Street,Chicago,2025-10-14,03/24/2027,Monitor,4,Home Tech,-27.85
+CUST-100110,ROBERT JACKSON,69, robertjackson@mail.com, 87590073020,697 Main St,New York,2022-12-17,05/30/2024,Monitor, 3,Tech,6216.28
+CUST-100111,ANNA JOHNSON,22,annajohnsongmail.com,+1-7940567864,794 Main St,Houston,04/05/2019,01-05-2021,Phone,5,electronics,3887.84
+CUST-100112,Anna Anderson,43,annaandersongmail.com,+1-9411829860,634 Main St, Houston ,27/04/2022,04/28/2023,, 2,electronics,-367.09
+CUST-100113,Anna Thomas,65,annathomas@yahoo,625779081,821 Main St,New York,2024-11-09,2027/02/10,Keyboard,5,Tech,Rp 4.793.962
+CUST-100114,Sarah Taylor,71,sarahtaylorgmail.com, 74810854712,Apt 14,Phoenix,09-23-2019,10/18/2019,Tablet, 3,,-392.58
+CUST-100115,Emily Martin,58, emilymartin@mail.com,082641684805,757 Main St,nyc,13/02/2019,02/16/2019,Smart Watch,4,ELECTRONICS,-441.59
+CUST-100116,Sarah Martin,66, sarahmartin@mail.com,088632494791,518 Main St,LA,2022-02-01,21-05-2024,Camera, 3,Home Tech,1602.04
+CUST-100117,Jane Jackson,25,janejacksongmail.com,085120735236,491 Sunset Blvd ,Chicago,2018-07-15,25-02-2021,Laptop,3,ELECTRONICS,7256.35
+CUST-100118,Sarah Brown,41,sarahbrown@gmail.com,083798068570,770 Elm Street,Houston,2022-03-06,31-10-2024,,5,Electronics,6720.16
+CUST-100119,Emily Taylor,24,emilytaylor@yahoo, 24011311844,306 Main St, Houston ,24/07/2023,01/23/2024,Mouse,3,ELECTRONICS,Rp 8.692.132
+CUST-100120,Jane Harris,24,janeharris@outlook.com ,380010646,640 Sunset Blvd ,New York,2024-10-28,2026/04/25,Laptop, 2,Gadgets,890.46
+CUST-100121,Anna Smith,32,annasmith@gmail.com, 44303539835,Apt 40,Phoenix,06-24-2024,09/12/2024,,1,Gadgets,-128.75
+CUST-100122,emily white,52,emilywhite@outlook.com ,+1-6679778254,Apt 32,Chicago,2022-12-28,2025/09/12,Laptop, 1,ELECTRONICS,979.02
+CUST-100123,Robert Anderson,27,robertanderson@yahoo,995106652,596 Main St,Houston,22/12/2022,07/22/2023,, 2,Home Tech,2642.72
+CUST-100124,robert taylor,61,roberttaylorgmail.com,086356554901,404 Elm Street,Houston,06-21-2019,30-04-2020,Laptop,2,Gadgets,-395.01
+CUST-100125,Sarah Taylor,69,sarahtaylor@gmail.com,+1-6616054750,820 Elm Street,Houston,12-09-2020,2022/12/12,Phone, 1,Tech,2675.72
+CUST-100126,David Smith,70,davidsmith@outlook.com ,083688008645,405 Elm Street,Los Angeles,15/03/2022,03-09-2023,Camera, 3,electronics,5615.04
+CUST-100127,Chris White,74, chriswhite@mail.com,397001621,Apt 11,Phoenix,04-10-2018,10/18/2020,, 3,Home Tech,-320.45
+CUST-100128,John Brown,58,johnbrown@yahoo,656767884,Apt 33,Houston,14/11/2021,2023/09/29,Laptop,2,ELECTRONICS,9367.13
+CUST-100129,Chris Martin,38,chrismartin@gmail.com,932649065,Apt 3,Chicago,2024-08-27,06/05/2024,Headphones,4,electronics,6201.28
+CUST-100130,CHRIS JOHNSON,53,chrisjohnson@outlook.com ,087643584063,603 Elm Street,New York,03-01-2022,2023/10/27,Smart Watch, 3,ELECTRONICS,6231.23
+CUST-100131,john thomas,44,johnthomas@gmail.com,+1-1890785321,167 Sunset Blvd , Houston ,20/06/2021,02/22/2023,, 2,electronics,-35.73
+CUST-100132,JANE BROWN,46, janebrown@mail.com, 35508923805,288 Sunset Blvd ,Phoenix,20/04/2020,2022/05/01,Tablet,2,Tech,6014.76
+CUST-100133,ANNA SMITH,71, annasmith@mail.com, 41880050084,Apt 31,Chicago,14/03/2018,17-05-2020,Keyboard, 2,ELECTRONICS,3657.25
+CUST-100134,John Johnson,26,johnjohnsongmail.com,639749317,736 Main St,Chicago,05/07/2020,02/06/2021,,3,electronics,2173.57
+CUST-100135,JANE TAYLOR,38,janetaylor@outlook.com ,082782276298,402 Main St,LA,16/05/2024,2026/11/25,Headphones, 2,Gadgets,-132.37
+CUST-100136,Robert Thomas,29,robertthomasgmail.com,089683166431,208 Elm Street,LA,2022-09-13,03/09/2023,Keyboard, 1,,7705.96
+CUST-100137,Anna Smith,47,annasmithgmail.com,080477691103,67 Elm Street,LA,2018-01-21,07-06-2020,Mouse,3,ELECTRONICS,4216.92
+CUST-100138,Linda Jackson,33,lindajackson@outlook.com ,085611243755,911 Sunset Blvd ,Los Angeles,08-07-2025,29-06-2026,Tablet, 2,,-87.82
+CUST-100139,Emily Anderson,51, emilyanderson@mail.com,081054613712,962 Elm Street,nyc,10-13-2020,2022/08/31,Mouse, 3,Gadgets,5886.01
+CUST-100140,CHRIS TAYLOR,63, christaylor@mail.com,089555314931,Apt 4,LA,06-25-2024,15-10-2025,Camera, 3,Tech,5653.22
+CUST-100141,jane smith,28,janesmith@outlook.com ,+1-9283982499,655 Elm Street,nyc,05-26-2018,2018/12/23,Monitor,5,electronics,8573.05
+CUST-100142,EMILY JOHNSON,35, emilyjohnson@mail.com,+1-0378970361,797 Sunset Blvd ,Chcago,03-04-2019,04/30/2020,Mouse,4,Electronics,-170.69
+CUST-100143,David Smith,39,davidsmith@gmail.com,236822090,506 Main St,New York,2018-11-29,12/31/2018,Headphones,4,electronics,874.47
+CUST-100144,Chris Johnson,51,chrisjohnson@gmail.com, 19268576126,188 Sunset Blvd ,LA,2021-07-10,2022/12/25,Keyboard,4,electronics,Rp 9.881.532
+CUST-100145,Emily Harris,36,emilyharris@yahoo,+1-3546741310,368 Sunset Blvd ,Chicago,12-31-2025,15-08-2026,Laptop,4,ELECTRONICS,-497.92
+CUST-100146,ROBERT THOMAS,49,robertthomas@yahoo, 73606665616,384 Sunset Blvd ,Chcago,2019-05-11,05/30/2020,, 2,Electronics,Rp 3.129.027
+CUST-100147,Linda Thomas,68,lindathomas@outlook.com ,+1-3461745938,977 Elm Street,New York,2023-12-27,03/09/2025,Laptop,4,,Rp 3.944.350
+CUST-100148,LINDA JOHNSON,41, lindajohnson@mail.com, 52121509357,410 Sunset Blvd ,Chcago,02-18-2019,2021/01/21,Phone,3,Gadgets,Rp 9.917.814
+CUST-100149,CHRIS THOMAS,55,christhomas@outlook.com ,086236319083,906 Main St,Chcago,05/06/2024,13-03-2024,Smart Watch, 2,,-388.46
+CUST-100150,David Taylor,25,davidtaylorgmail.com,745683353,301 Main St,LA,01-20-2020,2022/09/08,,4,ELECTRONICS,4889.21
+CUST-100151,David Smith,58,davidsmithgmail.com,+1-4409173240,85 Main St,New York,2018-05-19,11/04/2019,Headphones,1,Gadgets,Rp 9.462.841
+CUST-100152,john thomas,66,johnthomas@yahoo,132502831,Apt 23,Phoenix,2022-08-12,20-05-2023,Laptop, 3,ELECTRONICS,-294.61
+CUST-100153,ROBERT JOHNSON,53,robertjohnson@outlook.com ,086634560017,Apt 26,Houston,03/02/2019,08-04-2020,Camera, 3,Home Tech,-173.17
+CUST-100154,Jane Smith,47,janesmithgmail.com, 98407160501,381 Elm Street,LA,16/05/2023,09/21/2025,Camera,3,,Rp 6.119.262
+CUST-100155,Chris Smith,54,chrissmith@outlook.com ,+1-6799576031,514 Elm Street,nyc,11-28-2025,11/15/2027,,2,Home Tech,Rp 6.458.738
+CUST-100156,Linda Smith,41,lindasmith@outlook.com , 35931459422,517 Sunset Blvd ,nyc,25/04/2023,04-09-2024,Laptop,3,Home Tech,5917.91
+CUST-100157,Sarah White,71, sarahwhite@mail.com,088152785054,118 Elm Street,Chcago,2022-01-14,04/25/2024,Mouse, 2,Tech,Rp 8.044.006
+CUST-100158,Chris White,54,chriswhitegmail.com,+1-9146279475,756 Sunset Blvd ,Phoenix,08/03/2018,2020/05/23,Smart Watch, 3,Home Tech,588.99
+CUST-100159,Sarah Harris,67,sarahharrisgmail.com,+1-1816105135,922 Elm Street,Chicago,10-08-2024,08-03-2027,Smart Watch,3,Home Tech,7159.57
+CUST-100160,Robert Johnson,64, robertjohnson@mail.com,+1-6885307630,837 Main St,Los Angeles,2024-06-30,2024/12/18,Tablet,3,Tech,6099.92
+CUST-100161,DAVID TAYLOR,33, davidtaylor@mail.com,085621706196,462 Main St,LA,31/08/2021,07/20/2023,Headphones,2,electronics,Rp 2.000.895
+CUST-100162,emily white,54,emilywhite@outlook.com ,450126357,134 Sunset Blvd ,New York,26/02/2025,25-11-2026,Headphones, 1,,3596.19
+CUST-100163,Anna Jackson,61,annajackson@gmail.com,+1-4022207685,233 Main St,Los Angeles,26/05/2019,2019/09/09,Camera, 3,Electronics,-489.6
+CUST-100164,Sarah Martin,43, sarahmartin@mail.com,082008554264,2 Sunset Blvd ,Los Angeles,06-30-2024,24-08-2026,Phone,5,Home Tech,-152.52
+CUST-100165,Jane Jackson,44, janejackson@mail.com,+1-3830766907,989 Main St,Chicago,01-19-2018,09-09-2020,Smart Watch,3,electronics,Rp 3.837.084
+CUST-100166,John Thomas,35,johnthomas@yahoo,+1-0168745233,920 Main St,New York,2019-02-27,2020/05/24,Phone,3,Electronics,Rp 6.137.423
+CUST-100167,EMILY JACKSON,50, emilyjackson@mail.com,084145632096,113 Elm Street,Houston,2019-08-04,2021/07/19,Monitor,2,Home Tech,2321.3
+CUST-100168,DAVID JOHNSON,49,davidjohnson@outlook.com ,085594058865,Apt 34,Chicago,2024-06-25,2025/03/20,Smart Watch,5,Home Tech,-238.7
+CUST-100169,Emily Johnson,24,emilyjohnson@gmail.com, 62956961600,351 Main St,LA,08/03/2022,09-12-2021,Phone,2,Tech,-250.84
+CUST-100170,SARAH TAYLOR,64,sarahtaylor@outlook.com ,075246631,526 Main St,LA,2022-11-19,10-01-2024,Smart Watch,1,Gadgets,6315.11
+CUST-100171,CHRIS JACKSON,51,chrisjackson@yahoo, 94158119964,Apt 45, Houston ,03/10/2025,27-10-2027,Smart Watch,5,ELECTRONICS,6902.84
+CUST-100172,David Jackson,71, davidjackson@mail.com, 40754924648,Apt 40,Houston,08/06/2019,19-05-2020,,5,Electronics,Rp 5.907.784
+CUST-100173,John White,43,johnwhite@gmail.com,+1-1271945665,362 Elm Street,Phoenix,2021-08-28,07-06-2023,Phone, 2,ELECTRONICS,-322.31
+CUST-100174,Sarah Anderson,29, sarahanderson@mail.com, 89384155136,Apt 15,LA,10-27-2024,2026/09/16,Phone, 2,Home Tech,7801.17
+CUST-100175,emily brown,56,emilybrown@gmail.com, 70959990875,845 Sunset Blvd ,Phoenix,2023-09-15,10-04-2024,Smart Watch, 2,,Rp 4.516.704
+CUST-100176,sarah smith,53,sarahsmith@outlook.com ,738719396,170 Elm Street,Los Angeles,2019-08-04,26-04-2021,,3,electronics,1432.56
+CUST-100177,Michael Smith,70,michaelsmith@yahoo,088934131457,62 Elm Street,Houston,08-13-2018,12/28/2019,,3,Tech,-180.99
+CUST-100178,linda taylor,27,lindataylorgmail.com, 49303799470,Apt 28,Los Angeles,07-31-2025,05/18/2026,Keyboard, 2,,2776.65
+CUST-100179,MICHAEL JOHNSON,61,michaeljohnsongmail.com, 46539495614,666 Main St,Chicago,09/04/2024,2026/11/05,Phone,1,Electronics,-59.73
+CUST-100180,John Thomas,27,johnthomas@gmail.com,117317675,302 Main St, Houston ,28/03/2018,30-05-2018,Monitor,1,,-327.21
+CUST-100181,David Johnson,40, davidjohnson@mail.com,+1-5232498568,52 Sunset Blvd ,LA,12/09/2025,01/15/2028,Camera,5,Gadgets,-303.46
+CUST-100182,Emily Anderson,68,emilyanderson@outlook.com ,+1-9960123796,670 Sunset Blvd ,Houston,12/03/2025,20-08-2026,Smart Watch,2,Tech,Rp 5.562.617
+CUST-100183,Michael White,26,michaelwhitegmail.com, 92850865247,291 Sunset Blvd ,Phoenix,2023-08-25,2026/04/22,Tablet,1,Home Tech,7850.23
+CUST-100184,Linda White,48,lindawhite@gmail.com,086501222160,928 Sunset Blvd ,LA,03/02/2025,17-11-2024,Laptop,4,Gadgets,Rp 2.327.520
+CUST-100185,David Martin,47,davidmartingmail.com,272137729,432 Sunset Blvd ,Houston,26/09/2024,02/25/2026,Laptop,3,ELECTRONICS,Rp 7.569.329
+CUST-100186,Chris Brown,56,chrisbrown@gmail.com,369629051,514 Main St,Chicago,27/11/2022,2024/10/21,Tablet,5,Home Tech,-464.69
+CUST-100187,Michael Taylor,30,michaeltaylor@gmail.com,190237960,897 Elm Street,New York,09-24-2022,10-07-2024,Mouse,2,Gadgets,213.11
+CUST-100188,Chris Smith,33,chrissmith@gmail.com,+1-0437620485,191 Sunset Blvd ,Chcago,08/03/2018,09-06-2019,Phone,1,ELECTRONICS,2485.51
+CUST-100189,ROBERT ANDERSON,42,robertanderson@outlook.com ,+1-2303096305,5 Elm Street, Houston ,01/03/2018,2020/07/16,Mouse, 2,Tech,3502.16
+CUST-100190,Jane Anderson,45,janeanderson@outlook.com ,987755542,587 Elm Street,LA,07-03-2022,18-03-2023,Tablet, 1,ELECTRONICS,Rp 1.053.510
+CUST-100191,Emily Smith,55,emilysmithgmail.com,071078440,668 Elm Street,Chicago,2018-04-29,27-07-2018,Headphones, 3,Tech,8682.54
+CUST-100192,sarah smith,46,sarahsmith@yahoo,277601402,165 Main St,LA,2023-10-08,2024/04/20,Keyboard,5,ELECTRONICS,884.26
+CUST-100193,John Martin,48,johnmartin@yahoo,+1-0552358557,253 Sunset Blvd ,nyc,23/11/2024,01-01-2025,Tablet,5,ELECTRONICS,-453.89
+CUST-100194,JOHN JACKSON,32,johnjacksongmail.com,788054707,803 Elm Street,Los Angeles,11-06-2022,2024/04/14,Tablet,3,Tech,-251.85
+CUST-100195,Emily Anderson,22, emilyanderson@mail.com,650106492,Apt 43,Houston,08-01-2020,05/26/2020,Monitor, 2,Electronics,3293.44
+CUST-100196,Jane Jackson,28,janejackson@yahoo, 30800841029,521 Main St,Los Angeles,12-24-2023,2025/12/18,Smart Watch,3,,Rp 2.610.190
+CUST-100197,Linda Brown,39,lindabrown@outlook.com ,+1-5508163996,758 Sunset Blvd ,New York,26/02/2020,01/25/2020,Mouse,5,Electronics,2467.65
+CUST-100198,MICHAEL JACKSON,41,michaeljackson@yahoo,478561043,582 Main St,Phoenix,2019-09-23,28-10-2021,Mouse,2,Gadgets,5912.12
+CUST-100199,LINDA MARTIN,34, lindamartin@mail.com,+1-6181391251,455 Sunset Blvd ,Houston,28/09/2018,2020/03/12,Headphones,2,Tech,1208.81
+CUST-100200,Jane Anderson,41, janeanderson@mail.com,809073773,590 Elm Street,New York,05-17-2020,04/24/2021,Phone,5,Electronics,Rp 6.758.403
+CUST-100201,David White,32,davidwhite@gmail.com, 76021218904,Apt 49,Houston,12/03/2019,14-02-2021,Smart Watch,1,Gadgets,Rp 7.737.737
+CUST-100202,Robert Harris,50,robertharris@outlook.com ,080787587980,669 Elm Street,LA,2023-11-25,03/08/2025,Camera,3,electronics,5036.14
+CUST-100203,Linda Anderson,61,lindaandersongmail.com,087318094010,34 Sunset Blvd ,Phoenix,17/05/2023,10/11/2023,Phone, 2,ELECTRONICS,6975.47
+CUST-100204,Emily Jackson,47,emilyjacksongmail.com,206461911,Apt 48,New York,2024-06-12,04/08/2024,Laptop,3,ELECTRONICS,-264.48
+CUST-100205,Linda Smith,49,lindasmith@outlook.com ,273553259,815 Main St, Houston ,2021-07-04,2022/07/29,Laptop,4,ELECTRONICS,Rp 1.309.311
+CUST-100206,Michael Brown,39, michaelbrown@mail.com,088068711461,655 Main St,LA,04/05/2020,2020/08/31,Phone,3,electronics,7704.96
+CUST-100207,Anna Smith,60, annasmith@mail.com, 72657767299,969 Sunset Blvd ,Chicago,2019-08-29,2021/05/04,Monitor, 2,Gadgets,Rp 483.283
+CUST-100208,Chris Brown,30,chrisbrown@yahoo,085111853587,183 Elm Street,Phoenix,2022-02-19,2023/05/24,Headphones,5,Tech,294.16
+CUST-100209,Michael Harris,40, michaelharris@mail.com,086427601217,44 Elm Street,New York,2022-06-24,08/22/2022,Laptop, 1,Tech,3139.97
+CUST-100210,Sarah Taylor,58,sarahtaylor@gmail.com,877891108,793 Sunset Blvd ,Los Angeles,01-30-2025,07/30/2026,Camera,1,Tech,-41.73
+CUST-100211,Anna Taylor,52,annataylor@gmail.com, 01583305325,385 Sunset Blvd ,New York,2022-07-22,2024/07/15,Keyboard,4,,-23.35
+CUST-100212,Anna Johnson,69,annajohnson@outlook.com , 21827911080,453 Main St,Los Angeles,04-17-2019,21-01-2020,,4,Tech,-481.25
+CUST-100213,ANNA SMITH,33, annasmith@mail.com, 94990851838,725 Elm Street,nyc,08-07-2022,2022/06/16,,2,Electronics,4063.02
+CUST-100214,Robert Johnson,35,robertjohnsongmail.com,084019395102,485 Main St, Houston ,2021-10-20,26-09-2021,Tablet,2,ELECTRONICS,6078.19
+CUST-100215,ROBERT WHITE,60,robertwhite@yahoo,+1-4061453435,Apt 1,Los Angeles,03-25-2024,27-03-2026,Camera,1,Electronics,-320.96
+CUST-100216,Anna Brown,48,annabrown@outlook.com ,082105458253,239 Main St,nyc,2022-07-22,26-07-2023,Keyboard, 3,Gadgets,2024.72
+CUST-100217,Linda Johnson,45,lindajohnson@yahoo, 82021668042,Apt 28,nyc,21/11/2024,26-01-2026,Keyboard, 3,ELECTRONICS,5183.78
+CUST-100218,Chris Martin,63,chrismartin@yahoo,+1-0992646756,627 Elm Street,Los Angeles,2020-03-25,12/03/2019,Camera,5,Gadgets,3868.3
+CUST-100219,Chris Smith,49, chrissmith@mail.com,603470234,433 Main St,Houston,07-02-2018,03/12/2021,Headphones,4,Home Tech,Rp 1.474.344
+CUST-100220,Chris Harris,39,chrisharris@gmail.com, 52226814842,13 Elm Street,Los Angeles,02-11-2020,06/07/2021,Mouse,2,electronics,6446.39
+CUST-100221,Michael Smith,51,michaelsmith@outlook.com ,083387390710,362 Main St,Chcago,2021-12-18,14-06-2023,, 2,Gadgets,959.1
+CUST-100222,DAVID BROWN,51,davidbrown@yahoo, 12592918458,931 Main St,Houston,26/04/2025,04-07-2026,Phone,3,electronics,6806.79
+CUST-100223,David Jackson,44,davidjackson@outlook.com ,881255294,446 Main St,Houston,09-25-2024,08-03-2025,Mouse,1,Electronics,Rp 835.586
+CUST-100224,Emily Anderson,47, emilyanderson@mail.com,+1-2689039320,971 Sunset Blvd ,Los Angeles,2024-09-22,04/04/2027,Headphones,1,Gadgets,Rp 8.758.150
+CUST-100225,DAVID WHITE,67,davidwhitegmail.com,+1-7401926488,795 Sunset Blvd ,nyc,12-23-2021,06/09/2023,Phone, 2,Home Tech,-331.81
+CUST-100226,Anna Taylor,38,annataylor@yahoo,181921339,783 Main St,New York,2019-06-06,2021/09/15,Monitor,2,electronics,3199.91
+CUST-100227,Chris White,34,chriswhitegmail.com, 63790929924,430 Sunset Blvd ,Phoenix,12/11/2022,25-05-2023,Laptop,1,,6929.73
+CUST-100228,David Brown,74,davidbrown@yahoo,282384951,669 Main St, Houston ,22/10/2023,02/07/2024,Headphones, 2,Gadgets,2719.82
+CUST-100229,Sarah Harris,44,sarahharris@yahoo,087426988440,194 Main St,nyc,2024-03-05,11/06/2023,Phone, 3,Tech,4793.01
+CUST-100230,Chris Taylor,69,christaylorgmail.com,087780445279,625 Sunset Blvd ,nyc,06-28-2020,23-05-2022,Camera, 2,Gadgets,7784.78
+CUST-100231,Robert White,73,robertwhitegmail.com,401471242,Apt 24,Houston,10-30-2018,13-07-2020,Monitor,2,Home Tech,7831.64
+CUST-100232,John Harris,46,johnharris@outlook.com , 01470445183,33 Sunset Blvd , Houston ,2024-10-05,10/03/2026,Laptop,3,Gadgets,-78.95
+CUST-100233,SARAH HARRIS,62,sarahharrisgmail.com,124598820,459 Main St,LA,2024-07-29,23-07-2026,Tablet,3,Electronics,4467.54
+CUST-100234,John Harris,25,johnharris@gmail.com,915468545,6 Sunset Blvd ,Chcago,03-07-2022,05/13/2022,Tablet,5,Tech,4059.51
+CUST-100235,Robert Johnson,27,robertjohnson@gmail.com,481557648,590 Elm Street,nyc,2025-12-29,25-08-2026,Camera, 1,Tech,3638.78
+CUST-100236,Chris Anderson,58,chrisandersongmail.com,089137100008,651 Main St,nyc,04/05/2023,2023/11/11,Phone,2,electronics,9805.65
+CUST-100237,Anna Harris,33,annaharrisgmail.com,360011795,280 Sunset Blvd ,Los Angeles,08-06-2024,2025/05/12,, 1,Gadgets,8610.27
+CUST-100238,Emily White,50,emilywhitegmail.com,+1-3853221570,446 Sunset Blvd ,Chcago,29/07/2020,09/22/2022,Camera,4,ELECTRONICS,2810.78
+CUST-100239,JOHN ANDERSON,29, johnanderson@mail.com,084231321918,992 Sunset Blvd ,Los Angeles,2022-02-26,11-12-2021,Smart Watch,1,Tech,Rp 3.975.362
+CUST-100240,Jane Brown,75,janebrowngmail.com,+1-0152554885,440 Elm Street,Chcago,13/02/2018,2020/09/25,Phone,2,Home Tech,-260.34
+CUST-100241,Michael Taylor,24, michaeltaylor@mail.com,+1-9971943656,960 Sunset Blvd ,Chicago,12/05/2019,25-03-2020,Camera,4,,Rp 8.832.242
+CUST-100242,Emily Harris,40,emilyharris@outlook.com ,+1-0010844816,319 Main St,Houston,23/10/2024,07-03-2027,Laptop, 2,Tech,-225.69
+CUST-100243,Linda Johnson,62,lindajohnson@yahoo, 56178912366,864 Main St,Los Angeles,11/10/2020,2022/05/15,Camera,3,Home Tech,-12.7
+CUST-100244,Chris Smith,58,chrissmith@yahoo,+1-9169176669,748 Main St,Houston,13/02/2024,08/28/2025,Smart Watch,4,,-179.83
+CUST-100245,LINDA JOHNSON,45,lindajohnson@gmail.com,081736002057,47 Elm Street,Houston,12-16-2022,26-12-2023,Phone,4,,2111.59
+CUST-100246,Linda Johnson,39,lindajohnson@outlook.com ,450034379,468 Elm Street,New York,06/03/2022,2022/11/21,Phone,5,electronics,6878.13
+CUST-100247,Robert White,28,robertwhite@outlook.com ,081700959146,Apt 43,Los Angeles,13/02/2025,2025/06/26,Camera, 3,Tech,-28.46
+CUST-100248,JOHN ANDERSON,37,johnanderson@gmail.com, 04934335147,Apt 29,Chcago,2023-01-24,2024/04/22,Monitor, 1,Home Tech,7381.77
+CUST-100249,John Johnson,64,johnjohnsongmail.com,+1-8812826503,393 Sunset Blvd ,Chicago,03-23-2023,01/19/2025,Mouse,1,,-312.93
+CUST-100250,Robert Brown,62,robertbrown@gmail.com,608019789,Apt 33,Chcago,04-29-2019,10/09/2019,Smart Watch,5,Tech,8165.12
+CUST-100251,CHRIS WHITE,29,chriswhite@yahoo,+1-4105902214,118 Main St,LA,11-12-2025,2026/11/17,Headphones,3,Home Tech,4045.13
+CUST-100252,John Taylor,72,johntaylor@yahoo,087371292049,352 Sunset Blvd ,Phoenix,10-24-2020,03/20/2023,Camera,3,Tech,7657.53
+CUST-100253,Emily Taylor,60,emilytaylor@gmail.com, 82374491254,113 Main St,Chicago,30/01/2021,2021/07/14,Mouse, 2,electronics,6132.72
+CUST-100254,ROBERT SMITH,48,robertsmithgmail.com,+1-1796620933,Apt 37,Phoenix,11-11-2024,04/03/2027,Smart Watch, 1,ELECTRONICS,2047.61
+CUST-100255,Linda Taylor,61,lindataylor@gmail.com,083303403930,523 Main St,Chicago,25/02/2022,10-02-2024,Phone, 2,Electronics,Rp 6.545.747
+CUST-100256,Sarah Smith,26,sarahsmithgmail.com,089993544793,120 Sunset Blvd ,New York,2018-05-29,12-03-2020,Monitor, 2,ELECTRONICS,6499.64
+CUST-100257,emily anderson,24,emilyanderson@outlook.com ,208806557,775 Elm Street,nyc,28/09/2019,2021/07/28,Tablet,1,,Rp 1.867.256
+CUST-100258,sarah smith,25,sarahsmith@outlook.com ,+1-9379271064,620 Sunset Blvd ,New York,04-11-2020,2021/10/21,Camera, 3,Tech,-150.02
+CUST-100259,Emily Brown,44,emilybrowngmail.com,+1-8374305550,535 Main St,LA,09/03/2024,06/29/2026,Monitor,1,Home Tech,-108.01
+CUST-100260,Emily Taylor,57,emilytaylor@gmail.com, 16326640967,457 Elm Street,Chcago,2023-04-21,2024/12/01,Monitor,4,Home Tech,Rp 8.370.562
+CUST-100261,ROBERT WHITE,22, robertwhite@mail.com,+1-1603944121,553 Elm Street,Phoenix,02-22-2024,17-10-2024,Headphones,3,ELECTRONICS,980.19
+CUST-100262,Robert Brown,63,robertbrown@yahoo,086067386010,764 Main St,Los Angeles,07/06/2024,06/14/2024,Camera, 1,Gadgets,1138.99
+CUST-100263,Chris Anderson,59,chrisanderson@yahoo,+1-1434078124,865 Elm Street,LA,17/10/2025,25-08-2025,Keyboard, 3,electronics,-463.86
+CUST-100264,MICHAEL MARTIN,61,michaelmartin@yahoo, 07736222040,873 Main St,nyc,21/07/2023,09/28/2023,Monitor,1,Gadgets,-456.0
+CUST-100265,Chris Thomas,68,christhomas@outlook.com ,+1-6309214628,364 Elm Street,nyc,01/06/2022,2022/05/31,Tablet,3,Gadgets,1462.86
+CUST-100266,emily martin,23,emilymartin@gmail.com,+1-4531814957,878 Main St,LA,12-19-2019,08-04-2022,Tablet,5,Electronics,-318.46
+CUST-100267,Anna Martin,70, annamartin@mail.com,753565498,Apt 11,Los Angeles,19/05/2024,02/05/2027,Monitor, 3,ELECTRONICS,3488.85
+CUST-100268,David Taylor,39, davidtaylor@mail.com,720482560,Apt 3,New York,2023-11-21,29-09-2025,Laptop,5,ELECTRONICS,-41.55
+CUST-100269,Jane Thomas,55,janethomasgmail.com,086682654090,Apt 40,New York,2018-11-26,26-04-2019,Mouse, 2,Gadgets,-401.78
+CUST-100270,Robert Taylor,32,roberttaylor@gmail.com,828832038,112 Main St,Chicago,2024-04-29,2026/04/24,Camera,3,Electronics,-271.92
+CUST-100271,EMILY TAYLOR,42, emilytaylor@mail.com,902870167,656 Sunset Blvd ,LA,13/12/2024,2027/09/09,Camera,2,Gadgets,-340.98
+CUST-100272,MICHAEL THOMAS,35,michaelthomas@yahoo,+1-8494998817,789 Main St,Los Angeles,12/06/2018,12/18/2018,Keyboard,5,Home Tech,Rp 4.030.390
+CUST-100273,Anna Thomas,29,annathomas@outlook.com ,086685098181,846 Sunset Blvd ,Phoenix,09-21-2019,2021/02/22,Smart Watch,1,electronics,Rp 4.279.623
+CUST-100274,Linda Johnson,36,lindajohnson@gmail.com, 32487952985,532 Elm Street,Phoenix,09-19-2018,10/23/2020,Camera,1,Home Tech,-160.45
+CUST-100275,ROBERT MARTIN,26,robertmartin@yahoo,088209614281,Apt 21, Houston ,10-02-2020,07/09/2020,Phone,5,electronics,1978.71
+CUST-100276,anna anderson,75,annaanderson@yahoo,307903985,444 Sunset Blvd ,Los Angeles,29/08/2022,29-07-2022,Tablet, 1,electronics,-70.63
+CUST-100277,Jane Johnson,22,janejohnsongmail.com,085708274809,400 Main St,LA,17/07/2025,07/30/2025,Monitor,2,Gadgets,-480.36
+CUST-100278,DAVID THOMAS,74,davidthomas@yahoo,803691616,Apt 12,New York,16/03/2022,01-05-2024,Keyboard, 1,Home Tech,4378.31
+CUST-100279,DAVID HARRIS,71, davidharris@mail.com, 84237530154,447 Elm Street,LA,01-08-2019,2019/10/12,Keyboard, 3,Electronics,759.47
+CUST-100280,Jane Thomas,60, janethomas@mail.com, 44504411848,Apt 2,New York,03-12-2025,2026/08/13,Phone,3,Tech,Rp 2.647.282
+CUST-100281,David Harris,31,davidharris@gmail.com, 19067474866,650 Sunset Blvd ,New York,05/02/2025,29-07-2026,Camera,1,Tech,2448.81
+CUST-100282,Sarah Martin,45,sarahmartin@gmail.com,843571574,Apt 30,Phoenix,08/10/2018,2019/03/16,Tablet,2,Tech,5641.03
+CUST-100283,Sarah Martin,49,sarahmartingmail.com,+1-1573204165,Apt 31,New York,20/03/2023,04-07-2025,Headphones,1,,-111.01
+CUST-100284,Jane White,63,janewhite@gmail.com,+1-5758985809,806 Elm Street, Houston ,2022-04-03,01-09-2022,Camera, 3,,-97.15
+CUST-100285,John Smith,43,johnsmith@gmail.com,989021141,930 Elm Street,Chcago,04/01/2025,28-07-2027,Headphones,1,ELECTRONICS,Rp 8.282.049
+CUST-100286,John Johnson,44,johnjohnson@yahoo, 95453134890,249 Elm Street,Los Angeles,2022-09-15,2022/05/24,Headphones,2,electronics,7953.05
+CUST-100287,Chris Brown,42, chrisbrown@mail.com,+1-6526105553,193 Sunset Blvd ,Houston,04-29-2025,07-06-2027,, 3,Gadgets,5276.19
+CUST-100288,John Brown,46,johnbrowngmail.com,080653747612,506 Sunset Blvd ,New York,2018-02-18,2020/02/21,Laptop,4,Electronics,7612.07
+CUST-100289,Michael Taylor,62,michaeltaylor@outlook.com ,+1-5925115894,401 Sunset Blvd ,Chicago,16/11/2023,02/26/2024,Tablet, 1,Gadgets,-365.77
+CUST-100290,emily johnson,56,emilyjohnson@gmail.com,083101295570,Apt 41,Chcago,03/11/2023,23-07-2026,Tablet,3,,5888.38
+CUST-100291,Anna Brown,25, annabrown@mail.com,089832281202,485 Main St,nyc,01/04/2023,01/20/2023,Keyboard,4,Electronics,Rp 6.944.709
+CUST-100292,chris white,38, chriswhite@mail.com,088503576572,Apt 3,nyc,08/03/2023,2022/11/13,Keyboard,1,Gadgets,5036.49
+CUST-100293,Sarah Thomas,35,sarahthomas@gmail.com,+1-6483822558,Apt 45,nyc,05-07-2022,2023/10/12,Headphones, 2,,662.18
+CUST-100294,Anna Anderson,68, annaanderson@mail.com,087418042311,Apt 25,Phoenix,11-30-2025,11-08-2028,Tablet, 3,,-141.4
+CUST-100295,Linda Jackson,39, lindajackson@mail.com,340794028,437 Main St, Houston ,16/09/2019,2019/09/25,Keyboard, 2,Gadgets,-223.72
+CUST-100296,Sarah Jackson,34,sarahjackson@yahoo, 31649486761,Apt 24, Houston ,2018-04-21,27-08-2018,Laptop,5,,Rp 2.641.554
+CUST-100297,Anna Taylor,42,annataylor@gmail.com,080114511650,791 Elm Street,Phoenix,08-11-2018,2020/01/12,Phone, 2,Tech,3404.16
+CUST-100298,Sarah Taylor,64, sarahtaylor@mail.com,294304674,47 Elm Street,New York,2021-01-05,06/10/2021,Tablet,1,Electronics,856.04
+CUST-100299,DAVID THOMAS,56, davidthomas@mail.com,344371872,123 Elm Street,LA,11-10-2021,03/05/2023,Keyboard,1,Home Tech,3044.63
+CUST-100300,Robert Taylor,46,roberttaylor@outlook.com ,634066099,892 Sunset Blvd ,Phoenix,03/02/2025,2025/05/03,Keyboard, 2,Electronics,-16.77
+CUST-100301,Michael Harris,54,michaelharris@outlook.com ,345073841,259 Main St,LA,04/07/2025,11/14/2027,Tablet,3,ELECTRONICS,6590.5
+CUST-100302,emily taylor,43,emilytaylor@outlook.com ,+1-9012307473,463 Elm Street,Chicago,02-23-2020,02/19/2020,Mouse,5,electronics,Rp 6.146.850
+CUST-100303,Chris Smith,33,chrissmithgmail.com,354840657,Apt 37,LA,2020-05-05,06/12/2022,Headphones,1,electronics,9769.18
+CUST-100304,ANNA TAYLOR,34, annataylor@mail.com,+1-9266508190,517 Elm Street,Houston,08-18-2018,09/01/2018,Phone,5,electronics,-71.05
+CUST-100305,Emily White,64,emilywhite@gmail.com,084773023403,Apt 12,nyc,2023-01-19,08/23/2024,Monitor, 1,ELECTRONICS,2853.35
+CUST-100306,EMILY THOMAS,57,emilythomas@yahoo, 91096360099,401 Main St,Houston,2025-06-28,03/24/2027,Phone,3,Electronics,-210.59
+CUST-100307,sarah smith,50,sarahsmith@outlook.com , 14961641001,504 Sunset Blvd ,nyc,2019-11-18,02/15/2021,Keyboard,4,,Rp 7.551.119
+CUST-100308,Robert Martin,52,robertmartin@gmail.com, 32355363977,281 Elm Street,Chicago,2023-06-06,2025/01/17,Laptop,4,,-212.61
+CUST-100309,JOHN BROWN,68, johnbrown@mail.com,704228631,56 Sunset Blvd ,Los Angeles,02-05-2025,03/29/2027,,2,ELECTRONICS,1985.92
+CUST-100310,linda smith,21,lindasmithgmail.com, 94520400621,735 Elm Street,Chicago,2021-03-30,10/25/2021,Keyboard, 3,ELECTRONICS,6305.56
+CUST-100311,Chris Harris,25,chrisharrisgmail.com,+1-0225933341,127 Main St,Chcago,2019-10-24,02/26/2020,Headphones,1,Electronics,-77.48
+CUST-100312,john jackson,66,johnjackson@gmail.com, 92946583159,596 Main St,Houston,07/06/2021,03-06-2021,Keyboard,5,Home Tech,Rp 9.628.221
+CUST-100313,John Anderson,25,johnandersongmail.com, 30389905453,968 Main St,LA,14/12/2022,2024/07/30,Keyboard, 3,,4728.06
+CUST-100314,Emily Smith,72,emilysmithgmail.com,+1-5363924947,Apt 46,LA,02-18-2021,04/21/2022,Mouse, 1,Tech,2261.58
+CUST-100315,Chris Johnson,67,chrisjohnson@outlook.com ,086737180360,849 Main St,nyc,2018-04-07,05-12-2019,Monitor, 1,electronics,7902.15
+CUST-100316,jane taylor,35,janetaylor@outlook.com ,084116079223,27 Elm Street,nyc,2024-03-01,07/04/2024,Smart Watch,4,electronics,481.3
+CUST-100317,Jane Smith,64,janesmith@outlook.com , 18109397676,Apt 34,Houston,03-13-2024,2024/08/01,Mouse,1,,-129.1
+CUST-100318,Linda Brown,68,lindabrown@outlook.com ,976845547,177 Main St,New York,17/10/2025,12-11-2025,Keyboard, 1,Electronics,3258.67
+CUST-100319,Sarah Martin,26,sarahmartin@gmail.com,085149062371,927 Sunset Blvd ,Houston,19/05/2025,03/30/2025,Keyboard,5,ELECTRONICS,Rp 1.911.653
+CUST-100320,Linda Thomas,62,lindathomas@yahoo,+1-4457712646,280 Elm Street,Chcago,04-22-2018,04-06-2018,, 1,,554.59
+CUST-100321,Linda Thomas,48,lindathomas@outlook.com , 12892304881,163 Main St,nyc,02-24-2022,2024/10/13,,2,Home Tech,1426.86
+CUST-100322,EMILY HARRIS,42,emilyharris@yahoo,+1-9812055300,Apt 30,LA,22/03/2023,2023/01/18,Mouse,4,Home Tech,6808.82
+CUST-100323,Jane Brown,38,janebrown@outlook.com ,+1-6872329249,670 Main St,Chicago,2020-06-13,03/19/2020,, 1,ELECTRONICS,2351.87
+CUST-100324,JOHN WHITE,39, johnwhite@mail.com,166121715,129 Sunset Blvd ,LA,07/01/2024,30-01-2026,Phone, 3,Gadgets,7233.76
+CUST-100325,Emily Harris,72,emilyharris@outlook.com , 93444696155,577 Elm Street,New York,2021-06-09,19-09-2021,Smart Watch, 2,Tech,Rp 5.202.872
+CUST-100326,EMILY WHITE,69, emilywhite@mail.com,087793365969,383 Elm Street,Los Angeles,01-06-2025,04/06/2026,Keyboard,2,ELECTRONICS,3478.67
+CUST-100327,Jane Harris,68,janeharris@gmail.com,+1-9382883409,754 Elm Street, Houston ,2022-09-08,12-09-2022,Tablet,3,ELECTRONICS,Rp 1.445.056
+CUST-100328,Michael Smith,41,michaelsmith@outlook.com , 66191254644,50 Sunset Blvd ,nyc,04-29-2020,2021/07/26,Tablet, 3,Tech,-182.52
+CUST-100329,Anna White,45,annawhite@gmail.com,+1-4329654798,635 Elm Street,LA,29/11/2022,2025/02/02,, 3,Electronics,7656.83
+CUST-100330,EMILY JACKSON,57,emilyjackson@yahoo, 91603365971,186 Sunset Blvd ,Houston,28/12/2022,2024/05/12,Monitor,3,Gadgets,-62.71
+CUST-100331,John Martin,38,johnmartin@gmail.com,085173753228,264 Elm Street,Los Angeles,2019-05-27,19-08-2019,Monitor,2,Home Tech,2335.89
+CUST-100332,john thomas,52,johnthomas@yahoo,+1-4143649331,Apt 44,Phoenix,25/10/2020,28-02-2021,Mouse, 1,ELECTRONICS,Rp 1.142.875
+CUST-100333,Chris Jackson,33,chrisjacksongmail.com,+1-0749125732,199 Main St,Los Angeles,10-01-2018,09/29/2018,Headphones, 1,,2101.66
+CUST-100334,Emily Jackson,30, emilyjackson@mail.com,338062595,904 Main St,Houston,24/05/2022,2024/04/01,Smart Watch, 2,,-411.14
+CUST-100335,jane jackson,63,janejackson@gmail.com,080429052129,293 Main St,nyc,12/01/2025,2027/08/23,Laptop,2,Home Tech,487.48
+CUST-100336,SARAH MARTIN,26,sarahmartingmail.com,085961507,373 Elm Street, Houston ,27/06/2023,10-10-2023,Smart Watch, 1,Electronics,Rp 679.905
+CUST-100337,Sarah Thomas,61,sarahthomas@outlook.com ,+1-8159932048,180 Sunset Blvd ,Houston,2024-09-19,2024/09/01,Mouse, 2,Tech,-254.03
+CUST-100338,ROBERT THOMAS,52,robertthomas@yahoo,655120282,835 Elm Street,Houston,2025-07-31,2028/02/13,,5,,-254.11
+CUST-100339,Jane Martin,54,janemartin@gmail.com,+1-7708322929,511 Sunset Blvd ,Houston,2023-09-07,2025/10/16,Smart Watch,3,ELECTRONICS,1651.61
+CUST-100340,Sarah Taylor,46,sarahtaylor@outlook.com ,+1-4357555430,Apt 41,New York,2018-05-01,02/02/2020,, 2,Electronics,Rp 1.887.082
+CUST-100341,Jane Smith,47,janesmith@yahoo,+1-0619844127,769 Sunset Blvd ,Houston,07-06-2019,01/11/2021,,4,Tech,-213.92
+CUST-100342,Anna Anderson,30, annaanderson@mail.com,+1-6095571088,Apt 9,Chicago,2022-04-18,2022/10/28,Keyboard, 1,Tech,Rp 2.426.731
+CUST-100343,Jane Thomas,71,janethomasgmail.com,692260077,236 Main St,Los Angeles,07-22-2018,26-10-2019,Mouse,5,Electronics,214.46
+CUST-100344,Michael Harris,28, michaelharris@mail.com,+1-5260257923,972 Elm Street, Houston ,11-08-2018,06/03/2019,Tablet,4,ELECTRONICS,-180.29
+CUST-100345,robert white,66,robertwhite@gmail.com,+1-4652485335,753 Sunset Blvd , Houston ,2018-06-27,2020/02/29,Monitor,2,,Rp 320.377
+CUST-100346,Michael Jackson,42,michaeljackson@gmail.com,+1-6112174112,283 Elm Street,Los Angeles,07-27-2021,02-05-2021,Phone, 2,Tech,1281.2
+CUST-100347,Sarah Anderson,44, sarahanderson@mail.com, 92966738540,Apt 34,Chicago,2023-02-16,2023/03/09,Monitor,1,Gadgets,5426.58
+CUST-100348,John Anderson,25,johnandersongmail.com,+1-5191309599,914 Main St,Houston,2018-01-14,11/20/2017,Smart Watch, 2,,Rp 5.689.059
+CUST-100349,linda taylor,70,lindataylor@gmail.com,954574647,137 Main St,LA,07-12-2019,09/21/2021,Tablet,4,Gadgets,-119.55
+CUST-100350,Linda Taylor,55,lindataylor@yahoo,085356152976,Apt 36,Chcago,03-29-2025,2027/05/13,,4,ELECTRONICS,-425.92
+CUST-100351,DAVID ANDERSON,31,davidanderson@yahoo,+1-5792752853,Apt 41,LA,04/04/2020,03/01/2022,Camera,5,Gadgets,9311.77
+CUST-100352,michael jackson,36,michaeljackson@yahoo,+1-9852195725,129 Main St,Chicago,18/01/2025,09/23/2027,, 3,Home Tech,Rp 9.822.754
+CUST-100353,Jane Martin,58,janemartin@yahoo,085101572159,Apt 50,Chcago,2023-10-06,06/24/2026,Laptop,3,Gadgets,Rp 7.873.794
+CUST-100354,Anna Thomas,56,annathomas@yahoo,953285023,833 Main St,Chcago,21/05/2021,2023/12/19,Tablet,2,Electronics,Rp 6.518.136
+CUST-100355,Michael White,31,michaelwhite@yahoo,081703780207,442 Main St, Houston ,17/11/2019,2020/10/17,Tablet,1,ELECTRONICS,Rp 3.724.009
+CUST-100356,David Smith,69,davidsmithgmail.com,084027322665,385 Main St,Los Angeles,01/11/2024,30-04-2026,Mouse, 2,Gadgets,Rp 1.810.406
+CUST-100357,Chris Harris,61,chrisharrisgmail.com, 49777596510,620 Elm Street,Los Angeles,03-06-2025,07/07/2025,Camera,1,ELECTRONICS,7581.03
+CUST-100358,Michael Brown,23,michaelbrown@outlook.com ,579159258,Apt 20,Houston,08-22-2020,07/22/2022,Smart Watch,5,Electronics,2991.64
+CUST-100359,Emily Harris,40,emilyharris@gmail.com,659340586,786 Sunset Blvd ,LA,2024-08-10,06-01-2027,Mouse,3,,9903.92
+CUST-100360,LINDA JACKSON,38,lindajackson@gmail.com,689018337,728 Sunset Blvd ,nyc,2025-04-05,2027/11/08,Mouse, 2,Tech,6766.42
+CUST-100361,michael harris,65,michaelharris@outlook.com ,082837661781,165 Sunset Blvd , Houston ,06-13-2021,07/22/2022,Camera,5,ELECTRONICS,-255.6
+CUST-100362,MICHAEL THOMAS,40,michaelthomas@gmail.com,089625588217,Apt 9, Houston ,01-14-2019,03/30/2019,Monitor, 3,,Rp 6.458.808
+CUST-100363,Anna White,42,annawhite@outlook.com , 80068501668,212 Sunset Blvd ,Los Angeles,2022-06-11,2024/09/05,,1,Electronics,9949.4
+CUST-100364,David Taylor,72,davidtaylor@outlook.com , 06485680167,832 Elm Street,Chcago,2021-06-15,14-08-2023,Camera,2,Tech,Rp 2.790.651
+CUST-100365,Anna Thomas,46,annathomasgmail.com,+1-8971642474,665 Elm Street,Chcago,09-17-2020,31-07-2020,Camera,3,electronics,2668.71
+CUST-100366,David Thomas,27,davidthomas@yahoo,508717507,Apt 26,Chcago,06/12/2025,12/10/2025,Smart Watch,1,,6388.51
+CUST-100367,John Smith,26, johnsmith@mail.com,080094236224,Apt 12,Los Angeles,07-18-2021,2022/04/11,Monitor, 2,Electronics,Rp 5.875.810
+CUST-100368,LINDA THOMAS,36,lindathomas@gmail.com,935821886,306 Main St,LA,08-02-2018,2018/09/09,Headphones, 3,Tech,Rp 7.957.315
+CUST-100369,Sarah White,59,sarahwhite@yahoo,888829789,Apt 26,Los Angeles,10-08-2021,06/23/2024,Laptop,3,Tech,9387.16
+CUST-100370,Robert Martin,63, robertmartin@mail.com,482685704,Apt 1,New York,09-29-2021,2022/07/11,Keyboard, 3,Electronics,3881.05
+CUST-100371,SARAH MARTIN,61,sarahmartin@yahoo,+1-1473423484,380 Main St,Los Angeles,2022-01-14,14-08-2024,Phone,3,Electronics,7433.15
+CUST-100372,David Brown,50,davidbrown@yahoo, 84003721429,173 Elm Street,Chcago,2021-02-21,03-05-2021,Monitor,5,electronics,Rp 4.683.482
+CUST-100373,Jane Jackson,40,janejackson@yahoo,900957494,402 Sunset Blvd ,Chcago,2022-02-06,2024/06/18,Smart Watch,3,Gadgets,-345.3
+CUST-100374,JOHN JACKSON,28,johnjackson@gmail.com,+1-2780157458,Apt 46,Phoenix,02-13-2023,03-06-2024,Mouse, 2,Gadgets,Rp 2.435.110
+CUST-100375,Michael Thomas,26,michaelthomas@gmail.com,416225632,458 Elm Street,LA,12/09/2022,2025/06/07,Laptop, 3,ELECTRONICS,Rp 4.231.116
+CUST-100376,Emily Jackson,43,emilyjackson@gmail.com,128954758,788 Sunset Blvd ,nyc,2025-04-25,11-05-2026,Phone,1,electronics,3801.44
+CUST-100377,Jane Brown,24,janebrown@gmail.com, 46420512801,114 Sunset Blvd ,New York,2022-10-06,04/13/2024,Mouse, 1,electronics,5771.52
+CUST-100378,LINDA HARRIS,26,lindaharris@gmail.com,+1-7747805638,Apt 44,Chcago,11-07-2020,2022/02/14,Mouse,1,ELECTRONICS,Rp 2.643.203
+CUST-100379,Linda Brown,50,lindabrown@gmail.com,085381067444,446 Main St,Los Angeles,12-10-2024,2027/06/16,Tablet, 2,Electronics,Rp 6.498.794
+CUST-100380,linda anderson,65, lindaanderson@mail.com,+1-6076526067,870 Main St, Houston ,2019-10-15,2020/04/04,Phone, 3,Home Tech,2625.63
+CUST-100381,David Brown,57,davidbrowngmail.com, 31275950213,Apt 40, Houston ,06/03/2023,07/18/2024,Phone, 1,Home Tech,336.5
+CUST-100382,Michael Smith,49,michaelsmith@outlook.com ,347468858,873 Main St,New York,2018-06-08,11/22/2020,Tablet,3,Gadgets,-48.04
+CUST-100383,David Jackson,70,davidjackson@yahoo,083374023614,852 Elm Street,nyc,2021-02-21,18-05-2023,Tablet, 1,Tech,1581.06
+CUST-100384,EMILY JACKSON,34,emilyjackson@outlook.com ,+1-1999377198,Apt 41,Phoenix,11-15-2024,09/17/2025,,2,,7277.37
+CUST-100385,Jane Johnson,46,janejohnson@outlook.com , 72826680476,899 Elm Street,Chcago,01-22-2018,09/18/2020,Keyboard, 2,ELECTRONICS,5409.61
+CUST-100386,Emily Harris,34,emilyharris@gmail.com,+1-6069951049,102 Sunset Blvd ,New York,2024-01-27,2025/02/04,Phone,2,Gadgets,2991.44
+CUST-100387,John Taylor,33,johntaylor@yahoo,080602836984,284 Main St,Chicago,03-28-2019,09/02/2020,Laptop, 1,Gadgets,6581.7
+CUST-100388,Robert Brown,42, robertbrown@mail.com,+1-9751379610,760 Sunset Blvd ,New York,27/12/2018,11-01-2021,Keyboard,5,,-213.18
+CUST-100389,chris thomas,32,christhomas@outlook.com ,521388638,311 Elm Street,Chcago,2023-09-10,2025/05/05,Laptop,5,Home Tech,Rp 8.399.394
+CUST-100390,david anderson,61,davidanderson@gmail.com,+1-8201746980,Apt 30,nyc,11-13-2019,06/19/2020,Keyboard,2,electronics,Rp 5.491.084
+CUST-100391,Sarah White,33,sarahwhite@outlook.com ,+1-2973093383,196 Elm Street,nyc,01-22-2024,2024/02/10,Mouse,5,Gadgets,Rp 6.830.690
+CUST-100392,Emily Thomas,61,emilythomasgmail.com,+1-4769334167,31 Sunset Blvd ,Phoenix,01-25-2019,05/27/2020,Headphones,4,Electronics,1128.91
+CUST-100393,Linda Thomas,45,lindathomas@yahoo,080133227242,505 Main St,Los Angeles,11/02/2025,2026/08/04,Mouse,4,Home Tech,Rp 6.539.477
+CUST-100394,Sarah White,33,sarahwhite@gmail.com,083900073479,528 Sunset Blvd ,Houston,2021-04-24,2023/12/22,Tablet,3,Gadgets,1401.4
+CUST-100395,MICHAEL THOMAS,43,michaelthomas@outlook.com ,082781752948,622 Sunset Blvd ,Los Angeles,12/11/2023,2023/10/29,Headphones,2,electronics,4490.43
+CUST-100396,John Harris,40,johnharrisgmail.com,707583839,886 Sunset Blvd ,Los Angeles,2022-10-24,13-03-2023,Monitor,5,Gadgets,3154.6
+CUST-100397,John Brown,37,johnbrown@yahoo,080531604082,609 Elm Street,Phoenix,2025-01-19,2027/07/22,Headphones,5,ELECTRONICS,3163.66
+CUST-100398,Jane Thomas,75,janethomasgmail.com,527328495,388 Main St,Houston,2019-02-25,29-01-2019,Laptop,4,electronics,-459.65
+CUST-100399,jane johnson,25,janejohnson@gmail.com,+1-0672482080,237 Elm Street,New York,30/03/2018,03-07-2019,Laptop,2,Tech,Rp 4.114.645
+CUST-100400,Emily White,65, emilywhite@mail.com, 00974107051,999 Main St,New York,09/05/2019,14-02-2020,, 2,,-188.28
+CUST-100401,Linda White,37,lindawhite@yahoo, 69259141973,494 Main St,Phoenix,03-15-2021,29-09-2021,Mouse,1,Electronics,7256.18
+CUST-100402,Michael Johnson,48,michaeljohnson@gmail.com,088716098045,858 Sunset Blvd ,Houston,26/04/2023,03-11-2025,Tablet,5,Tech,Rp 1.204.271
+CUST-100403,ROBERT SMITH,57,robertsmithgmail.com,087915558579,266 Main St,New York,04-20-2021,2020/12/23,Phone,5,Gadgets,Rp 2.295.739
+CUST-100404,Anna Taylor,57, annataylor@mail.com,228839137,601 Main St, Houston ,18/09/2024,25-09-2024,Mouse, 2,Electronics,Rp 805.881
+CUST-100405,Robert Harris,71,robertharrisgmail.com,401428315,711 Elm Street,Los Angeles,2024-03-15,08/28/2026,Headphones,1,electronics,Rp 6.276.646
+CUST-100406,SARAH WHITE,32, sarahwhite@mail.com,+1-3899816187,Apt 8,Houston,13/10/2022,16-04-2024,Camera,1,Home Tech,Rp 5.811.901
+CUST-100407,Anna Harris,68,annaharrisgmail.com,+1-3471197515,Apt 2,LA,07-20-2020,17-05-2022,Mouse, 1,electronics,Rp 4.705.772
+CUST-100408,Jane Anderson,71,janeanderson@yahoo,080902743780,106 Sunset Blvd ,nyc,05/04/2022,11/11/2023,Headphones, 3,ELECTRONICS,4744.34
+CUST-100409,David Jackson,24,davidjackson@yahoo,084452058079,194 Elm Street,Chcago,05/02/2025,2024/11/11,Tablet, 3,Home Tech,8619.33
+CUST-100410,EMILY SMITH,69,emilysmith@gmail.com,085773148252,474 Sunset Blvd ,Los Angeles,26/02/2018,16-08-2018,Keyboard, 1,electronics,Rp 4.389.885
+CUST-100411,Sarah Martin,44, sarahmartin@mail.com, 98763828071,721 Elm Street,LA,02/06/2024,2026/07/02,Laptop,3,electronics,5852.02
+CUST-100412,Sarah Smith,44,sarahsmithgmail.com,082837058210,166 Sunset Blvd ,Los Angeles,17/12/2024,2026/11/06,, 3,Electronics,-475.71
+CUST-100413,ROBERT HARRIS,35, robertharris@mail.com, 55601789854,300 Elm Street,Phoenix,2023-02-15,2023/11/03,Phone,4,Home Tech,Rp 9.819.373
+CUST-100414,Sarah White,61,sarahwhite@outlook.com ,541055766,Apt 33,nyc,31/10/2020,07/01/2023,Headphones,5,,Rp 4.491.462
+CUST-100415,Linda Johnson,42,lindajohnson@gmail.com,089818440466,Apt 12,nyc,10-07-2018,01/25/2021,Mouse, 2,electronics,-108.17
+CUST-100416,EMILY WHITE,38,emilywhite@gmail.com, 26784697441,704 Main St,Los Angeles,2025-03-04,2026/12/17,Keyboard,1,Tech,-53.2
+CUST-100417,Anna Anderson,48,annaanderson@gmail.com, 97690467999,249 Sunset Blvd ,New York,2022-12-09,01/17/2023,,2,Gadgets,5775.92
+CUST-100418,Sarah Smith,65,sarahsmith@gmail.com,088597827524,448 Main St,Houston,2024-11-16,10/15/2024,Monitor, 2,Gadgets,Rp 7.994.659
+CUST-100419,Robert Martin,38,robertmartin@yahoo,080219018335,Apt 50,New York,10/07/2023,2024/04/06,Mouse, 1,Home Tech,Rp 6.722.623
+CUST-100420,michael brown,36,michaelbrowngmail.com,651312719,595 Main St,Houston,2025-04-16,26-04-2025,Smart Watch, 2,ELECTRONICS,Rp 4.388.503
+CUST-100421,ANNA BROWN,35,annabrown@outlook.com ,+1-8490275965,78 Main St,New York,01-29-2018,21-05-2020,Headphones, 1,Home Tech,-381.78
+CUST-100422,jane harris,53, janeharris@mail.com,088104587096,548 Main St,LA,08/03/2020,2020/10/11,Smart Watch,1,Gadgets,2744.66
+CUST-100423,LINDA THOMAS,72,lindathomasgmail.com,400258835,126 Main St,Phoenix,2021-11-27,2023/01/28,,1,electronics,Rp 1.010.488
+CUST-100424,Jane Harris,72,janeharris@gmail.com,742991738,634 Sunset Blvd ,Chicago,2018-07-09,07/15/2018,Keyboard,2,Gadgets,5735.63
+CUST-100425,Linda Anderson,27, lindaanderson@mail.com,084635671788,Apt 8,Chcago,12/05/2021,2023/12/20,Keyboard,4,ELECTRONICS,Rp 2.634.840
+CUST-100426,Anna Jackson,56,annajackson@outlook.com ,347305819,Apt 36,Phoenix,03-21-2023,06/25/2024,Monitor,3,Tech,6228.39
+CUST-100427,Chris Martin,58, chrismartin@mail.com, 97034047554,645 Main St,nyc,2022-02-14,10/17/2023,Camera, 1,electronics,8480.65
+CUST-100428,Linda Jackson,52,lindajackson@gmail.com,089586328349,451 Elm Street,New York,2024-12-05,03/31/2027,Headphones,2,Gadgets,960.94
+CUST-100429,Robert Martin,72, robertmartin@mail.com,188844970,Apt 27,Los Angeles,06-27-2020,2021/02/11,Headphones,4,ELECTRONICS,2541.05
+CUST-100430,David Jackson,22,davidjacksongmail.com,085621836776,487 Main St,LA,03-22-2024,06/01/2024,Laptop,1,Tech,Rp 4.882.128
+CUST-100431,SARAH HARRIS,50,sarahharrisgmail.com,086711807440,188 Elm Street,Los Angeles,09-28-2021,06-03-2023,Keyboard,3,Tech,6324.56
+CUST-100432,Sarah Thomas,45, sarahthomas@mail.com,559918012,Apt 1,Los Angeles,01/06/2022,12/14/2023,Tablet, 1,Electronics,7593.52
+CUST-100433,Sarah Johnson,72,sarahjohnson@yahoo, 10644795024,216 Elm Street,Phoenix,04-11-2023,11-12-2024,,1,Tech,-289.74
+CUST-100434,John Johnson,46,johnjohnson@yahoo, 99958536046,Apt 23,Los Angeles,31/08/2020,11/29/2020,Camera,1,Electronics,-223.62
+CUST-100435,Linda Smith,33,lindasmith@gmail.com,+1-6082494231,238 Elm Street,Los Angeles,2020-03-20,11-02-2022,Monitor,1,Electronics,-350.85
+CUST-100436,DAVID SMITH,52,davidsmith@outlook.com ,342691470,Apt 33,Los Angeles,01/03/2020,11-11-2019,Keyboard,5,Electronics,1891.97
+CUST-100437,Sarah Thomas,40,sarahthomas@outlook.com , 35991938573,Apt 47,Los Angeles,2020-01-17,2020/12/10,Tablet,5,electronics,6301.35
+CUST-100438,CHRIS MARTIN,32, chrismartin@mail.com,086916708135,364 Sunset Blvd ,LA,25/03/2024,09/03/2025,Headphones,2,Gadgets,1025.39
+CUST-100439,chris brown,68, chrisbrown@mail.com,885037907,594 Elm Street,Chicago,15/06/2022,08/23/2024,Mouse, 3,Gadgets,7038.98
+CUST-100440,JOHN HARRIS,34, johnharris@mail.com,175788792,Apt 43,Los Angeles,2019-04-15,2019/05/23,Smart Watch,1,Tech,5427.11
+CUST-100441,CHRIS ANDERSON,67, chrisanderson@mail.com,+1-9946530187,Apt 6,Houston,12-12-2024,30-06-2025,Phone,3,,774.61
+CUST-100442,ANNA ANDERSON,66, annaanderson@mail.com,083826276114,Apt 36,New York,01-18-2021,03/07/2021,Phone,3,Home Tech,5279.54
+CUST-100443,Sarah Thomas,53, sarahthomas@mail.com,+1-6490023784,Apt 5,Chcago,2023-04-10,12/20/2024,Laptop,1,electronics,5096.37
+CUST-100444,SARAH THOMAS,27,sarahthomas@outlook.com ,858612181,830 Elm Street,Chicago,2022-11-27,02-07-2023,Monitor, 2,,Rp 1.201.933
+CUST-100445,Anna Martin,51,annamartin@outlook.com , 12816265964,Apt 24,Houston,08-10-2018,2018/09/03,Keyboard,3,Home Tech,-76.26
+CUST-100446,John Thomas,53,johnthomas@yahoo,105143282,943 Sunset Blvd ,Los Angeles,21/01/2021,11/23/2021,Camera,3,electronics,-417.06
+CUST-100447,emily harris,58,emilyharrisgmail.com,082467382207,920 Sunset Blvd ,Los Angeles,2019-12-13,2020/04/04,Laptop,5,Home Tech,Rp 8.407.475
+CUST-100448,Robert Smith,69,robertsmith@outlook.com ,872998280,260 Main St,Chicago,03-05-2021,2023/05/20,Laptop,1,Gadgets,-180.86
+CUST-100449,chris johnson,55, chrisjohnson@mail.com,+1-9387505414,638 Main St,Houston,10-09-2024,2027/01/15,Keyboard,3,Electronics,2363.36
+CUST-100450,LINDA SMITH,63, lindasmith@mail.com, 95908364175,854 Main St,Chicago,29/04/2024,06/30/2026,Headphones,2,,Rp 1.398.317
+CUST-100451,MICHAEL BROWN,46,michaelbrown@outlook.com ,547974596,379 Main St,New York,12/02/2024,2025/07/05,,1,Tech,9131.38
+CUST-100452,John Thomas,37,johnthomasgmail.com, 55493818923,376 Elm Street,LA,2023-05-01,2023/09/14,Mouse,1,Gadgets,Rp 3.486.736
+CUST-100453,Chris Smith,49,chrissmith@yahoo,286916033,642 Elm Street,Phoenix,31/07/2025,14-04-2028,Laptop, 1,Electronics,-472.66
+CUST-100454,Michael Taylor,58,michaeltaylor@gmail.com,714697156,688 Sunset Blvd ,Phoenix,08-08-2018,04/13/2021,Headphones,1,,2769.17
+CUST-100455,Anna Johnson,74,annajohnson@outlook.com ,085648369290,Apt 30,Chicago,25/04/2020,2022/09/01,Keyboard, 2,electronics,6728.4
+CUST-100456,Chris Brown,35,chrisbrowngmail.com,083830004776,Apt 42,Houston,04-15-2020,2020/02/16,Keyboard,3,Electronics,-363.86
+CUST-100457,Michael White,23,michaelwhite@yahoo,082109233268,396 Main St,Chcago,2021-02-09,29-12-2021,Camera,4,electronics,Rp 7.735.061
+CUST-100458,David Taylor,53,davidtaylorgmail.com, 78632101107,Apt 41,New York,25/09/2025,28-12-2027,Phone,3,,Rp 9.109.459
+CUST-100459,David Taylor,48, davidtaylor@mail.com,567057745,648 Elm Street,Phoenix,12/03/2025,18-09-2026,Tablet, 3,Home Tech,-238.28
+CUST-100460,Emily Smith,59,emilysmith@yahoo, 18799001986,Apt 12,nyc,01-11-2019,05/27/2021,Laptop,2,Home Tech,3183.27
+CUST-100461,Emily Smith,61,emilysmith@gmail.com,353756145,59 Sunset Blvd ,New York,05/06/2018,20-12-2018,Monitor,2,Electronics,7501.91
+CUST-100462,Sarah Smith,49,sarahsmith@gmail.com,088989719629,85 Main St,Houston,07-01-2025,07-04-2027,Tablet,3,,-37.72
+CUST-100463,Emily Johnson,36,emilyjohnson@gmail.com,927113452,Apt 15,Chicago,06-24-2019,14-07-2020,Camera,3,electronics,3597.16
+CUST-100464,Jane Brown,61,janebrown@outlook.com , 12744831700,Apt 44,Phoenix,28/02/2025,11/19/2027,Monitor,3,Tech,Rp 9.556.474
+CUST-100465,linda taylor,24,lindataylor@yahoo, 58369825525,530 Main St, Houston ,09-28-2022,06-01-2024,Tablet,1,electronics,-237.19
+CUST-100466,Linda Brown,65,lindabrown@outlook.com , 80466568913,682 Elm Street, Houston ,2022-05-22,2024/03/19,,3,electronics,6052.07
+CUST-100467,Chris Jackson,36,chrisjacksongmail.com, 57048007229,Apt 23,New York,12/07/2020,2021/11/22,Camera,1,ELECTRONICS,Rp 9.901.637
+CUST-100468,EMILY HARRIS,39, emilyharris@mail.com,955452109,613 Elm Street,Phoenix,24/01/2021,2021/04/02,Mouse,4,,6438.37
+CUST-100469,Robert Johnson,54,robertjohnson@gmail.com,340125989,160 Elm Street,Phoenix,05-04-2024,10/30/2024,Laptop,5,electronics,5971.65
+CUST-100470,Michael Taylor,75,michaeltaylor@gmail.com, 32840164672,853 Sunset Blvd ,LA,26/10/2021,05/12/2023,Camera, 3,electronics,Rp 8.925.268
+CUST-100471,Jane Johnson,37,janejohnson@outlook.com ,+1-6441076956,Apt 28,nyc,2023-10-05,08/29/2024,Tablet, 1,Electronics,4933.76
+CUST-100472,CHRIS JACKSON,62, chrisjackson@mail.com,087497135620,821 Main St,LA,03-06-2025,07/03/2025,Phone,4,Home Tech,8413.0
+CUST-100473,Michael Harris,48, michaelharris@mail.com, 81751581668,297 Sunset Blvd , Houston ,08/12/2019,26-10-2020,Camera,1,,-381.33
+CUST-100474,Chris Harris,42,chrisharris@yahoo,+1-4607217390,673 Main St,Houston,26/05/2018,08-02-2019,Smart Watch, 2,Tech,3802.64
+CUST-100475,Sarah Johnson,61,sarahjohnson@yahoo,187961065,556 Main St,nyc,20/10/2019,07/14/2020,Smart Watch,4,electronics,542.39
+CUST-100476,John Johnson,43, johnjohnson@mail.com,087676753153,771 Elm Street,nyc,2023-03-10,2023/12/27,Monitor,3,Home Tech,Rp 6.965.260
+CUST-100477,Chris Martin,60,chrismartin@gmail.com,+1-3737114298,30 Main St,Chcago,2018-01-18,2020/09/13,Keyboard, 1,Gadgets,7002.46
+CUST-100478,Linda White,58,lindawhite@outlook.com ,+1-7928298155,781 Sunset Blvd ,LA,2024-08-17,2026/09/15,Headphones,4,Electronics,5664.19
+CUST-100479,Sarah Thomas,50,sarahthomas@yahoo,087263865540,885 Sunset Blvd ,Chcago,19/10/2024,10/14/2026,Mouse, 3,electronics,-48.37
+CUST-100480,Jane Johnson,44,janejohnson@yahoo,+1-5121285171,611 Elm Street,Los Angeles,10/03/2018,03/12/2019,Keyboard,2,Home Tech,4035.35
+CUST-100481,jane jackson,58,janejacksongmail.com,254971499,Apt 44,Phoenix,09-14-2021,12-12-2022,Monitor,3,Home Tech,4381.81
+CUST-100482,sarah taylor,52, sarahtaylor@mail.com, 10517933758,Apt 25,New York,2021-05-22,2022/04/27,Keyboard,1,Tech,5290.39
+CUST-100483,Emily Johnson,30,emilyjohnson@yahoo,+1-9986856465,Apt 2, Houston ,2025-03-20,16-07-2025,,5,Gadgets,Rp 8.186.097
+CUST-100484,Robert Jackson,67,robertjackson@gmail.com,319661090,577 Sunset Blvd ,LA,2018-11-28,13-06-2020,Monitor,1,Electronics,Rp 1.153.307
+CUST-100485,Emily White,59, emilywhite@mail.com,+1-6042324926,764 Main St,Chcago,2020-06-26,04-04-2020,Headphones, 1,Gadgets,Rp 2.561.185
+CUST-100486,Linda White,36, lindawhite@mail.com, 12120098835,Apt 2,New York,2023-09-29,06-07-2024,Keyboard,3,electronics,7240.46
+CUST-100487,SARAH JOHNSON,44,sarahjohnson@outlook.com , 67491530858,990 Sunset Blvd ,Phoenix,09-14-2023,2024/04/06,Smart Watch,4,ELECTRONICS,Rp 6.454.712
+CUST-100488,Emily White,75, emilywhite@mail.com, 81185697126,256 Sunset Blvd ,LA,02-19-2024,10-02-2024,Monitor,3,Electronics,3620.64
+CUST-100489,robert johnson,53,robertjohnsongmail.com,085513548087,446 Sunset Blvd ,Chcago,19/05/2021,02-04-2022,Laptop,4,Tech,3321.27
+CUST-100490,sarah anderson,68,sarahanderson@gmail.com,+1-7730647420,651 Sunset Blvd ,Phoenix,02-01-2018,19-08-2020,Camera,1,electronics,935.69
+CUST-100491,robert taylor,39,roberttaylor@outlook.com ,+1-1764131052,319 Sunset Blvd ,nyc,10-20-2021,20-10-2023,Laptop,4,electronics,-92.8
+CUST-100492,SARAH THOMAS,35,sarahthomasgmail.com,+1-9949544792,835 Main St,Los Angeles,08-20-2022,12/15/2023,Monitor,2,Electronics,-76.31
+CUST-100493,JOHN WHITE,75, johnwhite@mail.com,+1-2126719634,Apt 6,Chicago,2024-08-22,08-04-2025,Phone, 3,electronics,2003.25
+CUST-100494,Anna Jackson,32,annajackson@outlook.com ,085720710224,984 Sunset Blvd ,Phoenix,03-28-2021,2022/12/30,Monitor,4,Tech,1264.32
+CUST-100495,Anna Harris,56,annaharris@gmail.com, 58368688897,209 Sunset Blvd ,Chcago,27/01/2019,05-11-2019,Headphones, 2,electronics,5474.09
+CUST-100496,DAVID BROWN,23,davidbrown@gmail.com,+1-8940283539,889 Main St,New York,2025-01-02,2025/05/04,Smart Watch,2,Gadgets,3563.77
+CUST-100497,EMILY HARRIS,35, emilyharris@mail.com, 85634804614,908 Main St,Chcago,2025-09-16,11/02/2025,Camera,2,ELECTRONICS,2549.1
+CUST-100498,Emily White,28,emilywhitegmail.com,089258791811,25 Elm Street,Los Angeles,08/12/2023,2023/08/12,Phone,4,Electronics,Rp 6.785.728
+CUST-100499,Linda Johnson,21,lindajohnson@outlook.com ,084371126425,Apt 19,New York,19/01/2018,05-01-2020,, 3,Gadgets,Rp 6.305.178
+CUST-100500,Linda White,56,lindawhitegmail.com, 11478052673,245 Main St,Chicago,01-07-2025,2027/09/04,,5,electronics,627.84
+CUST-100501,Michael Johnson,51,michaeljohnson@outlook.com , 25205554462,275 Main St,Houston,25/10/2025,02/09/2027,Camera,2,,Rp 5.348.495
+CUST-100502,Michael Brown,71,michaelbrowngmail.com,+1-7826792830,54 Elm Street,Los Angeles,09-19-2023,2026/01/11,Headphones,3,Home Tech,-389.63
+CUST-100503,Emily Martin,62,emilymartin@yahoo,+1-9172536550,951 Elm Street,LA,10-13-2022,01-03-2025,Phone,5,ELECTRONICS,Rp 351.663
+CUST-100504,ANNA BROWN,70, annabrown@mail.com, 86703665825,151 Elm Street,Chicago,12/07/2019,03/18/2022,Headphones, 3,electronics,Rp 5.957.987
+CUST-100505,Anna Jackson,67,annajacksongmail.com,094986726,842 Main St,LA,05/07/2018,2020/12/06,Headphones, 1,ELECTRONICS,Rp 1.026.497
+CUST-100506,Jane Anderson,48,janeanderson@outlook.com ,+1-7530605312,310 Sunset Blvd ,Chcago,05-26-2020,2021/02/28,Laptop,1,Home Tech,8410.28
+CUST-100507,John Taylor,55,johntaylorgmail.com,808856039,850 Sunset Blvd ,Houston,2019-04-18,22-05-2020,Headphones,4,Gadgets,Rp 2.700.853
+CUST-100508,Linda Thomas,36,lindathomas@outlook.com , 62342749318,236 Sunset Blvd , Houston ,2023-01-26,02/20/2024,Smart Watch,2,Gadgets,-318.84
+CUST-100509,EMILY SMITH,68,emilysmith@outlook.com ,121400273,Apt 34,Houston,21/09/2020,10-06-2023,Mouse,1,Tech,-338.69
+CUST-100510,Anna Harris,57,annaharris@yahoo,+1-2818304990,Apt 26,Los Angeles,13/12/2021,29-10-2023,Laptop, 1,Gadgets,Rp 4.971.011
+CUST-100511,EMILY JACKSON,37,emilyjacksongmail.com,+1-9400769288,Apt 12,Houston,2019-08-16,03/08/2021,Mouse,4,,Rp 9.890.854
+CUST-100512,linda smith,54,lindasmith@gmail.com,633710099,213 Sunset Blvd ,Houston,2019-02-05,18-05-2019,Tablet,5,electronics,Rp 6.996.308
+CUST-100513,MICHAEL MARTIN,30, michaelmartin@mail.com,080166852768,858 Main St,nyc,11-24-2018,2019/01/08,Laptop, 1,Electronics,-272.75
+CUST-100514,Anna Johnson,30,annajohnsongmail.com,689896720,642 Main St,LA,2024-12-18,2024/11/12,Keyboard,3,Home Tech,Rp 5.052.213
+CUST-100515,ANNA MARTIN,31,annamartin@yahoo, 68865614380,Apt 8,Phoenix,2019-03-07,28-12-2018,Keyboard,5,,1672.79
+CUST-100516,David Thomas,65, davidthomas@mail.com,+1-3896155601,465 Sunset Blvd ,Los Angeles,2024-02-18,2024/10/14,Keyboard,3,Electronics,Rp 4.129.012
+CUST-100517,David Jackson,37,davidjackson@yahoo, 16186787402,Apt 19,LA,2018-11-29,04/17/2019,Keyboard,2,Electronics,Rp 3.221.469
+CUST-100518,EMILY SMITH,40,emilysmith@gmail.com,875224614,298 Sunset Blvd , Houston ,12-20-2021,07-03-2024,Laptop,3,Tech,-126.62
+CUST-100519,Michael Thomas,61,michaelthomasgmail.com,+1-2190197938,951 Sunset Blvd , Houston ,11-30-2024,2026/04/21,Smart Watch,5,Electronics,6280.86
+CUST-100520,Emily Taylor,54,emilytaylor@gmail.com,080820330812,833 Sunset Blvd ,Phoenix,03-31-2019,2020/12/22,,3,Home Tech,4164.94
+CUST-100521,John White,40,johnwhite@yahoo,+1-0241061403,342 Sunset Blvd ,nyc,07-22-2019,17-05-2020,Smart Watch, 3,,Rp 9.025.360
+CUST-100522,Chris Brown,65,chrisbrown@yahoo, 17951001537,271 Main St,New York,2023-10-02,02-12-2024,Tablet, 2,electronics,Rp 4.130.704
+CUST-100523,DAVID JOHNSON,27,davidjohnson@gmail.com,+1-4087431760,Apt 47,Chicago,2018-12-25,08-04-2021,Headphones, 1,electronics,Rp 4.358.386
+CUST-100524,Chris Taylor,70,christaylor@gmail.com, 31346783372,Apt 35,Chicago,04/02/2024,2024/01/21,Tablet,1,Home Tech,Rp 6.152.983
+CUST-100525,Michael Martin,53,michaelmartingmail.com,+1-3776328667,34 Main St,LA,2022-04-09,06/14/2024,Phone,1,Tech,1223.54
+CUST-100526,DAVID TAYLOR,23,davidtaylor@gmail.com,+1-9242197271,Apt 26,nyc,13/09/2022,20-06-2024,Mouse, 3,,-10.74
+CUST-100527,Sarah Brown,58,sarahbrown@yahoo,086490662892,705 Elm Street,Los Angeles,12-22-2020,2022/12/26,Phone,3,Electronics,-233.05
+CUST-100528,David Jackson,34,davidjackson@yahoo,083179388872,280 Main St,New York,24/01/2020,2020/06/08,Monitor, 2,electronics,Rp 5.502.722
+CUST-100529,Jane Jackson,59, janejackson@mail.com,+1-6929620915,461 Main St,Los Angeles,08-12-2020,2021/12/05,Laptop,4,,Rp 7.910.407
+CUST-100530,Chris Thomas,38,christhomas@gmail.com, 29793048559,177 Sunset Blvd ,Phoenix,2019-03-02,20-12-2020,Mouse,2,ELECTRONICS,6617.81
+CUST-100531,DAVID MARTIN,26, davidmartin@mail.com, 96222544390,Apt 35,Houston,2022-07-03,06-06-2023,Tablet, 1,Tech,207.27
+CUST-100532,david johnson,37, davidjohnson@mail.com,083035294993,619 Elm Street,nyc,13/12/2020,07-12-2021,Smart Watch,3,Gadgets,6824.58
+CUST-100533,EMILY WHITE,31,emilywhite@outlook.com ,+1-0277374585,635 Elm Street,Houston,03-27-2019,07-09-2021,Phone, 2,Gadgets,5582.78
+CUST-100534,JOHN TAYLOR,31,johntaylor@outlook.com ,+1-4847733952,344 Main St,Chcago,2019-12-03,12-11-2021,Laptop,4,electronics,3135.74
+CUST-100535,Robert Anderson,59,robertanderson@yahoo,084918064397,471 Elm Street,New York,2018-02-28,10/29/2018,Monitor,5,Electronics,Rp 7.103.129
+CUST-100536,Chris Taylor,52,christaylor@gmail.com, 36537016242,965 Sunset Blvd ,New York,2022-06-27,01/14/2023,Tablet,1,Home Tech,4827.85
+CUST-100537,Emily Thomas,36,emilythomas@outlook.com , 41987488203,Apt 50,nyc,2018-04-04,04/28/2018,,5,Tech,-464.45
+CUST-100538,Robert Thomas,64,robertthomas@yahoo,081536752713,837 Sunset Blvd ,Chicago,2025-04-01,04-02-2027,Laptop,1,Electronics,5424.49
+CUST-100539,robert thomas,74,robertthomas@yahoo, 54791282831,709 Sunset Blvd , Houston ,07-01-2025,2028/01/23,Phone,1,Gadgets,Rp 2.122.631
+CUST-100540,Chris Brown,63, chrisbrown@mail.com,255243500,Apt 24,New York,2020-07-16,05-07-2021,Keyboard,1,ELECTRONICS,1770.35
+CUST-100541,JANE BROWN,43,janebrown@gmail.com,+1-8108533571,999 Sunset Blvd ,Chicago,12-13-2020,2022/03/27,Camera,4,Tech,Rp 8.272.292
+CUST-100542,EMILY TAYLOR,40,emilytaylorgmail.com,+1-1359944258,Apt 3,Houston,27/07/2021,14-10-2023,Camera, 3,electronics,Rp 9.119.303
+CUST-100543,John Anderson,48,johnanderson@yahoo, 82162091962,427 Sunset Blvd , Houston ,09-27-2019,24-01-2020,Camera,3,ELECTRONICS,3026.59
+CUST-100544,Michael Jackson,48,michaeljackson@yahoo, 32223763691,824 Main St,Houston,2021-02-15,2022/11/09,Camera,2,Gadgets,-74.97
+CUST-100545,DAVID JACKSON,28,davidjackson@yahoo,081913038430,959 Main St,LA,26/01/2020,2021/03/14,Headphones,3,ELECTRONICS,2290.04
+CUST-100546,Anna Johnson,36, annajohnson@mail.com,082284262355,894 Main St, Houston ,04/01/2024,04/25/2024,Tablet,3,Tech,1063.53
+CUST-100547,Linda Brown,31,lindabrown@outlook.com ,698714707,419 Elm Street,New York,10-05-2019,05/02/2021,Mouse, 1,Home Tech,136.17
+CUST-100548,Jane Harris,49,janeharris@outlook.com , 84211507770,Apt 1,nyc,17/09/2021,21-06-2023,Monitor,5,Tech,7070.44
+CUST-100549,Anna Anderson,69,annaanderson@outlook.com , 70333426417,Apt 14,LA,2020-11-15,02-04-2021,Mouse,2,Tech,3847.67
+CUST-100550,John Thomas,62,johnthomas@yahoo,921688887,347 Elm Street,Houston,04/08/2020,2021/03/16,Smart Watch, 3,electronics,1092.87
+CUST-100551,Emily Anderson,27,emilyandersongmail.com,975918719,503 Main St, Houston ,06/06/2018,18-08-2018,Camera,5,Tech,Rp 2.666.322
+CUST-100552,Jane Harris,40, janeharris@mail.com, 89835123791,405 Sunset Blvd ,Houston,20/10/2021,01-05-2022,Smart Watch,3,Home Tech,Rp 6.990.702
+CUST-100553,Sarah Harris,26,sarahharris@outlook.com ,118157162,705 Sunset Blvd ,Chicago,11-03-2024,08-10-2025,Monitor,3,Gadgets,3894.17
+CUST-100554,Linda Harris,70,lindaharris@gmail.com,087330979113,412 Main St, Houston ,2024-08-19,24-05-2026,Mouse, 3,,Rp 1.808.522
+CUST-100555,CHRIS THOMAS,24,christhomasgmail.com,+1-4683983089,577 Sunset Blvd ,Chicago,10-06-2024,02/24/2027,Headphones, 2,Home Tech,-416.6
+CUST-100556,Emily Thomas,46, emilythomas@mail.com,668959519,Apt 24,New York,08/06/2021,2023/07/28,Keyboard,4,electronics,2548.65
+CUST-100557,Jane White,24,janewhite@yahoo,089439154661,Apt 7, Houston ,2023-01-24,21-07-2023,Camera, 1,Tech,-166.3
+CUST-100558,jane harris,52, janeharris@mail.com,+1-1307811031,587 Elm Street,Chcago,14/04/2020,2022/11/19,Smart Watch, 1,Electronics,-323.62
+CUST-100559,Anna Smith,65, annasmith@mail.com,087967164067,993 Sunset Blvd ,Chcago,05-25-2019,15-06-2020,Keyboard,3,,-175.37
+CUST-100560,Sarah Johnson,62, sarahjohnson@mail.com,081292528485,Apt 26, Houston ,17/01/2018,2018/11/17,,5,ELECTRONICS,2178.09
+CUST-100561,JANE TAYLOR,74,janetaylor@yahoo, 09459165803,837 Sunset Blvd ,Chicago,03-23-2024,18-11-2026,Camera,2,electronics,Rp 8.054.071
+CUST-100562,Robert Jackson,43, robertjackson@mail.com,085122938590,214 Sunset Blvd ,LA,2024-05-22,19-05-2025,Mouse,1,electronics,-86.44
+CUST-100563,Chris White,49, chriswhite@mail.com,080646339653,496 Elm Street,Houston,08-19-2024,05/01/2024,Smart Watch,5,electronics,5476.32
+CUST-100564,Emily Anderson,51, emilyanderson@mail.com, 84220405307,969 Elm Street,nyc,06-11-2018,02/06/2020,Camera, 1,,6293.74
+CUST-100565,Emily White,63,emilywhite@outlook.com ,080286193877,Apt 21,LA,12-14-2023,12/30/2024,Monitor,2,Tech,2326.33
+CUST-100566,Chris Johnson,41,chrisjohnsongmail.com,141003387,372 Sunset Blvd ,Los Angeles,15/08/2023,2025/10/15,Laptop,4,Electronics,4889.9
+CUST-100567,Michael Brown,25,michaelbrown@yahoo,+1-8860047362,40 Elm Street, Houston ,03-02-2025,2025/12/11,Laptop, 3,Home Tech,-126.82
+CUST-100568,robert smith,69,robertsmith@yahoo, 07147281462,Apt 31,Chcago,2022-04-17,01/09/2023,Monitor,5,Electronics,-243.03
+CUST-100569,Emily Martin,49, emilymartin@mail.com, 81269439946,381 Sunset Blvd ,Phoenix,02/12/2022,02/11/2023,Keyboard,2,Gadgets,Rp 919.978
+CUST-100570,ROBERT JOHNSON,54, robertjohnson@mail.com,+1-8753661478,150 Elm Street,Los Angeles,08-15-2023,04/19/2025,Tablet, 1,Electronics,Rp 118.530
+CUST-100571,Robert Martin,45,robertmartin@outlook.com ,+1-7523825984,Apt 25,Phoenix,02-18-2019,08/21/2021,Headphones, 3,Gadgets,2902.15
+CUST-100572,Sarah Taylor,25,sarahtaylor@gmail.com,042090108,Apt 20,LA,12-07-2019,16-04-2021,Phone, 2,Tech,4159.53
+CUST-100573,Michael Johnson,63,michaeljohnson@yahoo,372038837,Apt 30,New York,28/08/2020,04/21/2022,Monitor,1,electronics,2830.72
+CUST-100574,John Anderson,28,johnanderson@outlook.com ,081092462239,660 Main St,New York,10-30-2020,2022/09/19,Mouse, 2,Electronics,-460.44
+CUST-100575,ROBERT WHITE,68, robertwhite@mail.com, 21802128942,798 Main St,Houston,02-04-2018,2018/07/29,Smart Watch,3,ELECTRONICS,2422.73
+CUST-100576,emily johnson,49, emilyjohnson@mail.com,525284897,Apt 42,Chicago,25/11/2019,2021/12/08,Mouse, 1,,Rp 1.399.922
+CUST-100577,David Brown,42, davidbrown@mail.com,+1-4465347190,375 Sunset Blvd ,Chcago,04-27-2021,2021/08/02,Tablet,1,Electronics,400.98
+CUST-100578,LINDA SMITH,53,lindasmithgmail.com,+1-4142722525,331 Sunset Blvd ,Houston,10-24-2024,2027/02/25,,5,,Rp 3.738.412
+CUST-100579,Emily Martin,44,emilymartin@yahoo,+1-3805507754,842 Elm Street,Houston,05-09-2025,2025/02/09,Keyboard,3,electronics,4720.09
+CUST-100580,John Johnson,69,johnjohnsongmail.com,+1-2982705712,380 Elm Street,New York,2025-03-29,2025/05/20,Phone,3,ELECTRONICS,3042.98
+CUST-100581,Linda Taylor,53,lindataylor@gmail.com,+1-2601222436,410 Elm Street,Los Angeles,2018-06-05,07-03-2020,Headphones,1,Gadgets,8342.66
+CUST-100582,Linda Thomas,46,lindathomasgmail.com,772249740,366 Sunset Blvd ,Houston,12-19-2022,08-01-2025,Mouse,3,electronics,2597.14
+CUST-100583,SARAH BROWN,45,sarahbrown@outlook.com ,081381148386,Apt 43,Chicago,06-28-2025,01-01-2028,Keyboard,2,,4714.12
+CUST-100584,Chris Smith,21, chrissmith@mail.com,+1-4849866765,74 Sunset Blvd , Houston ,08/10/2020,12-04-2023,Monitor,2,,Rp 1.102.512
+CUST-100585,John Harris,59,johnharris@yahoo,080145929988,Apt 28,Chcago,2021-06-23,2024/01/25,, 2,Electronics,4013.85
+CUST-100586,CHRIS JACKSON,54,chrisjackson@gmail.com,+1-0477862998,Apt 2,nyc,24/07/2021,2024/01/14,Smart Watch, 1,,-222.05
+CUST-100587,Sarah Smith,62,sarahsmith@gmail.com,+1-1690195993,Apt 49,Chcago,2020-07-03,05-02-2022,Mouse,4,,Rp 6.046.034
+CUST-100588,Linda Johnson,58, lindajohnson@mail.com,+1-5608840090,807 Main St,New York,2023-01-26,2025/01/20,Phone, 3,Gadgets,5082.73
+CUST-100589,Anna Brown,31,annabrowngmail.com,+1-6779859025,356 Sunset Blvd ,Los Angeles,2025-12-23,12/29/2027,Camera,3,Gadgets,Rp 256.961
+CUST-100590,Anna Martin,57,annamartingmail.com, 44019529238,584 Main St,Chicago,12-06-2022,2023/01/25,Keyboard, 3,Gadgets,5914.36
+CUST-100591,Anna Thomas,59,annathomasgmail.com,638129289,903 Elm Street,Chcago,2022-08-16,11-02-2025,Headphones,1,Gadgets,7260.25
+CUST-100592,Emily White,38,emilywhite@outlook.com ,080412158149,93 Elm Street, Houston ,22/01/2021,20-11-2022,Phone,5,Tech,3838.15
+CUST-100593,Jane Martin,58, janemartin@mail.com,+1-2039077106,531 Sunset Blvd ,Phoenix,17/07/2021,06/09/2021,Monitor, 3,ELECTRONICS,-32.11
+CUST-100594,Chris Smith,68, chrissmith@mail.com, 29395806077,Apt 41,Chcago,08-19-2025,04/30/2028,Smart Watch,5,,-228.52
+CUST-100595,Anna Anderson,73,annaanderson@gmail.com,+1-5117579592,760 Sunset Blvd ,Los Angeles,2023-03-29,06/27/2023,, 3,electronics,5544.59
+CUST-100596,Jane Jackson,33,janejackson@yahoo,081279462072,260 Sunset Blvd ,Chcago,26/04/2021,10-11-2023,Mouse, 2,ELECTRONICS,-412.7
+CUST-100597,Robert Thomas,50, robertthomas@mail.com,+1-4737599010,119 Sunset Blvd ,LA,2025-10-08,04-01-2028,Smart Watch,4,electronics,-402.85
+CUST-100598,jane white,50, janewhite@mail.com, 55006671191,Apt 34,Phoenix,06-22-2019,2020/12/27,Monitor,4,Home Tech,Rp 4.003.888
+CUST-100599,John Martin,46,johnmartin@outlook.com ,+1-6858827088,619 Main St,nyc,2018-08-28,2020/12/26,Smart Watch,1,Electronics,406.09
+CUST-100600,Michael Anderson,30,michaelanderson@gmail.com,089350642637,177 Elm Street,Houston,2019-06-14,2019/10/25,Tablet,5,,5807.64
+CUST-100601,Jane Brown,66, janebrown@mail.com,124986493,118 Elm Street, Houston ,2025-11-02,2027/08/04,Mouse,4,electronics,Rp 7.827.381
+CUST-100602,Emily Jackson,38,emilyjackson@outlook.com ,083722372837,749 Elm Street,Phoenix,28/09/2020,11/15/2022,Monitor, 2,Gadgets,3286.17
+CUST-100603,Robert Smith,41,robertsmith@outlook.com ,+1-7034540631,Apt 17,Los Angeles,30/06/2024,06/29/2026,,2,Home Tech,915.22
+CUST-100604,EMILY BROWN,58,emilybrown@outlook.com ,546928716,181 Elm Street,LA,2018-03-05,10/31/2018,Mouse,4,,7749.72
+CUST-100605,John Smith,54,johnsmith@outlook.com , 39648369303,101 Elm Street,Los Angeles,26/10/2025,2026/08/30,Mouse,2,Electronics,9262.75
+CUST-100606,jane taylor,40,janetaylor@outlook.com ,746610017,861 Main St,LA,05/06/2023,11/06/2023,Tablet, 3,Tech,7145.32
+CUST-100607,Anna Johnson,61,annajohnson@yahoo,089508227782,160 Elm Street,Chcago,2022-05-02,05-06-2022,Monitor,2,electronics,-258.85
+CUST-100608,Jane Johnson,46,janejohnson@gmail.com,+1-6104541460,801 Sunset Blvd ,nyc,2022-01-03,01-05-2023,,2,ELECTRONICS,-435.88
+CUST-100609,Emily Taylor,67,emilytaylor@outlook.com ,+1-7447951896,737 Elm Street,New York,2024-04-26,13-08-2026,Keyboard,4,Electronics,-191.0
+CUST-100610,Jane White,57,janewhitegmail.com,094365675,Apt 26,Chicago,2022-06-24,01/12/2025,Mouse,5,Tech,1746.63
+CUST-100611,Michael Smith,52, michaelsmith@mail.com, 31964734679,148 Sunset Blvd ,New York,08/02/2024,10-01-2025,, 1,Tech,-221.19
+CUST-100612,Sarah Taylor,65,sarahtaylor@gmail.com,+1-9147647525,Apt 47,LA,03-16-2019,04/10/2020,Mouse,3,Gadgets,Rp 2.538.745
+CUST-100613,emily brown,74,emilybrown@gmail.com,380432207,Apt 8, Houston ,01/10/2022,2024/03/23,Mouse,4,Tech,Rp 2.317.956
+CUST-100614,John White,45,johnwhite@yahoo,+1-3387863602,247 Elm Street,Houston,04-05-2025,03/07/2027,Laptop,3,Gadgets,Rp 3.838.834
+CUST-100615,John White,72,johnwhite@outlook.com ,393572977,Apt 13,LA,05/09/2021,2022/06/17,Mouse,3,ELECTRONICS,Rp 1.776.442
+CUST-100616,ROBERT ANDERSON,74, robertanderson@mail.com,086170123598,767 Elm Street,Phoenix,03/01/2020,2021/01/05,Smart Watch, 3,Tech,Rp 8.694.314
+CUST-100617,Emily Harris,61,emilyharris@yahoo,759280616,686 Main St,LA,2019-05-20,04-01-2021,Keyboard,1,electronics,-93.51
+CUST-100618,Emily Jackson,58,emilyjackson@gmail.com,+1-1861216462,Apt 39,LA,2023-10-01,2025/02/17,Tablet,5,Electronics,Rp 1.377.382
+CUST-100619,Anna Jackson,54, annajackson@mail.com,081616451284,574 Main St,Phoenix,04-14-2019,05-03-2021,Laptop, 1,electronics,5561.59
+CUST-100620,EMILY HARRIS,65,emilyharrisgmail.com, 43251188322,657 Sunset Blvd ,Chicago,13/01/2022,23-04-2024,Keyboard,3,ELECTRONICS,8936.43
+CUST-100621,Sarah Thomas,35,sarahthomas@gmail.com, 14620949073,575 Elm Street,Los Angeles,2025-09-20,09/14/2025,Monitor, 1,Gadgets,Rp 8.973.215
+CUST-100622,Emily Taylor,25,emilytaylor@gmail.com,082699040941,3 Sunset Blvd ,Houston,2022-12-11,03/26/2023,Keyboard,5,Gadgets,-290.09
+CUST-100623,David Taylor,57,davidtaylorgmail.com,523448657,500 Elm Street,Chcago,2023-07-03,11/06/2024,Phone,2,Home Tech,3422.87
+CUST-100624,Anna Taylor,49,annataylor@yahoo,087257161501,377 Sunset Blvd ,nyc,09-28-2022,27-01-2024,Headphones,4,Tech,7513.64
+CUST-100625,Linda Johnson,75, lindajohnson@mail.com, 81160023830,362 Main St,LA,08-12-2018,09/09/2018,Laptop,4,Electronics,-89.22
+CUST-100626,John Jackson,30,johnjackson@gmail.com, 45940129130,746 Elm Street, Houston ,02-13-2022,22-05-2024,Tablet,1,electronics,1059.55
+CUST-100627,Sarah Harris,48,sarahharris@outlook.com , 20707189892,571 Sunset Blvd ,Phoenix,31/10/2022,2023/05/17,Smart Watch,3,Tech,6260.15
+CUST-100628,John Jackson,25,johnjackson@yahoo,467212727,452 Sunset Blvd ,New York,11-05-2020,26-06-2021,Headphones,5,ELECTRONICS,-390.01
+CUST-100629,Robert Martin,28, robertmartin@mail.com, 80231300579,798 Sunset Blvd ,Houston,2019-10-11,06/27/2021,Camera, 3,Electronics,-145.41
+CUST-100630,Chris Smith,59, chrissmith@mail.com, 08946967564,89 Main St,Houston,2018-02-22,24-06-2020,Laptop, 3,ELECTRONICS,Rp 3.638.707
+CUST-100631,Sarah Taylor,33,sarahtaylor@outlook.com ,082804220623,724 Main St,LA,2022-04-08,2023/04/29,Laptop, 3,electronics,9043.86
+CUST-100632,JOHN MARTIN,41, johnmartin@mail.com, 71556349096,273 Sunset Blvd ,Chcago,05/07/2025,2026/10/20,Camera, 3,Electronics,322.28
+CUST-100633,SARAH JOHNSON,70,sarahjohnson@gmail.com,+1-5139218584,829 Main St,Chicago,08-24-2023,05/17/2023,Camera,5,ELECTRONICS,3832.07
+CUST-100634,Chris Thomas,48,christhomas@outlook.com , 00672372953,Apt 40,New York,10-17-2025,01-12-2025,Phone,1,Electronics,Rp 3.912.722
+CUST-100635,JOHN WHITE,61,johnwhite@outlook.com ,+1-6124384128,7 Main St,Los Angeles,07-22-2023,2023/08/27,Camera,1,Home Tech,7155.3
+CUST-100636,Jane Harris,44,janeharris@gmail.com,342138090,327 Sunset Blvd ,LA,04-14-2018,30-12-2019,Smart Watch,5,Gadgets,-332.3
+CUST-100637,JANE ANDERSON,52,janeanderson@outlook.com ,944186241,686 Elm Street,LA,02/08/2022,2022/11/27,Keyboard, 1,electronics,6274.44
+CUST-100638,Sarah Anderson,42, sarahanderson@mail.com, 19861544498,845 Elm Street,nyc,04-23-2023,11/06/2023,Monitor,4,Home Tech,Rp 8.899.296
+CUST-100639,David Jackson,25,davidjackson@gmail.com,+1-3022011431,Apt 44, Houston ,09/07/2022,2023/12/27,Laptop, 1,electronics,599.41
+CUST-100640,Anna Brown,42,annabrown@gmail.com,+1-3955160298,674 Sunset Blvd ,nyc,09-26-2023,2024/02/17,,4,Electronics,-92.08
+CUST-100641,Robert Smith,23,robertsmith@gmail.com,+1-9151441074,769 Sunset Blvd ,Chicago,2020-07-26,05-06-2022,Laptop,3,,-480.92
+CUST-100642,LINDA MARTIN,31,lindamartin@outlook.com ,+1-2937412441,742 Main St,Los Angeles,24/09/2022,10/13/2022,Camera,4,electronics,5909.18
+CUST-100643,Chris Johnson,69,chrisjohnson@gmail.com, 28536220867,Apt 7,Chicago,2025-10-06,24-06-2026,,5,Electronics,2282.14
+CUST-100644,Sarah Jackson,21,sarahjackson@yahoo,896526834,342 Elm Street,Chicago,2025-09-09,04-08-2026,Phone,4,Tech,-269.25
+CUST-100645,Michael White,37, michaelwhite@mail.com,085318783120,Apt 44,LA,2021-07-25,2023/07/28,Headphones,2,electronics,-280.06
+CUST-100646,Emily Jackson,32,emilyjackson@outlook.com ,307665934,Apt 29,Chicago,03/01/2024,2024/10/01,Tablet,1,,8816.26
+CUST-100647,Michael Thomas,53,michaelthomas@outlook.com ,607808050,319 Elm Street, Houston ,01-01-2025,2024/09/20,Keyboard, 2,ELECTRONICS,2966.61
+CUST-100648,Sarah Anderson,56,sarahanderson@outlook.com ,840116441,288 Main St,New York,14/11/2025,04/09/2027,Headphones,3,ELECTRONICS,7782.24
+CUST-100649,Linda White,63,lindawhite@outlook.com ,464984051,331 Elm Street,Phoenix,2025-05-14,2026/08/14,Monitor, 1,ELECTRONICS,-174.85
+CUST-100650,Linda Brown,45,lindabrown@yahoo, 31801168226,Apt 46,Los Angeles,2021-04-06,03/14/2021,,2,Tech,-33.72
+CUST-100651,John Taylor,52,johntaylor@gmail.com,+1-2452016349,51 Elm Street,LA,17/03/2021,08-06-2023,Phone, 2,Gadgets,-165.36
+CUST-100652,emily anderson,50, emilyanderson@mail.com,792645594,770 Elm Street,Los Angeles,03-12-2023,04/26/2023,Laptop,5,Electronics,1618.58
+CUST-100653,DAVID MARTIN,60, davidmartin@mail.com, 80423185524,114 Main St, Houston ,16/04/2018,21-07-2018,Tablet, 1,Gadgets,-117.45
+CUST-100654,Emily Harris,22,emilyharrisgmail.com,+1-1522676242,Apt 42,LA,15/12/2025,12/14/2026,Mouse,2,Home Tech,-308.54
+CUST-100655,Emily Martin,31, emilymartin@mail.com,081072663504,Apt 36,LA,02-15-2021,13-04-2021,Headphones,4,,2556.3
+CUST-100656,Robert Johnson,44,robertjohnson@yahoo,+1-2586432711,768 Sunset Blvd ,Houston,08/08/2020,08/04/2022,Headphones,3,Tech,1678.02
+CUST-100657,Anna Martin,56,annamartin@outlook.com ,054811984,462 Elm Street,nyc,01-13-2025,16-06-2025,Headphones,4,electronics,3906.09
+CUST-100658,chris anderson,31,chrisanderson@outlook.com ,073700584,212 Main St,Houston,03-31-2024,10/27/2024,Headphones,4,,Rp 6.651.058
+CUST-100659,JOHN ANDERSON,46,johnanderson@gmail.com,+1-4649646909,Apt 8,Los Angeles,2022-09-19,23-11-2022,Laptop,3,Gadgets,6226.55
+CUST-100660,Sarah Martin,57,sarahmartin@yahoo,085059944602,918 Elm Street,New York,2023-06-05,2024/03/12,Phone,4,Tech,Rp 8.213.466
+CUST-100661,john brown,58,johnbrowngmail.com, 88939807410,Apt 46,LA,06-01-2018,24-03-2020,Laptop, 2,ELECTRONICS,-498.22
+CUST-100662,Michael Anderson,46,michaelanderson@gmail.com,689698598,Apt 36,nyc,11-12-2021,03/11/2023,, 3,Electronics,3674.07
+CUST-100663,John Brown,40, johnbrown@mail.com,954775266,Apt 3,LA,08-10-2023,2024/09/03,Laptop,1,ELECTRONICS,6537.86
+CUST-100664,Robert Thomas,73,robertthomasgmail.com,+1-2310002233,Apt 48,Phoenix,12-03-2022,2024/07/25,Keyboard, 3,Electronics,9211.34
+CUST-100665,Anna Taylor,26,annataylor@yahoo, 59238121342,Apt 16,Houston,05-01-2025,2026/02/27,Headphones,1,,-55.33
+CUST-100666,John Brown,28,johnbrown@gmail.com,493776680,Apt 47,Los Angeles,08/05/2019,18-03-2021,Laptop, 1,,3970.89
+CUST-100667,Chris Martin,33,chrismartin@yahoo,+1-7682348552,270 Sunset Blvd ,Phoenix,17/12/2021,2022/08/27,Laptop,4,Gadgets,-289.64
+CUST-100668,Jane Johnson,51, janejohnson@mail.com, 65710802598,507 Main St,LA,06/08/2019,03/12/2020,Mouse,3,Gadgets,Rp 2.355.316
+CUST-100669,Robert Thomas,27,robertthomasgmail.com,939793051,582 Sunset Blvd ,Chcago,03-09-2018,2020/10/02,Monitor,3,electronics,356.27
+CUST-100670,John Anderson,50,johnanderson@gmail.com,082565412812,681 Sunset Blvd ,Phoenix,25/09/2019,23-12-2020,Phone,5,Home Tech,6359.23
+CUST-100671,Robert Harris,43,robertharris@gmail.com,373124258,685 Sunset Blvd ,Phoenix,2018-05-31,09-02-2018,Laptop,5,Electronics,2356.31
+CUST-100672,MICHAEL JOHNSON,26,michaeljohnson@gmail.com,+1-2449965976,Apt 46,Chicago,07-19-2025,04/17/2026,Mouse, 2,Electronics,5657.07
+CUST-100673,Chris Anderson,66,chrisanderson@yahoo,082518172760,809 Sunset Blvd ,nyc,17/09/2025,10/31/2025,Monitor, 3,electronics,-410.79
+CUST-100674,Michael Thomas,73,michaelthomas@yahoo,133543939,108 Sunset Blvd ,Phoenix,2019-03-05,11-06-2020,Tablet,4,,5370.81
+CUST-100675,Emily Martin,60,emilymartin@outlook.com ,006055458,844 Sunset Blvd ,Houston,10/11/2024,2026/08/31,Smart Watch,1,Tech,8249.64
+CUST-100676,David White,21,davidwhite@gmail.com,084648830253,535 Sunset Blvd ,LA,17/01/2024,2024/03/06,Phone,1,Electronics,Rp 6.308.333
+CUST-100677,sarah martin,34,sarahmartin@gmail.com,+1-9887836359,609 Sunset Blvd , Houston ,11-02-2021,04/21/2022,Tablet,2,electronics,3656.05
+CUST-100678,John White,52, johnwhite@mail.com,+1-5896859766,854 Main St,Los Angeles,27/12/2025,11-09-2026,Headphones,2,Home Tech,Rp 3.167.303
+CUST-100679,CHRIS JACKSON,66,chrisjacksongmail.com,+1-5335691716,171 Main St,Los Angeles,09-18-2019,2022/05/02,Laptop, 2,,Rp 241.706
+CUST-100680,Michael Johnson,67,michaeljohnson@yahoo,774754999,914 Main St,Los Angeles,2023-12-10,2025/10/15,Phone,4,Gadgets,Rp 9.380.128
+CUST-100681,David Jackson,72,davidjackson@gmail.com,088485493739,Apt 44,Houston,22/09/2019,2019/06/28,Tablet,4,Tech,7770.91
+CUST-100682,john brown,43,johnbrown@outlook.com , 67362922011,Apt 7,Phoenix,2024-10-09,2025/02/21,Keyboard,1,Home Tech,-274.08
+CUST-100683,Sarah Harris,52,sarahharris@outlook.com ,084569944474,420 Sunset Blvd ,Los Angeles,11-22-2022,2022/10/15,Headphones,5,Tech,-431.71
+CUST-100684,David Taylor,69,davidtaylor@outlook.com ,081099878594,Apt 14, Houston ,01-12-2024,07/06/2025,Keyboard, 1,Home Tech,Rp 5.727.319
+CUST-100685,ANNA SMITH,50,annasmith@outlook.com ,977243219,812 Sunset Blvd ,New York,12-03-2018,08/16/2021,Keyboard,5,Electronics,-458.74
+CUST-100686,JANE JACKSON,70,janejacksongmail.com,+1-1690641279,733 Main St,Houston,02-08-2022,05/02/2024,Tablet,1,Home Tech,9095.47
+CUST-100687,Anna Thomas,59,annathomas@outlook.com ,+1-8860581831,600 Elm Street,Houston,03-20-2022,2022/05/08,Smart Watch, 2,Electronics,-64.42
+CUST-100688,JOHN MARTIN,67,johnmartin@outlook.com ,087208843005,Apt 28,Chicago,2023-04-09,11-10-2025,Mouse,4,Electronics,Rp 2.423.403
+CUST-100689,Robert Jackson,37, robertjackson@mail.com, 49148142478,Apt 30,LA,2019-09-19,01-01-2021,,2,electronics,Rp 1.001.331
+CUST-100690,David White,56,davidwhite@yahoo,724717494,904 Main St,New York,08-29-2025,03/19/2028,Keyboard, 2,electronics,1367.51
+CUST-100691,David Thomas,68,davidthomasgmail.com,710350100,451 Main St,LA,2023-04-04,08-02-2023,Mouse,5,ELECTRONICS,5565.47
+CUST-100692,ROBERT SMITH,54,robertsmith@yahoo,+1-4511120741,9 Main St, Houston ,26/10/2018,2019/06/18,Phone,3,Tech,1784.82
+CUST-100693,Michael Jackson,43, michaeljackson@mail.com,088476107796,410 Sunset Blvd ,New York,08-22-2022,2022/06/18,Monitor,4,Gadgets,5348.16
+CUST-100694,Emily White,52,emilywhite@yahoo,673015250,707 Elm Street,Houston,09/04/2019,26-11-2020,Phone, 1,electronics,6729.62
+CUST-100695,Linda Johnson,51,lindajohnson@gmail.com,085961388676,Apt 6,Chcago,2022-05-20,2025/01/17,Tablet, 1,ELECTRONICS,7110.67
+CUST-100696,John Martin,67, johnmartin@mail.com,081360183224,952 Sunset Blvd ,Los Angeles,21/08/2022,2023/07/08,Keyboard, 2,Home Tech,6274.13
+CUST-100697,Linda Anderson,33,lindaanderson@gmail.com,174106824,104 Main St,Phoenix,2024-01-20,2026/07/18,Phone,2,Electronics,6607.71
+CUST-100698,Robert Brown,55, robertbrown@mail.com,+1-8638724062,94 Main St,nyc,07-07-2025,08/12/2026,Headphones,3,electronics,-162.14
+CUST-100699,Emily Jackson,67,emilyjackson@gmail.com,946827016,814 Main St,Phoenix,25/09/2022,03-06-2023,Keyboard,4,Gadgets,2379.84
+CUST-100700,Linda Thomas,31,lindathomas@outlook.com ,522528965,948 Sunset Blvd ,New York,08/05/2020,22-09-2020,Phone,3,Tech,-79.35
+CUST-100701,David Anderson,67,davidandersongmail.com,089151955773,Apt 43,Los Angeles,16/06/2021,13-06-2022,Phone,1,,6362.53
+CUST-100702,Michael Jackson,43,michaeljackson@gmail.com, 82568266508,Apt 10,Houston,07-27-2022,2025/04/08,Smart Watch,5,electronics,Rp 9.403.431
+CUST-100703,Linda White,49,lindawhite@gmail.com, 34963638615,300 Elm Street,LA,05/10/2024,2027/04/15,Keyboard,4,Tech,6565.61
+CUST-100704,Michael White,55,michaelwhite@outlook.com ,083593775095,921 Sunset Blvd ,LA,15/06/2023,2023/06/16,Tablet, 1,electronics,7833.29
+CUST-100705,Linda Johnson,65,lindajohnsongmail.com,082353352723,Apt 50,LA,05/03/2025,2025/10/12,Mouse,3,Electronics,Rp 8.292.002
+CUST-100706,Robert Smith,39,robertsmithgmail.com, 50921504189,Apt 3, Houston ,2022-03-29,2023/02/10,Mouse,2,electronics,4715.33
+CUST-100707,Jane Smith,41,janesmith@outlook.com , 48778674999,97 Sunset Blvd ,Los Angeles,10-24-2020,2021/07/12,Phone,4,ELECTRONICS,-475.0
+CUST-100708,Robert Johnson,74,robertjohnson@yahoo,+1-5184405241,537 Main St,Chicago,09/01/2025,13-02-2026,Headphones, 1,electronics,-95.73
+CUST-100709,Sarah Johnson,42,sarahjohnson@gmail.com,+1-1186631548,720 Elm Street,New York,2019-04-03,05-03-2021,Keyboard, 2,Electronics,-480.49
+CUST-100710,Linda Johnson,64,lindajohnson@yahoo,086501150161,170 Main St,LA,07-05-2019,30-12-2019,Tablet,4,Home Tech,Rp 6.152.326
+CUST-100711,John Jackson,39,johnjacksongmail.com, 95229802337,365 Elm Street,New York,05-08-2024,04/19/2025,Keyboard,4,ELECTRONICS,3585.49
+CUST-100712,EMILY HARRIS,58, emilyharris@mail.com,+1-1728101675,807 Main St,Phoenix,2025-08-23,05/13/2025,Tablet,5,Tech,Rp 1.863.987
+CUST-100713,david jackson,73,davidjackson@outlook.com ,+1-8736743579,202 Elm Street,Los Angeles,31/05/2025,08/27/2027,, 1,,Rp 981.063
+CUST-100714,Anna Brown,67,annabrown@outlook.com , 23867545669,932 Sunset Blvd , Houston ,05-06-2025,08/26/2025,Smart Watch, 3,Home Tech,3705.99
+CUST-100715,Jane Anderson,33,janeanderson@gmail.com,+1-1457377514,Apt 7,Chcago,2024-12-28,2026/07/17,Headphones,2,Electronics,5799.68
+CUST-100716,Chris Jackson,21,chrisjacksongmail.com,085461775633,Apt 12,Chcago,11-05-2025,2027/03/18,Smart Watch, 2,Electronics,Rp 9.051.808
+CUST-100717,Anna White,63,annawhitegmail.com,578160175,140 Main St,nyc,2019-02-05,2018/12/01,Headphones,4,Gadgets,7497.16
+CUST-100718,David Jackson,26, davidjackson@mail.com,082324888168,58 Main St,Houston,11-17-2019,23-01-2022,Headphones,3,,8286.44
+CUST-100719,Emily Johnson,23,emilyjohnson@yahoo,486653685,76 Elm Street,Chcago,2018-03-03,06/22/2018,Monitor, 1,Tech,-230.12
+CUST-100720,MICHAEL BROWN,40, michaelbrown@mail.com, 62436370007,Apt 42,Chicago,2018-01-29,06-11-2017,,2,Gadgets,7573.43
+CUST-100721,Chris Anderson,67,chrisandersongmail.com,+1-1918503243,875 Main St,Los Angeles,11/02/2025,2025/09/12,Mouse,1,Gadgets,5790.01
+CUST-100722,jane jackson,21, janejackson@mail.com,+1-7544647182,965 Sunset Blvd ,Los Angeles,2020-11-03,2022/02/18,Mouse,1,,-48.75
+CUST-100723,John Thomas,39,johnthomas@yahoo,+1-8604390177,907 Elm Street,Chicago,11-18-2021,2022/05/09,Smart Watch, 2,,6464.11
+CUST-100724,John White,63,johnwhite@yahoo, 31407328240,850 Sunset Blvd ,Chcago,2020-03-29,12-07-2022,Headphones,4,electronics,-481.69
+CUST-100725,Robert Johnson,26,robertjohnsongmail.com, 07891165816,479 Elm Street,Chicago,07-16-2022,11/14/2024,Camera, 1,Electronics,4633.08
+CUST-100726,Jane Thomas,40,janethomas@outlook.com , 80385493563,364 Sunset Blvd ,LA,2023-01-01,03-01-2024,Camera, 1,Gadgets,8117.48
+CUST-100727,Linda Thomas,70, lindathomas@mail.com, 46578898180,364 Sunset Blvd ,Houston,07-20-2019,18-07-2021,,3,Tech,Rp 4.377.096
+CUST-100728,Michael Johnson,24, michaeljohnson@mail.com, 80996310016,642 Main St,LA,22/04/2018,08/11/2019,Monitor,1,Electronics,Rp 3.370.991
+CUST-100729,David Taylor,38,davidtaylor@yahoo,086667201224,859 Sunset Blvd ,Los Angeles,02-05-2019,08-08-2021,Monitor,2,Electronics,Rp 2.138.648
+CUST-100730,Anna White,45,annawhite@yahoo,083565235935,255 Main St, Houston ,01-06-2022,29-12-2022,Headphones,1,Electronics,-290.4
+CUST-100731,Linda Martin,73,lindamartingmail.com,253019073,417 Sunset Blvd ,New York,06-28-2022,11-06-2024,Phone,1,Electronics,5019.43
+CUST-100732,anna brown,55,annabrown@gmail.com,899311922,Apt 26,LA,2021-08-04,06/25/2023,Keyboard,4,electronics,-438.23
+CUST-100733,Linda Harris,68,lindaharrisgmail.com,084357787638,561 Elm Street,Phoenix,02-07-2024,11-03-2026,Laptop,2,Electronics,6895.09
+CUST-100734,Michael Smith,53,michaelsmith@yahoo, 82085849675,794 Elm Street,New York,2021-01-04,30-05-2023,Tablet, 2,Home Tech,8142.14
+CUST-100735,Michael Taylor,57,michaeltaylorgmail.com,089109713787,599 Elm Street,Houston,2025-09-13,01/31/2028,Smart Watch, 1,Electronics,2810.35
+CUST-100736,LINDA BROWN,45,lindabrown@outlook.com , 12815527076,Apt 5,Chicago,06-22-2023,2023/03/18,Smart Watch, 1,electronics,7343.98
+CUST-100737,Linda Jackson,33,lindajackson@outlook.com ,562815039,747 Sunset Blvd ,Chcago,2024-09-12,06/09/2025,Smart Watch,3,,4335.23
+CUST-100738,Jane Harris,71,janeharris@yahoo,+1-6481689367,Apt 22,Chcago,2020-03-20,09/22/2021,Smart Watch, 1,Electronics,4032.88
+CUST-100739,Robert Harris,48, robertharris@mail.com,+1-0724242703,Apt 22,Los Angeles,13/05/2018,05/29/2020,Tablet,4,electronics,2738.36
+CUST-100740,Chris Johnson,23, chrisjohnson@mail.com,080450850783,79 Sunset Blvd ,nyc,2025-07-04,2027/07/14,Smart Watch,3,Gadgets,1192.11
+CUST-100741,John Harris,72,johnharrisgmail.com,089998657938,759 Main St,Houston,09/01/2024,01/08/2024,Phone,2,ELECTRONICS,Rp 2.920.054
+CUST-100742,emily martin,40,emilymartingmail.com,+1-7308322605,845 Elm Street,Chcago,14/04/2023,2025/10/25,Phone, 3,ELECTRONICS,9027.2
+CUST-100743,Sarah Anderson,52,sarahanderson@gmail.com,189911464,500 Main St,Houston,06-23-2021,02-01-2022,Keyboard, 2,ELECTRONICS,7895.89
+CUST-100744,David Johnson,44,davidjohnsongmail.com,+1-7074747704,Apt 49, Houston ,03-05-2022,04/18/2023,Smart Watch,5,,Rp 3.011.665
+CUST-100745,John Taylor,46, johntaylor@mail.com, 76758485532,214 Elm Street, Houston ,14/01/2021,04/02/2022,Mouse,1,Electronics,-332.98
+CUST-100746,Robert Smith,67,robertsmithgmail.com, 33628754481,99 Main St,LA,2023-02-12,08/21/2024,Monitor,2,electronics,Rp 7.967.368
+CUST-100747,Chris Anderson,21,chrisandersongmail.com,+1-2892682047,433 Elm Street,Los Angeles,2018-07-27,15-11-2018,Mouse,5,electronics,2451.73
+CUST-100748,DAVID SMITH,40,davidsmith@gmail.com,+1-3375651442,486 Main St,Chcago,2020-07-27,2020/05/14,Camera,4,electronics,2288.08
+CUST-100749,Linda Martin,72,lindamartin@gmail.com, 22125963235,388 Sunset Blvd ,Chicago,05-03-2025,09/09/2027,Mouse,1,Gadgets,3928.15
+CUST-100750,John Johnson,70,johnjohnson@outlook.com , 25113057850,664 Elm Street,Chicago,2022-11-25,19-12-2024,Laptop, 3,ELECTRONICS,6530.65
+CUST-100751,Sarah Johnson,39, sarahjohnson@mail.com,084584188547,Apt 37,nyc,20/03/2023,04-04-2023,Monitor,4,Tech,Rp 3.716.022
+CUST-100752,JOHN MARTIN,21,johnmartin@gmail.com,083083817760,Apt 1,Phoenix,26/12/2023,31-10-2025,Monitor,1,Tech,-183.49
+CUST-100753,Emily Anderson,69,emilyanderson@gmail.com,088954572150,244 Sunset Blvd ,Chcago,2023-12-14,31-03-2025,Mouse,3,Home Tech,1600.0
+CUST-100754,Jane White,67,janewhite@outlook.com ,084298655081,674 Main St,New York,14/02/2023,2023/08/18,Phone, 1,,2789.93
+CUST-100755,Michael Johnson,60, michaeljohnson@mail.com,088217166441,160 Main St,Los Angeles,2018-05-21,2020/02/14,Keyboard,5,Home Tech,9437.27
+CUST-100756,emily anderson,41,emilyandersongmail.com, 22696988697,739 Elm Street,Phoenix,06/04/2021,18-08-2021,,5,Electronics,479.0
+CUST-100757,ANNA BROWN,48,annabrowngmail.com,083057327589,662 Elm Street,Chicago,07/04/2024,06/25/2024,Keyboard,2,,Rp 914.757
+CUST-100758,robert thomas,59,robertthomas@outlook.com ,+1-1637727337,Apt 29,New York,2025-10-19,11/03/2026,Smart Watch, 1,Gadgets,1168.59
+CUST-100759,Robert Taylor,67,roberttaylor@outlook.com ,327117299,147 Elm Street,Phoenix,11-07-2024,2024/11/30,Tablet, 2,Gadgets,3897.73
+CUST-100760,John Jackson,45, johnjackson@mail.com,+1-6989828609,Apt 29,Phoenix,12/02/2023,2022/11/07,Monitor,1,electronics,5886.63
+CUST-100761,Chris Harris,54, chrisharris@mail.com,+1-7656390814,358 Elm Street,Chicago,2022-01-21,12-03-2023,Headphones, 1,Gadgets,4714.02
+CUST-100762,Sarah Thomas,30,sarahthomasgmail.com,768424743,56 Sunset Blvd ,New York,08/07/2018,19-07-2020,Mouse,5,,7985.19
+CUST-100763,David Thomas,50,davidthomasgmail.com,+1-1372534135,105 Elm Street,Los Angeles,18/11/2020,08/08/2020,Camera,5,ELECTRONICS,8104.37
+CUST-100764,David Smith,59,davidsmith@yahoo,084615171050,978 Sunset Blvd ,Houston,06-22-2018,07/01/2018,Camera, 1,Electronics,Rp 2.224.214
+CUST-100765,john johnson,42,johnjohnsongmail.com,506493016,Apt 33,Chcago,01-31-2024,25-01-2025,Phone,3,ELECTRONICS,Rp 9.805.859
+CUST-100766,Anna White,50,annawhite@yahoo,677907917,Apt 19,Chcago,05-07-2018,15-10-2018,Mouse, 2,Electronics,Rp 575.222
+CUST-100767,Sarah Johnson,74, sarahjohnson@mail.com,+1-8688430178,474 Sunset Blvd ,Phoenix,22/11/2018,2020/08/20,Laptop, 3,Tech,1289.07
+CUST-100768,Robert Smith,51, robertsmith@mail.com,084145885212,924 Main St,Chcago,2018-10-15,2021/07/08,Smart Watch,4,Gadgets,7555.06
+CUST-100769,Robert Martin,43,robertmartin@gmail.com,+1-1674268061,181 Main St,Los Angeles,12-01-2018,26-12-2019,Tablet, 3,Home Tech,-30.57
+CUST-100770,Jane Brown,67,janebrown@gmail.com, 38394605127,928 Main St,Chicago,2020-11-07,2021/04/13,Laptop,4,electronics,-444.51
+CUST-100771,Chris Taylor,46,christaylor@yahoo, 51518471175,175 Elm Street, Houston ,24/05/2020,20-12-2020,Tablet, 1,Electronics,5497.43
+CUST-100772,LINDA MARTIN,55, lindamartin@mail.com,+1-4517737575,449 Elm Street,Chcago,2025-05-10,06/16/2027,Laptop,2,Home Tech,5380.28
+CUST-100773,Michael Taylor,38, michaeltaylor@mail.com, 31970304232,491 Elm Street,Houston,11-08-2019,05-01-2022,Headphones,5,,Rp 6.511.923
+CUST-100774,Sarah Martin,33,sarahmartingmail.com, 25331108294,915 Main St,New York,26/07/2019,01-11-2019,Monitor, 2,Tech,Rp 2.657.432
+CUST-100775,MICHAEL MARTIN,27, michaelmartin@mail.com,+1-9758335469,652 Main St,LA,09-28-2022,17-04-2025,Headphones,2,Home Tech,3153.57
+CUST-100776,Sarah Taylor,67, sarahtaylor@mail.com, 29718036626,Apt 1,Los Angeles,2020-04-10,2021/06/16,Camera,3,Electronics,-143.92
+CUST-100777,Jane Thomas,75,janethomas@outlook.com , 56906181345,154 Elm Street,Phoenix,04-13-2020,08/04/2022,Headphones,1,Electronics,4942.53
+CUST-100778,DAVID WHITE,69,davidwhite@yahoo,084303364085,612 Main St,Houston,2024-10-28,18-02-2027,Laptop,5,Electronics,814.87
+CUST-100779,Michael Smith,32, michaelsmith@mail.com, 91346486972,51 Elm Street, Houston ,11-24-2018,2020/09/12,Camera,2,Gadgets,3329.24
+CUST-100780,JOHN THOMAS,48,johnthomasgmail.com,823095383,758 Main St,Chicago,08/08/2018,2020/10/24,Phone,5,electronics,897.34
+CUST-100781,Emily White,22, emilywhite@mail.com, 27654615535,946 Main St, Houston ,2021-06-16,2023/12/18,Smart Watch,2,Electronics,7779.14
+CUST-100782,Sarah Smith,62,sarahsmith@yahoo,+1-4291055065,169 Main St,Los Angeles,2018-03-18,24-06-2020,,2,ELECTRONICS,3727.04
+CUST-100783,Chris Taylor,71,christaylor@yahoo, 28490265258,541 Sunset Blvd , Houston ,2021-10-30,12/19/2021,Phone,2,Home Tech,675.55
+CUST-100784,Anna Brown,53,annabrown@gmail.com,081948697462,652 Elm Street,Chicago,25/12/2022,2023/12/21,Keyboard,3,Gadgets,-448.83
+CUST-100785,Linda Thomas,39,lindathomas@gmail.com,+1-8335780560,950 Elm Street, Houston ,04/04/2024,03-01-2024,Phone,1,Electronics,Rp 8.127.413
+CUST-100786,JANE JACKSON,45,janejacksongmail.com,184263139,40 Sunset Blvd ,New York,2021-04-07,11/18/2021,Camera, 2,Gadgets,4209.52
+CUST-100787,Michael Brown,21,michaelbrown@yahoo,663338352,901 Main St,LA,04/05/2024,27-11-2026,Smart Watch,2,electronics,-126.21
+CUST-100788,Jane Jackson,58, janejackson@mail.com,+1-2485744141,793 Sunset Blvd ,LA,11-25-2018,19-06-2020,Monitor,4,electronics,Rp 5.864.114
+CUST-100789,Michael Jackson,28,michaeljackson@outlook.com ,859056811,Apt 34,Chcago,2024-06-11,2025/07/21,Tablet,1,Tech,4598.55
+CUST-100790,Anna Harris,60,annaharris@yahoo,087504943513,Apt 33,Houston,04-19-2022,2023/08/05,Monitor,2,Electronics,-284.71
+CUST-100791,SARAH HARRIS,50,sarahharris@gmail.com,+1-7809649484,271 Main St,Houston,30/03/2022,03/20/2023,Laptop,2,ELECTRONICS,6076.66
+CUST-100792,EMILY BROWN,75,emilybrown@outlook.com ,081589330361,870 Sunset Blvd ,Phoenix,11-20-2020,2021/03/08,Mouse, 1,Home Tech,3075.08
+CUST-100793,David Harris,44,davidharris@gmail.com,084044543194,955 Elm Street,LA,29/03/2025,2027/02/16,Smart Watch, 1,,4063.28
+CUST-100794,MICHAEL SMITH,26,michaelsmithgmail.com, 33366941706,443 Sunset Blvd ,Los Angeles,17/11/2019,12/09/2020,Smart Watch,2,ELECTRONICS,943.25
+CUST-100795,John Johnson,33,johnjohnson@yahoo,089833733500,Apt 43,Houston,2021-12-13,2023/10/16,Tablet,2,Gadgets,Rp 5.113.129
+CUST-100796,Linda Anderson,50,lindaanderson@yahoo,080049933101,500 Sunset Blvd ,Phoenix,06-04-2025,30-11-2025,, 3,ELECTRONICS,Rp 4.028.639
+CUST-100797,John Anderson,36,johnanderson@outlook.com ,087190256562,738 Sunset Blvd ,New York,2022-01-11,26-04-2023,Laptop,4,electronics,-399.2
+CUST-100798,Sarah Harris,45,sarahharris@outlook.com , 66256703522,47 Elm Street, Houston ,13/06/2022,03/24/2023,Camera,2,Electronics,Rp 640.637
+CUST-100799,John Brown,51,johnbrowngmail.com, 46713923390,85 Sunset Blvd ,New York,2021-01-30,12-04-2022,Phone, 2,Electronics,7375.6
+CUST-100800,linda anderson,56,lindaanderson@outlook.com ,081196274792,Apt 47,Chicago,14/12/2023,01/29/2024,Laptop,2,Electronics,-24.11
+CUST-100801,chris martin,42,chrismartin@gmail.com,240740070,89 Elm Street,Los Angeles,2024-05-04,07/30/2025,Camera, 2,ELECTRONICS,Rp 116.462
+CUST-100802,Michael Harris,38,michaelharris@outlook.com ,602629178,535 Main St,Phoenix,2021-12-11,2024/07/18,Laptop,5,,Rp 1.727.847
+CUST-100803,Robert Smith,34,robertsmithgmail.com,089617565052,197 Sunset Blvd ,New York,2024-09-01,25-12-2026,Camera,5,Electronics,Rp 9.576.942
+CUST-100804,Emily Smith,68,emilysmith@outlook.com ,986652436,214 Main St,Houston,02-16-2020,01/23/2021,Keyboard,5,,5271.86
+CUST-100805,Chris Thomas,41, christhomas@mail.com,+1-7948877659,245 Sunset Blvd ,New York,05-01-2022,30-04-2022,Headphones,2,Gadgets,-266.23
+CUST-100806,Linda Harris,49, lindaharris@mail.com, 75995391293,521 Main St, Houston ,06-21-2019,2020/08/15,, 3,,Rp 6.478.338
+CUST-100807,ANNA WHITE,72,annawhite@yahoo,086655274101,779 Elm Street,Chcago,08-29-2023,2025/10/08,Phone,5,Home Tech,Rp 7.182.646
+CUST-100808,Linda Brown,65,lindabrown@yahoo,961118534,31 Elm Street,Chicago,31/05/2025,2025/06/01,Camera,3,Tech,7752.05
+CUST-100809,JANE WHITE,21,janewhite@outlook.com ,209270031,199 Main St, Houston ,11-25-2018,07/12/2019,Camera,3,Tech,445.05
+CUST-100810,Sarah Taylor,62,sarahtaylorgmail.com,244275939,955 Main St,New York,2023-05-19,11/02/2023,Tablet,1,ELECTRONICS,Rp 8.698.602
+CUST-100811,Emily Johnson,29,emilyjohnsongmail.com,666036292,787 Sunset Blvd ,Los Angeles,11-16-2024,12/19/2026,Smart Watch,1,,Rp 5.672.151
+CUST-100812,Emily Harris,28,emilyharris@outlook.com ,087211010556,Apt 37,Houston,2019-06-12,2021/02/07,Camera,2,Gadgets,3690.8
+CUST-100813,Jane Smith,64,janesmithgmail.com,088888047294,558 Main St,nyc,05-17-2021,20-03-2023,Keyboard,5,ELECTRONICS,4541.95
+CUST-100814,Emily Johnson,25,emilyjohnson@gmail.com,+1-4524466509,29 Sunset Blvd ,LA,07-17-2019,16-04-2021,Monitor,3,Tech,Rp 7.626.537
+CUST-100815,John White,44, johnwhite@mail.com,+1-8464096677,Apt 2,Chicago,2025-04-15,03/28/2027,Keyboard,3,Gadgets,Rp 3.454.740
+CUST-100816,Michael Jackson,52,michaeljacksongmail.com,084978304303,493 Sunset Blvd ,New York,12-30-2023,17-05-2024,Headphones, 3,electronics,804.37
+CUST-100817,Chris Anderson,27, chrisanderson@mail.com, 60025984967,882 Main St,nyc,09/10/2019,2022/06/24,Keyboard,1,,641.17
+CUST-100818,anna thomas,36,annathomasgmail.com,005319008,Apt 44, Houston ,01-30-2023,2022/11/14,Keyboard,3,Tech,Rp 296.190
+CUST-100819,Sarah Johnson,49,sarahjohnsongmail.com,088995949306,811 Main St,Los Angeles,12-04-2021,08-07-2023,Tablet,2,ELECTRONICS,2161.72
+CUST-100820,Sarah Brown,69, sarahbrown@mail.com,080130764430,784 Sunset Blvd ,Chcago,09/08/2025,2026/07/02,Keyboard,4,electronics,-229.27
+CUST-100821,Linda Taylor,71, lindataylor@mail.com,+1-5801814103,271 Elm Street,Chcago,08-08-2025,2026/02/12,Mouse,3,Gadgets,-397.33
+CUST-100822,Linda Anderson,61,lindaandersongmail.com, 06823066087,317 Elm Street,Phoenix,2025-07-16,28-07-2027,Keyboard, 3,Gadgets,Rp 1.781.868
+CUST-100823,Linda Smith,66,lindasmith@yahoo,083875936831,205 Elm Street,New York,25/10/2018,10/29/2019,Keyboard,4,Gadgets,1426.77
+CUST-100824,Chris Thomas,68,christhomas@gmail.com,031845864,Apt 3,Phoenix,11-04-2019,19-12-2021,,4,Electronics,-156.29
+CUST-100825,EMILY HARRIS,36,emilyharris@yahoo,089540391618,585 Elm Street,nyc,06-13-2020,12/30/2021,Camera,2,electronics,Rp 7.928.250
+CUST-100826,Sarah Jackson,58,sarahjacksongmail.com,+1-6044229155,551 Main St,Phoenix,24/01/2023,09/06/2025,,2,ELECTRONICS,Rp 5.380.500
+CUST-100827,DAVID WHITE,48, davidwhite@mail.com, 67881817653,290 Main St, Houston ,09-12-2019,2021/05/27,Keyboard,4,Home Tech,2751.92
+CUST-100828,JOHN MARTIN,58,johnmartingmail.com, 26245322217,162 Sunset Blvd ,Phoenix,03-08-2025,21-10-2026,Laptop,4,Tech,9168.59
+CUST-100829,Chris Smith,22, chrissmith@mail.com, 53805783930,805 Main St,New York,18/03/2020,02-09-2020,,1,,1505.71
+CUST-100830,CHRIS ANDERSON,54,chrisanderson@yahoo,463018544,Apt 15,New York,2025-01-24,12/19/2024,Laptop, 2,Gadgets,4992.97
+CUST-100831,Jane Anderson,44,janeanderson@outlook.com ,084394637729,797 Main St, Houston ,20/05/2019,30-11-2019,Headphones, 2,electronics,6094.95
+CUST-100832,Michael Smith,27,michaelsmith@gmail.com,845333849,Apt 44,Phoenix,03-30-2021,10/13/2021,Phone,4,Home Tech,3086.01
+CUST-100833,David Brown,36,davidbrowngmail.com,+1-2054147098,344 Elm Street,Houston,03-25-2025,21-11-2025,Mouse,1,Gadgets,Rp 4.765.354
+CUST-100834,Emily White,54,emilywhite@outlook.com , 97322723148,Apt 10,Los Angeles,02/08/2018,14-09-2018,Camera, 1,Gadgets,-492.83
+CUST-100835,Linda Taylor,56,lindataylor@outlook.com ,081644800023,220 Main St, Houston ,01/06/2022,12/11/2022,Mouse,4,,1521.79
+CUST-100836,Jane Brown,29,janebrown@yahoo,086023997707,260 Elm Street,Los Angeles,2018-03-10,2018/04/13,Smart Watch,5,Tech,-161.11
+CUST-100837,Sarah Jackson,63,sarahjackson@gmail.com,+1-0176566584,330 Sunset Blvd ,Chicago,05-30-2024,10/06/2024,Phone,2,Home Tech,Rp 6.772.251
+CUST-100838,Chris Thomas,74, christhomas@mail.com,086799718589,Apt 20,Chicago,08-24-2022,07/09/2022,Laptop,3,,8498.78
+CUST-100839,ANNA BROWN,45,annabrown@outlook.com ,087879383159,287 Sunset Blvd ,LA,27/11/2018,06-02-2019,Phone,3,Home Tech,Rp 1.052.124
+CUST-100840,Chris Brown,71,chrisbrowngmail.com, 95086081319,678 Main St,Chicago,07-16-2022,13-08-2024,Laptop, 2,Electronics,7624.48
+CUST-100841,Emily Jackson,48,emilyjackson@outlook.com ,080578383572,Apt 11, Houston ,10-04-2024,05/15/2026,Mouse,1,Electronics,8414.66
+CUST-100842,robert smith,22, robertsmith@mail.com,720948458,869 Sunset Blvd ,Los Angeles,01/12/2021,2023/05/07,Phone, 1,Home Tech,-268.13
+CUST-100843,MICHAEL SMITH,63, michaelsmith@mail.com, 52205066915,596 Sunset Blvd ,New York,22/12/2024,2025/11/01,Phone,4,Electronics,Rp 9.610.670
+CUST-100844,Linda Thomas,70,lindathomasgmail.com,084770869234,93 Main St,Los Angeles,19/10/2021,2024/06/04,Headphones, 1,Tech,7372.07
+CUST-100845,John Taylor,67,johntaylorgmail.com,087579264724,912 Main St, Houston ,2022-09-29,18-04-2023,Mouse, 1,Gadgets,Rp 9.240.411
+CUST-100846,David Thomas,67,davidthomas@gmail.com,+1-6873612474,508 Elm Street,Los Angeles,2021-06-25,07/31/2023,Smart Watch,3,Electronics,4206.9
+CUST-100847,Anna Smith,40,annasmith@yahoo,463135189,Apt 48,Chcago,2025-01-09,2026/10/22,Smart Watch,3,Home Tech,-272.16
+CUST-100848,Sarah Taylor,67, sarahtaylor@mail.com,+1-1782904082,Apt 22,Phoenix,26/02/2024,11/10/2023,Laptop,2,,1891.82
+CUST-100849,Linda Johnson,59, lindajohnson@mail.com,080740617026,203 Main St,New York,06-19-2020,09/28/2021,Tablet, 1,,Rp 3.836.406
+CUST-100850,Anna Johnson,56,annajohnson@yahoo,+1-3888222400,329 Elm Street,Chcago,2018-04-12,02/14/2019,Smart Watch, 3,electronics,6828.73
+CUST-100851,Sarah Brown,32,sarahbrown@gmail.com,+1-9878167152,698 Elm Street,nyc,04-21-2024,10/02/2025,Headphones,4,Home Tech,5161.04
+CUST-100852,Michael Anderson,57, michaelanderson@mail.com,385909334,937 Main St,New York,09-12-2018,16-11-2020,Headphones,1,ELECTRONICS,Rp 1.002.626
+CUST-100853,Anna White,58,annawhite@outlook.com , 19743536372,Apt 10, Houston ,01-28-2019,18-04-2021,Keyboard,4,Gadgets,1620.67
+CUST-100854,David Taylor,40,davidtaylor@yahoo,754191797,Apt 42,Chcago,02-24-2018,04-10-2018,Camera,3,Gadgets,336.04
+CUST-100855,John White,24,johnwhite@yahoo,+1-3507309889,Apt 30,Chcago,08-22-2024,2026/03/16,Mouse,4,Electronics,Rp 1.405.836
+CUST-100856,linda anderson,28,lindaanderson@outlook.com ,086282721930,197 Elm Street,Chicago,06-01-2023,06/09/2023,Phone, 2,electronics,-135.56
+CUST-100857,Emily Smith,28,emilysmithgmail.com,976112715,286 Elm Street,Chcago,05/09/2018,11/15/2020,Laptop,2,Tech,-436.16
+CUST-100858,Emily Harris,47,emilyharrisgmail.com, 68400929843,781 Sunset Blvd , Houston ,27/12/2018,01-10-2020,Headphones,4,,286.24
+CUST-100859,chris harris,22,chrisharris@gmail.com,088940521,Apt 26,New York,09/11/2020,07/08/2023,Phone, 3,Electronics,7783.5
+CUST-100860,Linda Smith,27, lindasmith@mail.com, 71397565644,760 Main St,LA,12-23-2019,2021/03/05,Keyboard,2,ELECTRONICS,543.14
+CUST-100861,Anna White,33,annawhite@yahoo,+1-6846728425,26 Main St,LA,15/04/2018,04/18/2019,Smart Watch, 2,Home Tech,Rp 4.596.888
+CUST-100862,John Martin,26,johnmartin@yahoo,084664427984,914 Sunset Blvd ,LA,04-03-2019,23-03-2019,Phone, 3,,Rp 7.400.648
+CUST-100863,Sarah Taylor,68,sarahtaylor@outlook.com ,082448547559,161 Elm Street,Chicago,10/10/2018,02/26/2021,Headphones,1,ELECTRONICS,2483.08
+CUST-100864,Linda Anderson,50,lindaanderson@gmail.com,236445920,936 Sunset Blvd ,Phoenix,07/06/2025,09/17/2026,Headphones, 2,Tech,5701.77
+CUST-100865,John Jackson,54,johnjackson@gmail.com,354774820,Apt 45, Houston ,2021-08-17,2022/11/07,Keyboard,2,ELECTRONICS,3766.08
+CUST-100866,Jane Anderson,27, janeanderson@mail.com,437693644,738 Sunset Blvd ,Los Angeles,2025-10-17,12/17/2026,, 2,,5651.42
+CUST-100867,David Taylor,24,davidtaylor@gmail.com,968451213,807 Sunset Blvd , Houston ,2023-02-09,25-06-2025,Camera,3,Tech,910.99
+CUST-100868,Emily Smith,54, emilysmith@mail.com,042372495,699 Main St,nyc,2023-11-15,2024/05/05,Laptop,2,,-52.91
+CUST-100869,Anna Thomas,63,annathomasgmail.com, 50999005977,188 Main St,New York,2020-05-15,2022/05/08,Monitor, 2,,8059.75
+CUST-100870,Anna White,49,annawhite@yahoo, 31266099454,54 Main St,Chicago,2023-07-17,21-06-2023,Smart Watch, 1,Gadgets,4306.99
+CUST-100871,Jane Jackson,33,janejackson@yahoo,082692805675,336 Elm Street,Phoenix,08-23-2024,09-03-2026,Monitor,5,Gadgets,Rp 6.640.970
+CUST-100872,David Johnson,60,davidjohnsongmail.com,+1-4505840410,773 Sunset Blvd ,nyc,13/12/2022,18-07-2023,Smart Watch,3,Electronics,6250.21
+CUST-100873,Emily Martin,68,emilymartingmail.com,+1-4934051944,Apt 44,nyc,2025-02-09,04/10/2025,Headphones,2,ELECTRONICS,3190.13
+CUST-100874,John Taylor,74,johntaylor@yahoo, 71880372275,336 Elm Street,Chcago,22/01/2018,2017/10/17,Monitor, 3,Gadgets,-250.5
+CUST-100875,DAVID MARTIN,66, davidmartin@mail.com,+1-8532638581,763 Sunset Blvd , Houston ,2025-05-08,04/24/2026,Tablet,1,electronics,Rp 391.045
+CUST-100876,emily jackson,70,emilyjackson@yahoo, 85383269113,970 Elm Street,Phoenix,01/12/2021,2024/03/13,Smart Watch,2,Electronics,2441.73
+CUST-100877,Linda White,62,lindawhite@outlook.com ,379777715,Apt 18,Chcago,06-02-2020,03/21/2022,Monitor,3,Home Tech,Rp 6.823.736
+CUST-100878,Sarah Harris,59, sarahharris@mail.com, 54273342292,903 Sunset Blvd ,Phoenix,04-10-2021,12/11/2022,Monitor, 2,electronics,1360.43
+CUST-100879,Linda Johnson,43, lindajohnson@mail.com,082519908226,360 Main St,Phoenix,11-18-2021,03/09/2023,Mouse,5,ELECTRONICS,8070.45
+CUST-100880,David Thomas,73,davidthomas@yahoo,087822137319,184 Main St,Chcago,03-11-2025,08/06/2026,Headphones, 3,Home Tech,-153.03
+CUST-100881,DAVID JOHNSON,21, davidjohnson@mail.com, 98402637652,923 Main St,Chcago,29/12/2020,09/18/2020,Camera,4,Tech,676.75
+CUST-100882,Emily Anderson,54,emilyanderson@gmail.com, 06817796827,Apt 24,Phoenix,03/05/2025,02/07/2025,Phone,2,ELECTRONICS,4294.41
+CUST-100883,Linda Anderson,55,lindaanderson@gmail.com, 96329803037,809 Elm Street,New York,2023-06-18,03/02/2026,Laptop,4,,4825.83
+CUST-100884,David Jackson,41,davidjackson@gmail.com, 55414744297,Apt 19,New York,2025-11-17,25-12-2027,Monitor,2,Gadgets,7236.06
+CUST-100885,jane johnson,53,janejohnson@gmail.com,815015943,993 Main St,Phoenix,2021-06-02,12/20/2022,Headphones, 3,,2603.15
+CUST-100886,Sarah Jackson,47,sarahjacksongmail.com, 57097401375,Apt 17,Los Angeles,2023-08-14,09/03/2025,Laptop,1,electronics,-378.73
+CUST-100887,Emily Johnson,59, emilyjohnson@mail.com,468294328,20 Sunset Blvd , Houston ,2019-06-23,07/13/2020,Phone,5,ELECTRONICS,-325.06
+CUST-100888,SARAH JACKSON,29, sarahjackson@mail.com, 89972962853,994 Sunset Blvd ,Houston,07-16-2019,2019/06/23,Phone, 3,Electronics,-250.27
+CUST-100889,Robert Thomas,32,robertthomas@gmail.com,089887494028,638 Main St,Phoenix,10/08/2018,05/01/2021,Laptop,5,Home Tech,-204.92
+CUST-100890,Jane Anderson,34,janeanderson@gmail.com,+1-3793092278,326 Sunset Blvd ,Los Angeles,04-13-2023,06/13/2024,Laptop,1,Tech,Rp 757.622
+CUST-100891,Jane Smith,44,janesmith@gmail.com, 61308462466,Apt 1,Chcago,2025-06-12,07/21/2026,Mouse,2,Home Tech,Rp 3.944.173
+CUST-100892,Sarah Anderson,33, sarahanderson@mail.com,977412297,Apt 11,Phoenix,06-14-2020,23-06-2022,Laptop,5,Electronics,7424.22
+CUST-100893,Michael White,29,michaelwhite@yahoo, 44710110802,444 Sunset Blvd ,New York,29/06/2021,2023/07/10,Phone, 3,Gadgets,2526.84
+CUST-100894,John Brown,23,johnbrowngmail.com,775576884,546 Sunset Blvd , Houston ,25/01/2023,12-03-2025,Headphones, 1,electronics,3297.19
+CUST-100895,Anna Jackson,74,annajacksongmail.com,082632033489,44 Sunset Blvd , Houston ,2023-01-08,06-05-2023,Headphones,1,Tech,Rp 2.536.523
+CUST-100896,Robert Taylor,22,roberttaylor@yahoo,080405094943,64 Sunset Blvd ,Chicago,23/03/2025,04-08-2025,Tablet, 3,Gadgets,4175.54
+CUST-100897,Jane Taylor,71,janetaylor@outlook.com ,082157159038,653 Elm Street,Chicago,2020-01-01,2020/06/20,Monitor,1,Tech,4690.88
+CUST-100898,Jane Harris,37,janeharrisgmail.com,+1-7739818998,753 Sunset Blvd ,Chicago,03/11/2022,14-03-2023,Keyboard,4,ELECTRONICS,2792.2
+CUST-100899,John Anderson,61,johnanderson@yahoo,085716364891,932 Sunset Blvd ,Phoenix,02/09/2021,11/25/2021,Monitor, 3,Electronics,7235.31
+CUST-100900,Emily Jackson,68,emilyjackson@outlook.com ,+1-3431371267,130 Elm Street,Chicago,2018-02-01,10/19/2019,Mouse, 1,ELECTRONICS,-134.81
+CUST-100901,Sarah Anderson,36,sarahanderson@yahoo,086600027102,309 Main St,nyc,30/12/2018,07/13/2020,Monitor,5,Home Tech,7751.12
+CUST-100902,Robert Smith,58,robertsmith@gmail.com,290744332,299 Sunset Blvd ,Los Angeles,27/04/2021,2023/10/09,, 3,electronics,Rp 2.955.569
+CUST-100903,Sarah Johnson,56,sarahjohnson@gmail.com,926018554,192 Sunset Blvd , Houston ,26/06/2025,2025/11/09,Mouse,3,,Rp 2.101.220
+CUST-100904,Jane Anderson,42,janeandersongmail.com,380982433,216 Main St,Chcago,2022-05-25,12-04-2024,Laptop, 2,Home Tech,-479.44
+CUST-100905,Emily Thomas,56,emilythomas@gmail.com,755911708,548 Sunset Blvd ,Los Angeles,02-17-2019,07/05/2019,Phone, 2,Electronics,Rp 3.720.270
+CUST-100906,Chris White,40,chriswhite@yahoo, 47427662775,Apt 44,New York,23/04/2020,05/15/2021,Laptop, 2,electronics,-156.42
+CUST-100907,Chris Harris,21,chrisharris@gmail.com, 54877459539,835 Sunset Blvd ,Chicago,07-20-2019,27-11-2020,Headphones,1,Gadgets,-232.91
+CUST-100908,MICHAEL BROWN,52,michaelbrown@outlook.com , 87497349625,701 Main St,LA,25/01/2020,27-04-2021,Laptop,3,electronics,Rp 4.338.998
+CUST-100909,David Martin,21,davidmartin@outlook.com ,+1-8729094563,Apt 21,LA,12-22-2022,09/11/2025,Monitor,5,Gadgets,Rp 1.551.981
+CUST-100910,Emily Martin,35,emilymartin@gmail.com,085236467130,Apt 38,New York,08/09/2018,11/14/2020,Keyboard, 1,,2358.67
+CUST-100911,Emily Brown,21,emilybrown@yahoo, 60979952742,979 Sunset Blvd ,nyc,07-21-2023,04/19/2024,, 3,Electronics,2395.6
+CUST-100912,David Taylor,22, davidtaylor@mail.com,815539549,449 Main St,nyc,06-26-2023,06/23/2025,Tablet,1,Gadgets,-226.0
+CUST-100913,SARAH JOHNSON,24, sarahjohnson@mail.com,+1-4813981305,854 Elm Street,Chicago,11/03/2024,19-11-2023,Phone,5,Gadgets,9790.08
+CUST-100914,Robert Martin,30,robertmartin@outlook.com ,000079486,354 Elm Street,nyc,2018-06-14,2019/07/24,Headphones,5,Home Tech,8812.96
+CUST-100915,anna johnson,24,annajohnsongmail.com,+1-7002148649,186 Elm Street,Chicago,2023-04-12,10/21/2023,Phone,4,Tech,-132.63
+CUST-100916,MICHAEL JOHNSON,49,michaeljohnson@outlook.com , 62425907266,Apt 34,Los Angeles,2023-07-29,26-05-2023,Mouse,5,Electronics,-88.92
+CUST-100917,Emily Anderson,49,emilyanderson@gmail.com,385081417,46 Elm Street, Houston ,2022-10-19,01/05/2023,Camera,4,Electronics,3369.63
+CUST-100918,Chris Brown,23,chrisbrown@yahoo, 43165215873,863 Elm Street,New York,12-12-2022,27-12-2022,Monitor,4,ELECTRONICS,2967.54
+CUST-100919,Emily Martin,57, emilymartin@mail.com,142122833,623 Elm Street,New York,2022-05-09,2024/01/29,Headphones, 3,Gadgets,-113.53
+CUST-100920,Emily White,55,emilywhite@outlook.com ,+1-6508352539,995 Elm Street,Chcago,09-13-2021,30-10-2022,Keyboard,1,,Rp 1.688.234
+CUST-100921,Michael Harris,32,michaelharrisgmail.com,088654891335,498 Elm Street,Chcago,10/03/2018,03/12/2018,,3,Gadgets,1857.63
+CUST-100922,SARAH HARRIS,29,sarahharrisgmail.com,634977161,876 Elm Street, Houston ,03-11-2019,22-11-2020,Monitor, 1,electronics,1060.71
+CUST-100923,Linda Johnson,56,lindajohnson@yahoo, 48191293896,637 Elm Street,Chicago,2018-09-18,2020/08/04,Camera,4,Home Tech,Rp 2.382.694
+CUST-100924,JOHN BROWN,74,johnbrown@yahoo,081423888145,947 Sunset Blvd ,Chicago,19/07/2019,03/24/2019,Monitor,5,ELECTRONICS,7000.17
+CUST-100925,Emily Jackson,57,emilyjackson@yahoo,+1-2408873254,608 Elm Street, Houston ,01-19-2023,04/30/2023,Camera,2,,5750.27
+CUST-100926,David Brown,74,davidbrown@gmail.com,087737916620,781 Sunset Blvd ,Chicago,2018-04-30,2019/06/29,Tablet, 1,Tech,4980.7
+CUST-100927,Chris Smith,50,chrissmith@yahoo,817760030,224 Sunset Blvd ,Chcago,08-08-2022,09/14/2022,Mouse,5,Electronics,Rp 7.856.420
+CUST-100928,David White,33,davidwhite@gmail.com, 87573131787,55 Elm Street,Chicago,12-24-2022,03/29/2023,,3,ELECTRONICS,Rp 6.074.004
+CUST-100929,Sarah Thomas,63, sarahthomas@mail.com,+1-3136597159,429 Sunset Blvd , Houston ,02/02/2018,17-01-2020,Keyboard,2,ELECTRONICS,5394.43
+CUST-100930,Sarah Smith,45,sarahsmith@outlook.com , 96119487589,409 Sunset Blvd ,Chcago,16/05/2021,2023/12/30,Keyboard, 3,Home Tech,5669.1
+CUST-100931,SARAH THOMAS,48,sarahthomas@yahoo,084809594869,Apt 23,Houston,26/02/2021,2022/07/30,Keyboard, 2,Tech,1398.98
+CUST-100932,Anna Anderson,52,annaanderson@outlook.com ,085301262066,367 Main St,Phoenix,2021-05-30,07/11/2022,Phone,3,Tech,Rp 6.258.186
+CUST-100933,Robert Johnson,62,robertjohnson@yahoo,277191236,992 Main St,Chcago,04-20-2024,06/10/2025,,4,electronics,Rp 4.967.536
+CUST-100934,Jane Brown,30,janebrown@outlook.com ,+1-1477027886,Apt 3,New York,2018-11-17,04/18/2021,Phone, 3,electronics,-266.96
+CUST-100935,Jane Harris,48, janeharris@mail.com,521779474,Apt 20,Los Angeles,2025-09-24,21-11-2027,Laptop, 1,ELECTRONICS,5606.76
+CUST-100936,Sarah Harris,65,sarahharris@outlook.com ,+1-5523105224,402 Sunset Blvd ,Phoenix,05-02-2024,20-06-2024,Monitor,4,Gadgets,-245.71
+CUST-100937,JOHN WHITE,59,johnwhite@outlook.com ,671099663,731 Sunset Blvd ,Phoenix,04-11-2022,2023/08/05,Keyboard,5,,-191.0
+CUST-100938,Anna Martin,58,annamartingmail.com,084634368324,834 Elm Street,New York,12-20-2018,2019/02/13,Camera, 3,Gadgets,-437.78
+CUST-100939,David White,23,davidwhite@outlook.com ,+1-3435658878,460 Main St,nyc,2021-01-11,18-02-2022,Keyboard, 3,ELECTRONICS,3490.0
+CUST-100940,Anna Jackson,69,annajacksongmail.com,952795153,226 Main St,Chicago,01/08/2023,2026/02/11,Headphones,2,Home Tech,4118.69
+CUST-100941,Sarah Taylor,60,sarahtaylor@gmail.com, 02827050710,461 Sunset Blvd , Houston ,06-21-2024,2024/09/07,Camera, 2,,Rp 9.918.930
+CUST-100942,MICHAEL SMITH,69,michaelsmith@outlook.com ,+1-0353547543,882 Elm Street,New York,31/03/2020,2020/01/19,Monitor,2,Home Tech,Rp 225.906
+CUST-100943,ROBERT HARRIS,66,robertharris@outlook.com ,+1-3775303410,882 Main St,Phoenix,05/11/2023,18-12-2024,,1,Home Tech,Rp 345.121
+CUST-100944,david thomas,72,davidthomas@outlook.com ,085876019534,Apt 33,Houston,2024-05-01,03/17/2026,Smart Watch,5,,-108.74
+CUST-100945,Chris Jackson,39, chrisjackson@mail.com,892354539,Apt 5,LA,2024-01-03,2025/02/02,Laptop, 3,Electronics,Rp 898.416
+CUST-100946,Emily Harris,53,emilyharrisgmail.com,081241276588,380 Main St,Chicago,2023-03-16,12/21/2024,Tablet,3,Electronics,Rp 3.412.945
+CUST-100947,Anna Johnson,66, annajohnson@mail.com, 86152908195,416 Elm Street,nyc,25/09/2022,2022/07/16,Monitor, 3,Tech,553.67
+CUST-100948,Anna Martin,26,annamartin@gmail.com,086913559694,167 Main St,New York,2025-08-21,20-12-2027,Headphones, 3,Home Tech,-495.84
+CUST-100949,John Taylor,40,johntaylor@outlook.com ,+1-8677180067,Apt 8,nyc,05/07/2020,2021/12/25,Phone,2,Electronics,-186.23
+CUST-100950,Sarah Johnson,62,sarahjohnson@outlook.com ,184274567,726 Sunset Blvd ,Chicago,20/03/2022,2024/12/01,,5,Electronics,Rp 8.592.982
+CUST-100951,Jane Anderson,25,janeanderson@outlook.com ,024520976,213 Main St,New York,10/05/2018,2019/08/13,Tablet,1,Tech,576.83
+CUST-100952,michael johnson,64,michaeljohnson@yahoo,084576010672,Apt 18,nyc,06-22-2020,09/28/2021,Smart Watch,2,Electronics,-213.28
+CUST-100953,Linda Thomas,68,lindathomasgmail.com,647879514,856 Elm Street, Houston ,23/04/2018,27-12-2018,Phone, 3,Home Tech,5294.71
+CUST-100954,michael anderson,51,michaelanderson@yahoo,498092342,Apt 18, Houston ,06-09-2023,22-01-2025,,5,Electronics,1313.52
+CUST-100955,Emily White,75,emilywhitegmail.com, 97365117391,245 Sunset Blvd , Houston ,10-27-2022,2025/04/01,Smart Watch,1,Home Tech,3908.17
+CUST-100956,ANNA TAYLOR,57,annataylor@outlook.com ,264473968,808 Sunset Blvd ,nyc,2018-06-21,2020/10/03,Camera, 2,electronics,-125.23
+CUST-100957,DAVID MARTIN,21,davidmartin@yahoo,057253592,Apt 37,Chcago,2018-11-08,08-10-2020,Smart Watch, 1,ELECTRONICS,Rp 5.350.497
+CUST-100958,Michael Taylor,49,michaeltaylor@outlook.com ,085811236881,Apt 5,Los Angeles,2021-07-14,11-09-2022,Mouse,5,Gadgets,7215.88
+CUST-100959,Chris Brown,59,chrisbrowngmail.com, 07477139415,Apt 31,Houston,01-22-2021,07/17/2023,Smart Watch,5,ELECTRONICS,-371.44
+CUST-100960,MICHAEL WHITE,45, michaelwhite@mail.com, 11264375187,Apt 18,Chcago,09-09-2023,2024/08/17,,1,ELECTRONICS,7899.78
+CUST-100961,Chris Thomas,21,christhomas@gmail.com,+1-0432950947,385 Elm Street,LA,2022-09-28,06/24/2022,Laptop,1,Home Tech,7605.6
+CUST-100962,Jane Anderson,56,janeanderson@yahoo,080005587452,Apt 5,Chcago,28/07/2021,2021/06/17,Laptop,4,Tech,2618.31
+CUST-100963,John Martin,49,johnmartingmail.com, 42302662549,438 Sunset Blvd ,nyc,2024-10-12,24-05-2027,Mouse,1,Home Tech,8217.93
+CUST-100964,Robert Taylor,31,roberttaylor@outlook.com ,159610149,Apt 35,Los Angeles,10/04/2020,2020/04/04,Laptop, 1,Gadgets,-15.75
+CUST-100965,MICHAEL JACKSON,72,michaeljackson@yahoo,080280448150,Apt 6,New York,22/09/2024,09/29/2024,,1,Tech,6529.99
+CUST-100966,emily white,39,emilywhite@outlook.com ,131464040,562 Elm Street,Phoenix,23/06/2018,09/01/2019,Headphones,2,Home Tech,6695.67
+CUST-100967,Linda Martin,35,lindamartin@outlook.com , 39172117084,774 Elm Street,Chcago,13/10/2020,01/06/2021,Smart Watch, 2,Tech,Rp 6.167.448
+CUST-100968,SARAH BROWN,38,sarahbrown@outlook.com ,086517142717,933 Elm Street,LA,26/02/2022,2023/08/30,Laptop, 2,ELECTRONICS,-341.49
+CUST-100969,Michael Anderson,71, michaelanderson@mail.com,+1-9733706314,265 Elm Street, Houston ,2024-11-02,17-03-2025,Camera,3,Home Tech,Rp 1.223.723
+CUST-100970,Jane Thomas,43,janethomasgmail.com,316712437,Apt 14, Houston ,12/08/2023,03/13/2024,Keyboard, 3,Tech,4903.11
+CUST-100971,Chris Anderson,60, chrisanderson@mail.com,082700920992,Apt 42,Chcago,09-11-2018,28-10-2019,Headphones,4,Tech,-449.39
+CUST-100972,Michael Brown,45,michaelbrown@yahoo,981431267,280 Main St, Houston ,2019-07-15,2019/09/12,Keyboard,2,ELECTRONICS,6826.49
+CUST-100973,sarah martin,24,sarahmartin@gmail.com,+1-4189470992,16 Sunset Blvd ,New York,08-23-2019,2022/05/12,Keyboard,1,,-428.2
+CUST-100974,Emily White,26,emilywhite@yahoo,086061607347,71 Main St,New York,2022-04-09,14-12-2021,Mouse,2,ELECTRONICS,2186.95
+CUST-100975,DAVID HARRIS,37,davidharris@yahoo,123021144,302 Sunset Blvd ,Houston,2024-08-29,2025/03/12,, 1,,965.47
+CUST-100976,Anna Harris,39,annaharrisgmail.com,+1-2954632157,738 Elm Street,Chicago,2021-09-30,2021/08/22,Phone, 2,Gadgets,1816.84
+CUST-100977,Linda Brown,59, lindabrown@mail.com,632207123,344 Elm Street,New York,2024-05-16,01/17/2026,Monitor, 1,Home Tech,1901.56
+CUST-100978,Robert Johnson,50,robertjohnson@yahoo,743495047,918 Main St, Houston ,12/12/2018,01/12/2019,Mouse,5,Electronics,6078.42
+CUST-100979,MICHAEL TAYLOR,29, michaeltaylor@mail.com, 62653595934,981 Elm Street, Houston ,08-31-2024,02/23/2025,Monitor,3,Electronics,Rp 4.944.601
+CUST-100980,Robert Martin,74,robertmartin@yahoo,+1-8526104928,Apt 43,Chcago,12/05/2023,11/04/2023,Monitor,4,Home Tech,-343.94
+CUST-100981,ROBERT ANDERSON,21, robertanderson@mail.com, 45462178904,563 Sunset Blvd ,Phoenix,2021-09-26,12/13/2021,,4,,-235.6
+CUST-100982,Jane Johnson,49,janejohnsongmail.com,572798932,17 Main St,Chcago,17/06/2022,19-01-2025,Mouse,2,,667.7
+CUST-100983,MICHAEL JACKSON,22,michaeljackson@gmail.com,023584001,292 Sunset Blvd ,nyc,12-14-2022,02/14/2025,Tablet,3,Home Tech,Rp 2.942.236
+CUST-100984,Emily Anderson,33, emilyanderson@mail.com,384566438,Apt 10,Chicago,28/01/2025,07-05-2027,Tablet, 1,ELECTRONICS,Rp 7.825.603
+CUST-100985,Sarah Anderson,73,sarahanderson@yahoo,051683108,Apt 18,New York,2024-11-04,04/15/2026,, 1,ELECTRONICS,5245.52
+CUST-100986,Linda Johnson,28,lindajohnson@yahoo,086623844740,907 Main St,Phoenix,2025-01-23,09-06-2027,Laptop,4,Gadgets,Rp 5.454.812
+CUST-100987,MICHAEL SMITH,67, michaelsmith@mail.com,+1-1196662807,Apt 36, Houston ,26/03/2018,11/03/2020,Smart Watch,2,Gadgets,9608.77
+CUST-100988,Jane Taylor,61,janetaylor@yahoo,954719894,995 Elm Street,Houston,08-07-2018,26-03-2019,Tablet, 2,Electronics,4828.87
+CUST-100989,Sarah Brown,75,sarahbrown@yahoo,083898525563,855 Main St,Chcago,22/04/2025,07/03/2026,Mouse, 3,ELECTRONICS,Rp 6.149.031
+CUST-100990,DAVID ANDERSON,69, davidanderson@mail.com, 64723796318,466 Main St,Phoenix,03-06-2024,01/12/2024,Headphones,4,,Rp 1.033.389
+CUST-100991,Robert Jackson,46,robertjackson@outlook.com ,+1-2189231559,393 Main St,New York,17/09/2023,12/19/2025,Smart Watch,4,Electronics,Rp 6.878.727
+CUST-100992,JOHN THOMAS,52,johnthomas@outlook.com ,082853740370,18 Main St,nyc,11-26-2020,11/27/2020,Tablet,4,Tech,-143.97
+CUST-100993,David Johnson,75, davidjohnson@mail.com,531887188,773 Main St,LA,08/12/2025,02-11-2025,Camera,2,Gadgets,-120.01
+CUST-100994,Michael Taylor,65,michaeltaylor@gmail.com, 68339355578,27 Sunset Blvd ,nyc,01-01-2021,2022/07/29,Tablet,3,Home Tech,Rp 9.519.835
+CUST-100995,John Johnson,64,johnjohnson@gmail.com,086561448586,142 Sunset Blvd ,Chcago,2019-02-17,12/05/2019,Laptop, 1,,Rp 8.094.088
+CUST-100996,Linda White,73,lindawhitegmail.com, 62301954710,463 Main St,nyc,30/10/2023,2023/11/13,Mouse, 1,electronics,Rp 6.910.773
+CUST-100997,Robert Jackson,33, robertjackson@mail.com, 52322603107,525 Sunset Blvd ,Chcago,01-07-2019,2018/09/30,Headphones,1,Home Tech,-65.19
+CUST-100998,Anna Martin,54,annamartingmail.com,086258103991,246 Sunset Blvd ,Chicago,01-05-2025,2027/09/18,Smart Watch,3,Electronics,-416.45
+CUST-100999,JANE JACKSON,64, janejackson@mail.com,+1-6492482081,Apt 40,Phoenix,06/07/2024,28-02-2025,Phone,3,Electronics,7994.57
+CUST-101000,Chris Martin,40,chrismartin@outlook.com ,725112192,Apt 47, Houston ,2025-12-21,03/23/2027,Keyboard, 3,Gadgets,-119.56
+CUST-101001,John Brown,30,johnbrown@gmail.com,107290129,528 Sunset Blvd ,Phoenix,12-06-2021,10-03-2024,Laptop, 3,Electronics,4976.14
+CUST-101002,Chris Jackson,39,chrisjackson@gmail.com,+1-2989274022,Apt 17,Houston,2021-05-06,03/08/2022,Keyboard,4,electronics,2590.78
+CUST-101003,John Thomas,44,johnthomas@yahoo,087877270492,35 Elm Street,LA,11/12/2022,25-03-2024,Tablet, 2,Home Tech,9510.61
+CUST-101004,John Harris,57,johnharris@yahoo,+1-4736054897,Apt 36,Chicago,09-28-2024,2027/01/16,Laptop, 1,Tech,4822.94
+CUST-101005,Chris Smith,51,chrissmith@outlook.com ,083205996419,337 Sunset Blvd , Houston ,06/12/2025,30-04-2028,,3,Electronics,-423.6
+CUST-101006,Michael Anderson,60,michaelanderson@yahoo,087151893895,6 Main St,Chcago,04-04-2025,02/22/2025,Keyboard, 3,Electronics,8482.86
+CUST-101007,Emily White,37,emilywhite@gmail.com,236023922,38 Sunset Blvd , Houston ,26/12/2024,06/22/2025,Camera,4,Gadgets,Rp 7.829.318
+CUST-101008,Jane White,32, janewhite@mail.com,256244798,960 Main St,Houston,03-09-2025,2026/06/02,Phone,2,Tech,Rp 1.763.377
+CUST-101009,robert smith,63,robertsmith@gmail.com, 57696439738,425 Sunset Blvd ,LA,2024-01-03,2023/10/06,Keyboard,5,ELECTRONICS,-22.78
+CUST-101010,Robert Taylor,62,roberttaylor@gmail.com,373900617,428 Elm Street,Phoenix,2018-04-20,2018/01/04,Smart Watch, 2,Electronics,6468.8
+CUST-101011,Jane Smith,65,janesmithgmail.com,352685312,416 Sunset Blvd ,LA,19/08/2021,03/15/2023,Laptop, 2,,3106.8
+CUST-101012,Emily Anderson,56,emilyanderson@yahoo,022123021,Apt 46,Houston,2025-05-19,08/06/2025,Headphones,4,Gadgets,Rp 4.299.674
+CUST-101013,JOHN JACKSON,47, johnjackson@mail.com,083099441530,Apt 32,Los Angeles,23/05/2018,18-07-2020,Tablet, 3,electronics,-412.13
+CUST-101014,Jane Smith,39,janesmith@outlook.com , 52867132135,939 Sunset Blvd , Houston ,2020-10-25,11/15/2020,Headphones, 2,ELECTRONICS,8811.72
+CUST-101015,Sarah Thomas,23,sarahthomas@yahoo,996412548,Apt 17,Chicago,04-05-2025,2027/01/26,, 1,ELECTRONICS,9030.56
+CUST-101016,david johnson,34,davidjohnson@outlook.com , 58767041279,813 Sunset Blvd , Houston ,2023-08-06,17-12-2024,Keyboard,5,Gadgets,2994.7
+CUST-101017,Emily White,60,emilywhite@gmail.com,422580597,112 Elm Street,Houston,08-29-2019,03/16/2021,Camera, 3,Home Tech,6346.77
+CUST-101018,chris harris,38,chrisharrisgmail.com,+1-2262682560,Apt 21,Chcago,13/08/2021,2022/01/19,Laptop,4,ELECTRONICS,-474.42
+CUST-101019,Chris White,70,chriswhite@outlook.com ,560314558,680 Sunset Blvd ,LA,2021-05-02,28-08-2023,Phone, 3,electronics,3905.1
+CUST-101020,Robert Martin,21,robertmartin@yahoo, 65701311928,Apt 1,nyc,04/10/2023,23-06-2026,Tablet,1,Electronics,-71.1
+CUST-101021,Robert Harris,33,robertharrisgmail.com, 07921775680,Apt 11, Houston ,02-16-2023,02/10/2023,Camera, 1,Gadgets,2002.11
+CUST-101022,Jane White,56,janewhite@yahoo, 75206354779,665 Main St,Chicago,2025-07-17,01/15/2027,Mouse,1,Gadgets,Rp 4.295.812
+CUST-101023,John Brown,50, johnbrown@mail.com,+1-0721551072,Apt 23,LA,04-24-2018,2020/03/20,Mouse,3,Gadgets,-16.21
+CUST-101024,Emily Jackson,62,emilyjacksongmail.com,+1-9692607520,240 Elm Street,New York,23/04/2025,2027/09/28,Laptop, 1,Home Tech,691.22
+CUST-101025,Jane Taylor,43,janetaylor@yahoo, 79875203942,966 Main St,Los Angeles,23/02/2018,18-08-2020,Laptop,5,Gadgets,-86.02
+CUST-101026,Robert Harris,50,robertharris@gmail.com, 45238554322,Apt 43,Chcago,25/12/2018,2020/12/02,, 2,Home Tech,4914.63
+CUST-101027,David Anderson,35,davidanderson@outlook.com ,722531374,Apt 46,Los Angeles,01-29-2024,08/26/2024,,2,Tech,5274.7
+CUST-101028,EMILY HARRIS,58, emilyharris@mail.com,082870526856,12 Main St,New York,2022-03-10,16-02-2022,Mouse, 2,ELECTRONICS,5691.73
+CUST-101029,Emily Thomas,44,emilythomas@yahoo, 80649364244,672 Elm Street,Los Angeles,27/09/2023,2024/07/13,Tablet,4,Home Tech,3489.34
+CUST-101030,Anna Jackson,51,annajackson@yahoo, 97206262269,561 Main St,Phoenix,04/09/2025,08/21/2026,Tablet, 3,Tech,-408.89
+CUST-101031,Anna Taylor,50,annataylor@outlook.com ,300064778,581 Sunset Blvd ,New York,08-10-2022,2022/10/29,Monitor,1,,2572.82
+CUST-101032,Chris Anderson,34, chrisanderson@mail.com,+1-9193153377,Apt 6,LA,2024-05-01,11/13/2026,Camera,3,Tech,Rp 4.395.315
+CUST-101033,Michael Taylor,47,michaeltaylor@yahoo,087767580,396 Main St,nyc,2018-05-08,30-08-2019,Tablet, 2,Gadgets,Rp 8.992.497
+CUST-101034,LINDA MARTIN,58,lindamartingmail.com,+1-5342603648,578 Elm Street,Los Angeles,2023-11-21,12/24/2025,Laptop,1,,2833.37
+CUST-101035,sarah thomas,72, sarahthomas@mail.com,+1-4851801228,Apt 19,Houston,03/08/2024,2025/08/18,Monitor, 1,electronics,-304.45
+CUST-101036,Sarah Thomas,24,sarahthomas@outlook.com , 69275702505,120 Elm Street,New York,31/12/2025,09/29/2027,Mouse, 1,Gadgets,4639.09
+CUST-101037,Sarah Thomas,65, sarahthomas@mail.com,+1-5273220664,499 Main St,nyc,09/12/2020,07/04/2021,Phone,1,Home Tech,2551.52
+CUST-101038,Emily Thomas,55,emilythomas@yahoo,797429285,Apt 39, Houston ,2024-12-20,2026/03/24,Monitor,5,Electronics,Rp 6.788.869
+CUST-101039,CHRIS WHITE,49,chriswhite@gmail.com, 23843968613,90 Main St,Los Angeles,03/12/2018,2019/05/12,Laptop,2,Home Tech,2062.02
+CUST-101040,Anna Martin,65,annamartingmail.com,+1-9569307139,Apt 10, Houston ,07-04-2025,04-10-2026,Keyboard,4,,Rp 9.845.280
+CUST-101041,Anna Smith,66,annasmith@gmail.com,+1-5005982573,972 Sunset Blvd ,Los Angeles,05-10-2025,28-01-2027,Smart Watch, 1,Home Tech,9207.75
+CUST-101042,CHRIS TAYLOR,40,christaylorgmail.com,+1-6562919954,201 Elm Street,Chicago,2025-12-21,2027/06/11,Tablet,1,Home Tech,3688.76
+CUST-101043,LINDA WHITE,30,lindawhite@yahoo, 27327123442,760 Elm Street, Houston ,05-30-2021,03/01/2023,Laptop, 2,Tech,2268.38
+CUST-101044,Chris Martin,27,chrismartin@yahoo,+1-7123433818,866 Sunset Blvd ,Los Angeles,2023-05-17,11/03/2023,Camera, 3,electronics,3607.71
+CUST-101045,Robert Jackson,40,robertjackson@gmail.com, 28564423673,853 Sunset Blvd ,New York,03-08-2020,2022/04/24,Tablet,2,Tech,1445.94
+CUST-101046,Anna Thomas,53, annathomas@mail.com,+1-8962530777,Apt 3,LA,2022-12-29,2024/01/13,Tablet,4,electronics,Rp 3.238.792
+CUST-101047,Linda Smith,57,lindasmith@gmail.com,088234862785,310 Main St,Chicago,2021-10-25,06/24/2022,Monitor,4,,Rp 8.924.263
+CUST-101048,Robert White,26,robertwhite@gmail.com,+1-8712540945,760 Sunset Blvd ,New York,27/11/2025,2027/04/17,,3,Gadgets,416.62
+CUST-101049,David Harris,56, davidharris@mail.com,081964476559,129 Main St,LA,2024-07-09,17-04-2024,Headphones,4,Home Tech,Rp 6.695.116
+CUST-101050,Anna Johnson,65,annajohnson@outlook.com , 56944277674,Apt 26,New York,05/10/2019,07/04/2021,Smart Watch,2,electronics,-235.03
+CUST-101051,ANNA THOMAS,40, annathomas@mail.com,586818955,785 Elm Street,Chicago,14/01/2018,01-10-2019,Tablet, 2,Tech,-391.87
+CUST-101052,Anna Johnson,38, annajohnson@mail.com,+1-9362564820,Apt 41,Los Angeles,2023-07-07,30-06-2024,Headphones,2,Home Tech,697.73
+CUST-101053,CHRIS SMITH,63,chrissmithgmail.com,+1-0047722915,34 Main St,nyc,2019-02-12,2021/10/08,Smart Watch,2,,-441.48
+CUST-101054,Chris Smith,34,chrissmith@yahoo,088040822294,365 Elm Street,LA,2023-06-26,27-10-2023,Laptop,1,Gadgets,6433.37
+CUST-101055,EMILY THOMAS,73,emilythomas@gmail.com,085534717898,106 Sunset Blvd ,Houston,2023-06-18,02/24/2024,Phone,5,electronics,-487.62
+CUST-101056,MICHAEL WHITE,45,michaelwhite@outlook.com ,089196803939,Apt 41,New York,08-15-2019,01/04/2020,, 1,electronics,Rp 5.489.013
+CUST-101057,DAVID JOHNSON,42, davidjohnson@mail.com,+1-8580940636,Apt 10, Houston ,2023-02-06,2023/01/15,Keyboard,5,ELECTRONICS,4194.75
+CUST-101058,John Smith,38,johnsmith@gmail.com,+1-2607504492,150 Main St,New York,2025-05-28,19-12-2027,Tablet,4,Electronics,Rp 3.429.662
+CUST-101059,Robert Taylor,48, roberttaylor@mail.com,086886817626,468 Main St,Chicago,05/05/2023,17-06-2023,Headphones, 3,ELECTRONICS,708.33
+CUST-101060,Anna White,55,annawhite@outlook.com ,087215825166,196 Main St, Houston ,09-15-2022,31-12-2024,Mouse,3,Gadgets,-131.63
+CUST-101061,jane brown,25,janebrown@gmail.com,284200330,49 Main St,Chcago,12-07-2025,2028/04/09,Mouse,4,electronics,1648.35
+CUST-101062,David Thomas,29,davidthomas@outlook.com ,+1-1343836395,221 Sunset Blvd ,LA,02-22-2025,02/06/2025,Smart Watch,5,Gadgets,7666.66
+CUST-101063,Anna Thomas,34,annathomasgmail.com,088864353271,536 Sunset Blvd ,nyc,31/03/2020,05/12/2020,Tablet, 3,Electronics,5960.51
+CUST-101064,Emily Anderson,23,emilyandersongmail.com,+1-3378969231,841 Sunset Blvd ,LA,11-08-2024,06/07/2025,Laptop,4,Home Tech,-126.15
+CUST-101065,Sarah Anderson,67, sarahanderson@mail.com,+1-8402294085,42 Elm Street,New York,2023-10-03,2023/07/27,Laptop,2,Electronics,5038.31
+CUST-101066,LINDA HARRIS,58,lindaharris@outlook.com ,+1-6041491215,844 Sunset Blvd ,LA,2020-05-25,29-12-2021,Tablet,2,electronics,Rp 7.915.334
+CUST-101067,ROBERT MARTIN,25,robertmartin@gmail.com, 96865132275,536 Elm Street,New York,04-13-2020,2022/06/27,Keyboard,2,Electronics,-414.8
+CUST-101068,Chris Anderson,59,chrisandersongmail.com,086717480362,492 Sunset Blvd ,New York,2020-07-02,12/22/2020,Headphones, 3,,187.92
+CUST-101069,Chris Jackson,75,chrisjackson@outlook.com , 91222325301,627 Main St,Phoenix,10-25-2023,22-06-2024,Keyboard,2,,-117.46
+CUST-101070,MICHAEL JOHNSON,35, michaeljohnson@mail.com, 34838759057,984 Elm Street,LA,06-09-2018,2020/02/10,Headphones,3,Tech,6766.06
+CUST-101071,Chris Smith,21,chrissmith@gmail.com, 12767221981,Apt 38,nyc,27/03/2024,11/20/2024,Phone, 1,ELECTRONICS,Rp 6.857.165
+CUST-101072,EMILY THOMAS,25,emilythomasgmail.com,253589667,105 Elm Street,Phoenix,25/01/2025,2025/09/18,Mouse,4,Home Tech,5469.4
+CUST-101073,Robert Thomas,41,robertthomas@outlook.com ,+1-6750082533,955 Sunset Blvd ,New York,10-13-2018,01/25/2020,Mouse,1,Home Tech,7896.17
+CUST-101074,David Anderson,57, davidanderson@mail.com,+1-5164681097,626 Elm Street,nyc,12/09/2021,2021/10/23,Headphones,5,electronics,4356.62
+CUST-101075,David Martin,25,davidmartin@yahoo,409915614,728 Main St,Phoenix,10-16-2019,2021/08/12,Smart Watch,4,Gadgets,532.49
+CUST-101076,Jane Jackson,37,janejacksongmail.com,745530189,Apt 42, Houston ,18/02/2023,22-04-2025,Camera,3,Electronics,Rp 9.164.612
+CUST-101077,ANNA JACKSON,21,annajackson@gmail.com,185921348,355 Main St,Chicago,23/01/2025,02-12-2025,Laptop,2,Gadgets,1460.43
+CUST-101078,Anna White,31,annawhitegmail.com,080184744249,518 Elm Street,Phoenix,30/03/2021,26-03-2022,Mouse,5,ELECTRONICS,-201.84
+CUST-101079,MICHAEL SMITH,59,michaelsmith@outlook.com , 98366820772,710 Main St,Phoenix,2023-10-08,12/04/2024,Laptop, 1,electronics,8494.69
+CUST-101080,David Anderson,39,davidandersongmail.com,083363318641,977 Main St,Houston,2019-05-26,01/02/2021,Smart Watch, 1,electronics,-68.73
+CUST-101081,Linda Thomas,36,lindathomasgmail.com,080099201317,592 Sunset Blvd ,nyc,12-10-2024,2025/06/29,Monitor,3,,6452.09
+CUST-101082,Linda White,25, lindawhite@mail.com,088068476359,568 Sunset Blvd ,Chcago,2024-11-03,26-02-2025,Phone, 1,electronics,561.11
+CUST-101083,CHRIS WHITE,50, chriswhite@mail.com, 09421949570,502 Elm Street, Houston ,2018-09-09,05/28/2021,Camera, 1,electronics,1726.54
+CUST-101084,JANE THOMAS,65, janethomas@mail.com,+1-7835789233,706 Elm Street, Houston ,2018-01-05,20-11-2017,Laptop,3,,Rp 2.367.816
+CUST-101085,Anna Jackson,44,annajackson@gmail.com,+1-0463078855,618 Elm Street,Houston,2021-11-01,19-06-2023,Monitor, 2,,-469.12
+CUST-101086,David Thomas,25,davidthomasgmail.com, 33626697194,27 Elm Street,LA,04-13-2021,04-08-2023,Headphones, 3,Electronics,Rp 8.249.922
+CUST-101087,Emily Anderson,22,emilyanderson@yahoo,082665479428,Apt 17,Los Angeles,2025-04-27,10/18/2025,Phone,2,Electronics,5251.04
+CUST-101088,emily anderson,61, emilyanderson@mail.com,990304218,406 Sunset Blvd ,LA,11-10-2024,01-08-2024,Smart Watch,2,,-260.86
+CUST-101089,JOHN HARRIS,30,johnharris@yahoo,086989653368,150 Main St,Houston,2023-11-25,2024/09/19,Laptop, 3,,Rp 2.441.221
+CUST-101090,CHRIS TAYLOR,23,christaylorgmail.com,003075566,Apt 22, Houston ,2022-06-15,02/24/2024,Monitor, 3,Electronics,-251.56
+CUST-101091,Sarah Anderson,74,sarahanderson@gmail.com,088888237345,377 Elm Street,Houston,28/12/2018,01/20/2020,Keyboard, 2,ELECTRONICS,1613.51
+CUST-101092,Robert Harris,67,robertharrisgmail.com, 51809657599,214 Sunset Blvd ,Los Angeles,11-11-2025,2025/08/08,Keyboard,2,Electronics,1047.49
+CUST-101093,ANNA JACKSON,27,annajacksongmail.com,+1-7074264357,884 Main St,LA,2020-08-13,07/06/2022,Camera,4,Electronics,Rp 3.645.337
+CUST-101094,Sarah Martin,23,sarahmartin@outlook.com ,+1-7640690507,517 Sunset Blvd ,LA,2021-02-19,01-01-2022,Phone, 3,electronics,7518.11
+CUST-101095,Jane Jackson,66,janejacksongmail.com,+1-7937359100,529 Elm Street,LA,08-18-2022,05/27/2022,Smart Watch,4,,1437.87
+CUST-101096,Robert Smith,59,robertsmithgmail.com,085246695733,38 Main St,Chcago,10-19-2024,2025/10/28,Mouse,2,Tech,3055.85
+CUST-101097,ANNA ANDERSON,57,annaandersongmail.com,248368743,826 Sunset Blvd ,Los Angeles,2023-10-21,2024/11/10,Tablet, 1,Gadgets,-262.39
+CUST-101098,John Anderson,43,johnanderson@yahoo, 71324558290,Apt 44,Phoenix,09/05/2020,14-07-2020,,4,,3119.68
+CUST-101099,Jane White,24,janewhite@outlook.com ,061322312,927 Elm Street,Chicago,11-03-2018,10/16/2018,Tablet,2,ELECTRONICS,-321.99
+CUST-101100,John Anderson,57,johnanderson@outlook.com ,083969585874,Apt 47,Chicago,27/12/2025,30-08-2026,Mouse, 1,Tech,Rp 8.909.349
+CUST-101101,Robert Anderson,45, robertanderson@mail.com,757647014,Apt 33,Phoenix,2025-12-08,14-08-2028,Camera,4,Home Tech,-278.53
+CUST-101102,ROBERT THOMAS,23,robertthomas@gmail.com,089472051502,Apt 15,Chicago,01-13-2024,05/04/2026,,3,,4526.37
+CUST-101103,Michael Thomas,66, michaelthomas@mail.com,+1-9446613769,539 Sunset Blvd ,LA,12-14-2021,03/13/2024,,2,ELECTRONICS,8703.26
+CUST-101104,Anna Jackson,39,annajackson@outlook.com ,086087998750,Apt 49,New York,06/05/2023,2024/03/17,Mouse,5,Home Tech,1835.64
+CUST-101105,linda martin,26,lindamartingmail.com, 06093239874,787 Sunset Blvd ,Los Angeles,22/12/2018,09/08/2019,Mouse,3,Gadgets,Rp 6.839.450
+CUST-101106,Michael Jackson,30,michaeljackson@outlook.com , 09017507897,569 Elm Street,New York,06-09-2019,22-03-2019,Phone,2,ELECTRONICS,-154.17
+CUST-101107,Emily White,66,emilywhite@yahoo,+1-6457253711,191 Sunset Blvd ,Chicago,2018-07-22,2019/04/14,Laptop,2,Home Tech,-490.53
+CUST-101108,Linda Smith,60,lindasmithgmail.com,085424814081,314 Sunset Blvd ,Phoenix,01-20-2025,12-12-2026,Headphones, 1,Tech,Rp 8.479.203
+CUST-101109,John Johnson,27,johnjohnson@gmail.com,890258175,950 Elm Street,New York,31/03/2024,05-08-2025,Phone,4,electronics,1038.22
+CUST-101110,John Martin,33,johnmartin@yahoo,+1-2698318987,Apt 49,Chicago,2020-11-20,11/29/2021,Camera,1,Electronics,3771.89
+CUST-101111,Jane Anderson,58,janeanderson@gmail.com,083264634202,Apt 23,Phoenix,2024-10-19,13-11-2026,Headphones, 2,electronics,4204.25
+CUST-101112,Emily Smith,52,emilysmith@gmail.com,+1-5581630108,343 Sunset Blvd ,Chcago,2022-02-11,2024/05/19,Mouse,3,electronics,5302.91
+CUST-101113,ANNA WHITE,42,annawhitegmail.com, 88843335785,62 Main St,Chicago,13/05/2023,2025/03/09,Keyboard,3,Gadgets,Rp 1.870.924
+CUST-101114,EMILY HARRIS,26, emilyharris@mail.com,+1-3818518514,525 Sunset Blvd ,Phoenix,2024-02-07,2026/09/20,Headphones,2,Gadgets,-399.44
+CUST-101115,DAVID THOMAS,73, davidthomas@mail.com,+1-1176552654,83 Main St,Houston,2025-06-29,16-01-2027,Laptop, 3,Electronics,7628.74
+CUST-101116,michael white,32, michaelwhite@mail.com, 01960631552,105 Sunset Blvd ,Houston,08/05/2018,30-09-2019,Mouse,1,Home Tech,Rp 8.277.189
+CUST-101117,Jane Brown,62,janebrown@gmail.com,+1-8459017882,917 Elm Street,Los Angeles,11-26-2021,13-12-2021,Camera,2,electronics,Rp 7.495.022
+CUST-101118,David Smith,65,davidsmith@gmail.com, 62565891313,408 Main St,Los Angeles,10-12-2025,07-07-2028,Monitor,3,ELECTRONICS,Rp 8.298.036
+CUST-101119,Jane Thomas,24,janethomas@outlook.com ,+1-7831603581,Apt 17,nyc,2018-09-10,06-03-2020,Keyboard,3,electronics,7448.34
+CUST-101120,Linda Johnson,22,lindajohnson@gmail.com,603908688,Apt 24,Phoenix,05-29-2018,03/02/2018,Keyboard,2,Tech,6970.63
+CUST-101121,Michael Anderson,44,michaelanderson@yahoo,516171898,293 Main St,Los Angeles,04/12/2023,17-01-2026,,4,ELECTRONICS,8671.39
+CUST-101122,Anna Martin,70,annamartin@gmail.com,088088040761,28 Sunset Blvd ,New York,17/06/2018,2020/06/15,Mouse, 3,Gadgets,662.54
+CUST-101123,Chris Jackson,36, chrisjackson@mail.com,086580857259,198 Sunset Blvd ,nyc,01/04/2025,05-02-2026,Headphones,3,ELECTRONICS,1764.34
+CUST-101124,Michael Johnson,28,michaeljohnsongmail.com,701114846,814 Sunset Blvd ,New York,05/08/2018,2019/09/27,Smart Watch,5,Electronics,Rp 510.312
+CUST-101125,Chris Brown,31, chrisbrown@mail.com,085442105801,Apt 34,Chicago,12-05-2025,2027/03/03,,1,Tech,8816.36
+CUST-101126,michael brown,64,michaelbrown@outlook.com , 73108640625,464 Main St,Houston,29/12/2021,11/02/2021,Phone,5,,9273.94
+CUST-101127,ANNA ANDERSON,36, annaanderson@mail.com,+1-9232080887,972 Elm Street,Chcago,2023-01-12,2023/09/20,Tablet,1,Tech,-18.63
+CUST-101128,ANNA THOMAS,53,annathomas@outlook.com ,083648143652,610 Sunset Blvd ,New York,2018-11-16,2019/08/22,Mouse, 1,Tech,-259.8
+CUST-101129,DAVID TAYLOR,56,davidtaylor@gmail.com,+1-8969049530,57 Main St,nyc,2022-11-10,19-08-2024,Mouse,5,,1333.01
+CUST-101130,Michael Martin,45,michaelmartingmail.com,+1-2071522033,222 Sunset Blvd ,Chcago,2025-07-25,2027/01/08,Phone,1,Gadgets,3286.05
+CUST-101131,Linda Taylor,30, lindataylor@mail.com,+1-3576940671,818 Elm Street,nyc,2021-10-27,04-05-2023,Mouse,5,Home Tech,Rp 4.600.645
+CUST-101132,Emily Jackson,43,emilyjackson@outlook.com ,+1-7225880812,876 Sunset Blvd ,nyc,30/04/2020,20-10-2020,Headphones, 1,Tech,3063.77
+CUST-101133,Linda Harris,23,lindaharris@gmail.com, 61197148777,Apt 1,Chicago,30/06/2021,2022/05/31,Keyboard, 2,Home Tech,2769.5
+CUST-101134,David Johnson,42,davidjohnson@gmail.com,170448190,270 Elm Street,New York,14/04/2018,05/02/2020,Smart Watch, 2,electronics,Rp 5.117.625
+CUST-101135,JOHN BROWN,26,johnbrown@gmail.com,709576804,43 Elm Street, Houston ,2023-07-18,05/19/2024,Monitor,4,electronics,9265.09
+CUST-101136,Emily Taylor,53,emilytaylor@gmail.com,+1-1579467346,218 Elm Street, Houston ,29/04/2023,2024/06/01,Laptop,5,electronics,3411.19
+CUST-101137,David White,58,davidwhite@outlook.com ,081561779280,Apt 41,Phoenix,2019-02-06,06/17/2020,Phone, 3,electronics,-131.88
+CUST-101138,Robert Johnson,58, robertjohnson@mail.com, 50969440227,971 Elm Street,LA,06-04-2023,03-11-2024,Smart Watch,2,Electronics,-457.74
+CUST-101139,chris thomas,69, christhomas@mail.com, 05373033040,764 Main St,Houston,2025-07-27,06/23/2025,Phone,2,Home Tech,-320.63
+CUST-101140,John White,46,johnwhite@outlook.com , 96012385282,650 Elm Street,Houston,18/02/2024,09/12/2025,Smart Watch,2,ELECTRONICS,2685.78
+CUST-101141,Robert Martin,23,robertmartingmail.com, 04130694328,35 Elm Street,Los Angeles,07-03-2020,2021/04/23,Smart Watch,2,electronics,Rp 9.985.449
+CUST-101142,john smith,31,johnsmith@yahoo, 96609685078,Apt 44,New York,2018-05-30,2019/04/25,Keyboard,4,Gadgets,-45.03
+CUST-101143,Robert Thomas,56,robertthomas@outlook.com , 45401463873,500 Sunset Blvd ,LA,10-09-2018,12/31/2019,Mouse,4,electronics,Rp 2.178.326
+CUST-101144,Emily Harris,48, emilyharris@mail.com,932517475,830 Main St,Phoenix,05-13-2018,2020/07/14,Smart Watch,2,Home Tech,-21.87
+CUST-101145,robert harris,64,robertharris@yahoo,+1-1223457488,345 Sunset Blvd ,nyc,2023-03-05,25-07-2023,Mouse,5,Electronics,5717.56
+CUST-101146,Anna Jackson,26,annajackson@outlook.com , 95048945962,Apt 18,Los Angeles,26/05/2020,2021/07/21,Keyboard,1,electronics,7952.37
+CUST-101147,Sarah Smith,54, sarahsmith@mail.com,727178189,658 Sunset Blvd ,Phoenix,11/06/2021,2023/06/25,Smart Watch, 2,ELECTRONICS,5191.33
+CUST-101148,Linda Taylor,28, lindataylor@mail.com,+1-6067351986,703 Sunset Blvd ,Chicago,2024-06-29,25-03-2027,Mouse,3,ELECTRONICS,7023.56
+CUST-101149,JANE THOMAS,41,janethomas@gmail.com, 09402915777,Apt 19,LA,04-01-2020,2021/10/19,Monitor,4,Home Tech,-221.02
+CUST-101150,ROBERT ANDERSON,27,robertanderson@yahoo,649475554,Apt 16,Houston,2024-03-30,13-08-2025,Phone,2,Home Tech,Rp 7.481.380
+CUST-101151,EMILY WHITE,30, emilywhite@mail.com,+1-1747148418,838 Sunset Blvd ,Houston,01-18-2022,01/23/2023,Phone, 2,electronics,470.92
+CUST-101152,Sarah Harris,55, sarahharris@mail.com, 76071238508,88 Sunset Blvd ,Chcago,07-03-2019,14-08-2019,Mouse,2,,Rp 2.730.633
+CUST-101153,Sarah Jackson,65,sarahjackson@yahoo, 43874947619,180 Sunset Blvd ,Chicago,2022-03-16,08/05/2024,,4,ELECTRONICS,8975.41
+CUST-101154,John Anderson,39,johnandersongmail.com,113553508,795 Main St,Chicago,12-29-2018,09-09-2018,Tablet, 1,ELECTRONICS,3356.9
+CUST-101155,JOHN JACKSON,56,johnjackson@gmail.com,763475861,700 Main St, Houston ,19/03/2024,02/18/2026,Tablet,2,Gadgets,9622.98
+CUST-101156,Sarah Taylor,32, sarahtaylor@mail.com, 50064783119,297 Sunset Blvd ,New York,06-15-2024,2026/09/04,Monitor,1,Gadgets,-421.03
+CUST-101157,Robert Thomas,22,robertthomasgmail.com,089316645287,Apt 21,nyc,08-28-2023,07/18/2025,Camera,2,,Rp 253.211
+CUST-101158,Sarah Harris,49,sarahharris@outlook.com ,088839752451,Apt 40,Chcago,2020-03-22,12/22/2019,Camera,5,electronics,1330.26
+CUST-101159,SARAH ANDERSON,50,sarahanderson@outlook.com , 45394840565,564 Main St,Los Angeles,05/12/2022,24-12-2022,Phone,1,,Rp 6.304.573
+CUST-101160,LINDA WHITE,38,lindawhitegmail.com, 98600250526,729 Sunset Blvd ,Los Angeles,06-16-2018,05-06-2018,Keyboard,1,Tech,3663.58
+CUST-101161,MICHAEL HARRIS,42, michaelharris@mail.com, 05485503175,217 Main St,Phoenix,28/05/2024,03/17/2025,Keyboard,4,Tech,Rp 4.236.185
+CUST-101162,Anna Anderson,56,annaanderson@yahoo,085337022771,480 Main St,nyc,2024-07-01,2025/10/08,Smart Watch, 1,Electronics,Rp 973.208
+CUST-101163,Robert White,68,robertwhite@yahoo,211794824,518 Elm Street,Chcago,11-23-2020,12/18/2021,Keyboard, 2,Gadgets,5722.78
+CUST-101164,DAVID BROWN,51,davidbrown@gmail.com,+1-7133005425,681 Sunset Blvd ,LA,02-17-2019,04/02/2019,Phone,2,Tech,-481.02
+CUST-101165,Jane Harris,30, janeharris@mail.com,097138471,179 Elm Street,LA,02/05/2020,2020/05/21,Smart Watch,3,Electronics,3076.25
+CUST-101166,Sarah Martin,22,sarahmartin@yahoo,087418734589,11 Sunset Blvd ,LA,2024-07-19,2025/03/20,Laptop,4,ELECTRONICS,-425.1
+CUST-101167,Emily Anderson,25,emilyanderson@yahoo,084188616815,718 Sunset Blvd ,Los Angeles,2019-06-28,07-10-2021,Keyboard, 1,Gadgets,Rp 9.255.393
+CUST-101168,Emily Thomas,21,emilythomas@yahoo,+1-3149599425,144 Sunset Blvd ,Chicago,12/05/2023,12/05/2024,Laptop,5,Tech,-89.03
+CUST-101169,SARAH JOHNSON,29, sarahjohnson@mail.com,+1-2707064895,493 Main St,Phoenix,10-03-2025,12/31/2025,Phone,1,ELECTRONICS,5324.18
+CUST-101170,david johnson,45, davidjohnson@mail.com,080023975452,Apt 4,Los Angeles,01-15-2024,11/28/2025,Laptop,3,Tech,Rp 6.450.464
+CUST-101171,Chris Martin,31,chrismartin@outlook.com , 62540047633,798 Elm Street,Phoenix,2020-08-30,2020/05/26,Phone, 2,,2530.52
+CUST-101172,robert brown,36,robertbrown@outlook.com ,+1-2201586626,93 Sunset Blvd ,LA,13/07/2020,22-11-2020,Mouse, 2,,-409.23
+CUST-101173,Michael Jackson,34,michaeljackson@gmail.com,+1-5352976291,651 Main St, Houston ,08/01/2023,02-11-2023,Phone,3,,6103.07
+CUST-101174,ROBERT HARRIS,62,robertharris@outlook.com ,251624370,990 Elm Street, Houston ,2019-04-29,2019/11/21,Camera,4,ELECTRONICS,-26.25
+CUST-101175,Jane Johnson,67,janejohnson@outlook.com ,+1-5510439443,790 Elm Street,Chcago,20/12/2022,2024/02/20,,2,Home Tech,-345.85
+CUST-101176,Chris Brown,38,chrisbrown@yahoo,+1-2396942715,30 Sunset Blvd , Houston ,07-25-2020,17-12-2020,Laptop,5,ELECTRONICS,5649.31
+CUST-101177,John Taylor,69,johntaylor@gmail.com,348755196,307 Sunset Blvd ,Houston,19/06/2019,08/13/2021,Laptop, 2,ELECTRONICS,Rp 3.456.268
+CUST-101178,EMILY TAYLOR,32,emilytaylorgmail.com, 26876666596,897 Main St,Los Angeles,2019-08-19,2019/05/13,Headphones, 2,Tech,-339.3
+CUST-101179,John Jackson,32,johnjackson@outlook.com ,+1-5395770253,51 Elm Street,Chicago,10-17-2023,21-10-2024,Keyboard,5,,Rp 5.951.461
+CUST-101180,Sarah Martin,71,sarahmartin@yahoo,+1-0221290567,121 Main St,Chcago,2019-05-03,2020/03/04,,3,Gadgets,8085.95
+CUST-101181,Michael Johnson,70,michaeljohnson@yahoo,741474704,183 Elm Street,Chicago,08-05-2018,21-07-2019,Monitor, 2,Tech,-128.99
+CUST-101182,Michael Martin,61,michaelmartin@yahoo, 39102602237,3 Sunset Blvd ,New York,21/12/2022,08/20/2024,Phone,5,Gadgets,-199.63
+CUST-101183,Michael Smith,33,michaelsmith@yahoo,081839062781,688 Main St,Houston,10-09-2024,05-09-2024,Phone,5,,-100.56
+CUST-101184,Emily Johnson,45,emilyjohnson@gmail.com,+1-0873010940,806 Elm Street,New York,09-03-2023,01-03-2024,Monitor,5,Gadgets,1667.27
+CUST-101185,John Martin,28,johnmartin@outlook.com , 72456567176,939 Elm Street, Houston ,10/03/2023,20-08-2024,Camera,2,electronics,Rp 7.833.275
+CUST-101186,David Martin,45,davidmartingmail.com,+1-6711110878,650 Main St, Houston ,28/02/2018,2020/02/24,Tablet,4,Electronics,-425.39
+CUST-101187,David White,30,davidwhite@yahoo,549406440,360 Elm Street,LA,2020-11-23,2021/05/28,Laptop, 2,Tech,7743.03
+CUST-101188,Robert Jackson,39, robertjackson@mail.com, 12246548797,843 Elm Street,Chcago,01-25-2021,09/25/2021,Camera, 2,Gadgets,-30.49
+CUST-101189,Linda Martin,56, lindamartin@mail.com, 11119949776,Apt 18,Chcago,2021-08-27,2023/01/06,Headphones,3,Tech,Rp 5.773.416
+CUST-101190,Jane Martin,37,janemartin@yahoo,084155953831,Apt 32, Houston ,2018-01-14,23-03-2019,Camera,3,,Rp 1.848.601
+CUST-101191,Robert Anderson,64,robertanderson@outlook.com , 91133419864,116 Main St,Chcago,24/08/2023,01/12/2024,Smart Watch, 2,Gadgets,Rp 5.565.614
+CUST-101192,Anna Taylor,52,annataylor@yahoo, 16296101239,170 Main St,Chcago,06-04-2022,31-07-2022,Camera,4,Electronics,Rp 6.332.084
+CUST-101193,LINDA TAYLOR,70,lindataylor@gmail.com,+1-8022091035,635 Elm Street,LA,05-11-2021,05/12/2021,Laptop,1,,3132.2
+CUST-101194,Jane Thomas,68, janethomas@mail.com,089850489969,541 Elm Street,Chcago,11-26-2025,12-11-2025,Tablet,3,Home Tech,4835.12
+CUST-101195,Jane Brown,21,janebrown@outlook.com ,+1-5140399687,847 Sunset Blvd ,Chcago,10/03/2018,12/29/2018,Camera,4,Gadgets,5871.14
+CUST-101196,Chris Taylor,28,christaylorgmail.com,727438988,475 Elm Street,New York,2020-12-23,2023/01/03,Headphones,1,ELECTRONICS,5055.74
+CUST-101197,Michael Brown,66,michaelbrown@gmail.com, 84684133804,724 Main St,nyc,22/01/2025,09-11-2026,Monitor, 1,ELECTRONICS,2626.05
+CUST-101198,Linda Brown,34,lindabrown@yahoo,089530297561,Apt 41,Los Angeles,29/09/2020,30-12-2022,Monitor, 2,electronics,-372.87
+CUST-101199,David White,45,davidwhite@outlook.com ,082829378124,548 Main St, Houston ,2025-01-15,02/22/2026,Smart Watch,4,Gadgets,1728.45
+CUST-101200,Sarah Harris,72, sarahharris@mail.com, 04473919184,541 Main St,Chcago,2022-11-11,2024/08/22,Phone, 2,ELECTRONICS,Rp 6.969.937
+CUST-101201,Anna Harris,59,annaharrisgmail.com,081548485453,501 Main St,nyc,01-02-2018,2019/04/15,Headphones,2,,5308.35
+CUST-101202,Emily Smith,68,emilysmith@outlook.com ,087136385,483 Sunset Blvd ,New York,21/06/2020,04/26/2022,Laptop,3,Home Tech,8405.02
+CUST-101203,Robert Harris,72,robertharrisgmail.com,753893195,652 Main St,LA,2018-04-09,09-04-2019,Mouse,2,Gadgets,2975.78
+CUST-101204,Anna Harris,53,annaharris@yahoo, 61929878186,Apt 21,Phoenix,30/07/2025,27-02-2028,, 1,ELECTRONICS,Rp 8.249.109
+CUST-101205,Anna Jackson,23,annajacksongmail.com,080233399868,489 Sunset Blvd ,Chcago,29/07/2020,20-05-2022,, 2,electronics,8259.32
+CUST-101206,sarah martin,27, sarahmartin@mail.com, 93985487586,374 Sunset Blvd ,nyc,07/04/2023,01/05/2023,Tablet,4,ELECTRONICS,175.5
+CUST-101207,Sarah Thomas,66,sarahthomas@yahoo,080760399366,467 Sunset Blvd ,Chicago,03-20-2022,12/18/2023,Smart Watch,2,Home Tech,-66.18
+CUST-101208,Sarah White,55,sarahwhite@outlook.com ,052427696,603 Main St,Los Angeles,2024-06-27,11/07/2025,Keyboard, 2,Gadgets,9799.78
+CUST-101209,Linda Jackson,54,lindajackson@yahoo,794795164,387 Elm Street, Houston ,24/11/2021,02/16/2024,Camera,1,Electronics,4871.82
+CUST-101210,Robert Brown,61,robertbrowngmail.com, 42167126294,503 Sunset Blvd ,Chicago,2019-07-19,04/22/2020,Phone,3,Electronics,-390.59
+CUST-101211,David Martin,54,davidmartingmail.com,+1-1979782714,206 Elm Street,nyc,2022-09-04,2024/11/22,, 1,Electronics,4223.77
+CUST-101212,David Harris,70,davidharris@yahoo,+1-5773496008,64 Sunset Blvd , Houston ,19/06/2019,2021/01/02,Phone,4,Home Tech,3522.62
+CUST-101213,Emily Johnson,62,emilyjohnson@yahoo,+1-5747152956,707 Elm Street, Houston ,02-27-2024,10/11/2025,Mouse,5,ELECTRONICS,7915.17
+CUST-101214,Emily Taylor,75,emilytaylor@gmail.com, 35837686798,Apt 41,Chicago,10-26-2025,04-01-2026,Monitor,4,electronics,-172.01
+CUST-101215,ROBERT WHITE,23, robertwhite@mail.com,+1-5078323026,297 Elm Street,Los Angeles,26/04/2022,2023/10/06,Tablet, 3,electronics,3025.06
+CUST-101216,jane johnson,46, janejohnson@mail.com,267140303,576 Elm Street,LA,29/10/2018,19-03-2019,Tablet,4,Gadgets,Rp 6.395.718
+CUST-101217,john jackson,37,johnjacksongmail.com,086205953929,710 Elm Street,LA,08-06-2019,30-04-2019,Keyboard,1,Gadgets,6951.05
+CUST-101218,David Johnson,47, davidjohnson@mail.com, 52577395320,Apt 47, Houston ,09-18-2018,12/05/2018,Tablet, 3,Gadgets,-109.46
+CUST-101219,Sarah Anderson,64,sarahandersongmail.com,086954716313,47 Elm Street,LA,08-04-2024,05/26/2024,Tablet,3,,Rp 8.980.067
+CUST-101220,Robert Brown,31,robertbrown@yahoo,+1-3681499192,163 Sunset Blvd ,nyc,2020-10-01,11-05-2021,Keyboard,4,electronics,-205.55
+CUST-101221,Sarah Smith,24, sarahsmith@mail.com, 88981291547,893 Main St,Los Angeles,27/07/2019,10/21/2021,, 1,Electronics,6745.79
+CUST-101222,jane anderson,43,janeandersongmail.com, 54976503792,822 Elm Street,nyc,03-17-2025,2025/04/28,Laptop,5,Gadgets,Rp 970.314
+CUST-101223,Chris Brown,21,chrisbrown@yahoo,080372026068,340 Main St,New York,08-31-2023,10/01/2024,Mouse, 2,Home Tech,9206.02
+CUST-101224,Sarah Taylor,65, sarahtaylor@mail.com,+1-7585692713,Apt 7,Chicago,08-15-2018,07/09/2019,Laptop,2,ELECTRONICS,3438.02
+CUST-101225,Linda White,28,lindawhite@outlook.com ,087776072247,173 Sunset Blvd ,Houston,23/11/2024,01/11/2027,Laptop,3,Tech,Rp 2.107.972
+CUST-101226,Jane Thomas,40,janethomas@outlook.com ,131977638,Apt 16, Houston ,04/10/2021,2023/01/19,Headphones, 2,Gadgets,3497.53
+CUST-101227,Sarah Taylor,57,sarahtaylor@yahoo, 03469012854,Apt 35,nyc,05/08/2023,11/24/2024,Phone,3,electronics,4159.12
+CUST-101228,Linda Jackson,73,lindajackson@outlook.com , 28400794418,Apt 38, Houston ,2025-02-11,03/10/2026,Laptop, 3,electronics,4024.34
+CUST-101229,Sarah Anderson,41, sarahanderson@mail.com,+1-0179919187,313 Sunset Blvd ,Chicago,2021-08-14,2023/08/21,Headphones, 1,Electronics,-299.97
+CUST-101230,Emily Taylor,67,emilytaylorgmail.com, 25864965108,111 Main St,Houston,2022-11-07,08/29/2024,Smart Watch,4,ELECTRONICS,6480.94
+CUST-101231,MICHAEL JACKSON,60,michaeljackson@yahoo,084465111633,947 Elm Street,New York,2022-11-12,07/14/2025,Smart Watch,1,Electronics,-95.31
+CUST-101232,David Taylor,24, davidtaylor@mail.com,082326702513,701 Sunset Blvd ,New York,08-01-2024,12/26/2025,Keyboard, 1,,4727.28
+CUST-101233,Jane Martin,71,janemartin@outlook.com ,+1-7942082906,288 Main St,Houston,13/06/2024,06/21/2026,Smart Watch, 1,Tech,-194.59
+CUST-101234,Emily Thomas,58,emilythomas@yahoo,170702292,395 Sunset Blvd ,Chcago,2019-07-01,10/20/2020,Tablet, 1,Gadgets,4038.66
+CUST-101235,Michael Taylor,56,michaeltaylor@yahoo, 53943625062,283 Sunset Blvd ,Chicago,2024-09-26,24-03-2026,Keyboard, 1,,3101.86
+CUST-101236,Emily White,34,emilywhitegmail.com,088164057034,Apt 46,New York,09-28-2019,02-03-2020,Laptop, 1,Home Tech,Rp 2.493.555
+CUST-101237,ANNA MARTIN,21,annamartin@outlook.com ,357414963,302 Sunset Blvd ,Phoenix,08/01/2018,18-12-2018,Smart Watch, 1,electronics,8943.44
+CUST-101238,Anna Smith,72,annasmithgmail.com,952073673,632 Elm Street,Los Angeles,2022-06-23,2022/05/30,Laptop,2,ELECTRONICS,-467.25
+CUST-101239,Anna Smith,46,annasmithgmail.com, 51089461142,Apt 11, Houston ,11-25-2024,2025/10/14,Smart Watch, 2,Home Tech,-354.63
+CUST-101240,Jane Taylor,60,janetaylor@outlook.com ,202491554,903 Elm Street,LA,02/06/2024,2024/08/30,Mouse, 3,Electronics,-221.08
+CUST-101241,SARAH BROWN,70,sarahbrown@gmail.com,081389245148,950 Main St,Chicago,2018-07-02,2018/06/23,Laptop, 3,Gadgets,-15.25
+CUST-101242,david johnson,53,davidjohnsongmail.com,105755207,834 Sunset Blvd ,Phoenix,2018-07-03,06/20/2020,Tablet, 1,Home Tech,5536.75
+CUST-101243,sarah taylor,53,sarahtaylorgmail.com, 06258982174,321 Sunset Blvd ,Los Angeles,2018-12-13,09/24/2019,Mouse, 3,,-431.83
+CUST-101244,ANNA ANDERSON,54,annaanderson@gmail.com,447072400,324 Elm Street,LA,06/11/2018,06-06-2019,Laptop,5,Electronics,Rp 9.909.714
+CUST-101245,Linda Harris,46,lindaharris@gmail.com, 15823362568,744 Main St,Los Angeles,27/11/2018,2021/04/10,Tablet,2,Home Tech,1958.51
+CUST-101246,Anna Johnson,60,annajohnson@yahoo,926971485,647 Main St,Chcago,12-08-2024,14-09-2026,Smart Watch, 2,electronics,1446.2
+CUST-101247,John Anderson,33,johnanderson@gmail.com, 63604562470,Apt 47,Phoenix,2025-06-25,19-03-2028,Monitor,1,electronics,3383.38
+CUST-101248,MICHAEL JACKSON,30, michaeljackson@mail.com,084245879766,Apt 34, Houston ,16/04/2021,2021/06/13,Tablet, 2,Gadgets,-314.82
+CUST-101249,Sarah Martin,36,sarahmartin@yahoo, 49107330103,Apt 14,Chicago,03-21-2024,23-11-2026,Monitor,3,Electronics,4263.04
+CUST-101250,Sarah Brown,40,sarahbrowngmail.com,082011977997,607 Elm Street,Houston,11/12/2024,2027/07/02,Laptop,4,Electronics,-302.24
+CUST-101251,Chris Taylor,39, christaylor@mail.com,+1-9654013135,372 Sunset Blvd ,Chicago,05/09/2019,2020/10/01,Phone,4,Electronics,835.46
+CUST-101252,Linda Smith,30,lindasmith@yahoo,572717130,235 Sunset Blvd ,Phoenix,2020-08-11,2023/04/22,Camera,2,Electronics,Rp 5.261.826
+CUST-101253,Anna Jackson,51,annajackson@yahoo, 69332215345,Apt 45, Houston ,04-27-2021,27-10-2022,Headphones,3,ELECTRONICS,-126.67
+CUST-101254,Sarah Taylor,71, sarahtaylor@mail.com, 82505923279,400 Elm Street,Phoenix,08-03-2021,2022/06/29,Keyboard, 3,Home Tech,-444.24
+CUST-101255,Anna Taylor,48,annataylor@outlook.com ,087193657998,Apt 9,Phoenix,04-01-2019,2021/04/07,Headphones, 3,Gadgets,4531.25
+CUST-101256,Robert Taylor,60, roberttaylor@mail.com,082602381220,167 Elm Street,nyc,07-30-2018,30-03-2021,Laptop, 1,Home Tech,-294.18
+CUST-101257,Sarah Jackson,31,sarahjackson@gmail.com,766355673,574 Elm Street, Houston ,2025-02-04,2026/09/29,Mouse,1,Home Tech,-359.52
+CUST-101258,emily smith,25,emilysmith@outlook.com , 28197217165,90 Main St,Houston,2023-12-03,06-12-2025,Phone,3,Electronics,3704.21
+CUST-101259,David Smith,38,davidsmith@yahoo,+1-8585492156,958 Sunset Blvd , Houston ,2021-06-15,14-03-2023,Smart Watch,4,electronics,Rp 503.255
+CUST-101260,David Anderson,64,davidandersongmail.com, 42830023451,643 Elm Street,LA,08-17-2019,30-03-2021,Keyboard, 3,Home Tech,4085.25
+CUST-101261,John Harris,55,johnharris@outlook.com ,+1-1452118462,745 Sunset Blvd ,Phoenix,2019-05-01,11-02-2020,Camera,3,Tech,8645.18
+CUST-101262,Michael Johnson,63,michaeljohnson@outlook.com , 34119434641,920 Sunset Blvd ,Phoenix,30/06/2021,09/01/2022,Monitor, 1,electronics,634.29
+CUST-101263,Jane Anderson,71,janeanderson@outlook.com ,082968860396,506 Elm Street,Chicago,2018-02-25,2019/09/15,Keyboard, 3,ELECTRONICS,-177.11
+CUST-101264,Anna Thomas,71,annathomas@outlook.com ,835019923,399 Sunset Blvd ,Houston,19/12/2021,15-12-2023,Camera, 2,Gadgets,Rp 1.881.223
+CUST-101265,Anna Martin,55,annamartin@gmail.com,087812060662,198 Sunset Blvd ,New York,03-17-2025,20-04-2025,Keyboard,2,Tech,Rp 9.960.612
+CUST-101266,Chris Jackson,48,chrisjackson@outlook.com ,+1-1049304361,Apt 7,nyc,2019-05-01,30-04-2020,Keyboard,2,Gadgets,4893.11
+CUST-101267,John Taylor,34,johntaylor@outlook.com , 28242913982,Apt 19,Chcago,19/12/2021,04/22/2022,Monitor,4,Home Tech,9575.8
+CUST-101268,DAVID HARRIS,71,davidharrisgmail.com,396866217,195 Main St,Houston,2018-02-03,2018/02/22,Tablet,1,Tech,-363.65
+CUST-101269,Linda Johnson,48,lindajohnson@yahoo, 96622975217,Apt 41,Chcago,08-15-2019,2021/12/02,Mouse, 1,electronics,7128.77
+CUST-101270,Anna Martin,55,annamartin@gmail.com,888415412,929 Main St,New York,18/03/2020,23-10-2020,Keyboard, 3,Gadgets,-278.21
+CUST-101271,David Harris,52,davidharris@outlook.com ,082597045888,837 Sunset Blvd ,Chcago,12-20-2025,08/26/2028,Monitor,1,Tech,Rp 8.591.621
+CUST-101272,DAVID WHITE,55,davidwhite@gmail.com,081938669606,386 Main St,LA,2023-12-15,13-08-2025,Monitor,3,Electronics,7370.54
+CUST-101273,David Brown,32,davidbrown@yahoo,799392500,Apt 33,nyc,02-06-2019,09/21/2020,Monitor,5,,7568.45
+CUST-101274,ROBERT WHITE,38,robertwhite@outlook.com ,084627323596,Apt 33,Houston,29/04/2023,2024/06/03,Laptop,1,Electronics,6159.06
+CUST-101275,SARAH BROWN,24,sarahbrown@yahoo,+1-8702774003,868 Elm Street,New York,07-26-2019,06/09/2021,Tablet,4,Home Tech,-220.55
+CUST-101276,Robert Anderson,36,robertandersongmail.com,084965035042,Apt 50,New York,07-13-2022,10/17/2023,Keyboard, 3,ELECTRONICS,6099.41
+CUST-101277,Linda Smith,57,lindasmith@yahoo,119569197,Apt 21,Los Angeles,2018-03-27,2020/08/07,Headphones,3,Gadgets,7560.11
+CUST-101278,JOHN SMITH,45,johnsmith@outlook.com ,086406431469,534 Main St,LA,02-04-2018,16-08-2020,Mouse,4,Tech,539.47
+CUST-101279,David Anderson,52,davidandersongmail.com,+1-3500975523,990 Main St,nyc,07-18-2021,2023/02/13,Smart Watch, 1,Gadgets,Rp 1.595.318
+CUST-101280,Sarah White,69,sarahwhite@outlook.com ,527356360,Apt 37,New York,2023-12-22,11-04-2026,Keyboard,1,Tech,7310.77
+CUST-101281,Robert Anderson,38,robertanderson@outlook.com ,+1-9158864031,530 Elm Street,LA,2023-07-21,2025/08/29,Smart Watch,4,Home Tech,-355.92
+CUST-101282,ROBERT SMITH,52,robertsmith@outlook.com , 56876113553,606 Elm Street,LA,2025-11-19,08/31/2027,Monitor,2,,-97.26
+CUST-101283,Jane Smith,43, janesmith@mail.com,082654851446,28 Elm Street,Phoenix,07/02/2020,2021/11/27,Tablet,3,Electronics,Rp 6.502.760
+CUST-101284,John Johnson,21, johnjohnson@mail.com,120656551,166 Main St,Chicago,01-29-2025,2027/02/04,Mouse,5,Gadgets,-335.51
+CUST-101285,David Harris,60,davidharris@gmail.com,+1-1476631493,918 Sunset Blvd ,Chcago,2018-07-17,10/23/2020,Headphones,2,Home Tech,2371.0
+CUST-101286,Chris White,55,chriswhitegmail.com,085386255802,615 Elm Street,Los Angeles,15/06/2023,05/01/2023,Camera,4,Home Tech,3965.14
+CUST-101287,Robert Jackson,28,robertjacksongmail.com,678641236,5 Sunset Blvd ,Chicago,10-07-2025,05/15/2026,Mouse,5,,-250.32
+CUST-101288,Anna Thomas,32,annathomasgmail.com,088360966094,278 Main St,Los Angeles,2018-05-10,21-02-2019,Monitor,5,,-42.94
+CUST-101289,John Thomas,37,johnthomas@gmail.com,209910678,Apt 45,Los Angeles,2021-07-12,2023/01/09,Tablet,1,,-364.57
+CUST-101290,david white,46,davidwhitegmail.com, 87746397736,258 Main St,New York,06/08/2021,24-04-2024,Laptop,5,ELECTRONICS,Rp 2.722.864
+CUST-101291,Linda Johnson,47,lindajohnsongmail.com,006119360,Apt 13,Phoenix,2025-08-08,12/11/2025,Camera,1,electronics,3023.74
+CUST-101292,Jane Jackson,26,janejackson@yahoo, 05134507067,285 Main St,Phoenix,2018-05-22,03/16/2020,Tablet,4,electronics,-124.3
+CUST-101293,Emily Thomas,34, emilythomas@mail.com, 49439602531,Apt 4,LA,04-26-2023,20-07-2024,Phone,2,electronics,-180.32
+CUST-101294,Sarah Taylor,48, sarahtaylor@mail.com,086577640375,883 Main St,Houston,06-20-2025,2027/05/19,Phone, 2,ELECTRONICS,6030.28
+CUST-101295,John Smith,65,johnsmith@gmail.com,086076615042,287 Elm Street,nyc,23/11/2023,10/03/2025,Camera, 1,electronics,8268.3
+CUST-101296,LINDA HARRIS,56,lindaharris@gmail.com,924946898,884 Sunset Blvd ,nyc,08-05-2018,03/16/2019,, 2,,-414.25
+CUST-101297,Jane Anderson,63,janeanderson@yahoo, 32577264328,177 Main St,Phoenix,2022-04-01,01/12/2022,Keyboard, 1,ELECTRONICS,2628.65
+CUST-101298,Anna Anderson,37,annaandersongmail.com,+1-3311541090,687 Elm Street,New York,05-26-2023,08/17/2025,Smart Watch,5,,2534.01
+CUST-101299,Sarah Harris,73,sarahharris@yahoo, 48104409389,283 Main St,Houston,2025-09-19,14-02-2027,Laptop, 3,ELECTRONICS,Rp 7.152.072
